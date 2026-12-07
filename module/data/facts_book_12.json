@@ -1,0 +1,756 @@
+[
+ {
+  "id": "f4_001",
+  "topic": "Land tax: Basics",
+  "prompt": "What is the short title of the 1961 land tax law and where does it apply?",
+  "tip": "It is the Kerala Land Tax Act, 1961. It extends to the whole of the State of Kerala.",
+  "quote": {
+   "text": "(1) This Act may be called the Kerala Land Tax Act, 1961. (2) It extends to the whole of the State of Kerala.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 1 (Short title, extent and commencement)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_002",
+  "topic": "Land tax: Commencement",
+  "prompt": "From when did the Land Tax Act apply in Travancore-Cochin and in Malabar?",
+  "tip": "In Travancore-Cochin, from 1 April 1956. In the Malabar area, from 1 September 1957.",
+  "quote": {
+   "text": "(i) in the area comprising the former State of Travancore-Cochin, with effect on and from the 1 st day of April, 1956; and (ii) in the Malabar area, with effect on and from the 1 st day of September, 1957.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 1 (Short title, extent and commencement)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_003",
+  "topic": "Land tax: Exemptions",
+  "prompt": "Which lands does the Land Tax Act not apply to?",
+  "tip": "It does not apply to lands belonging to the Government. It also excludes Sreepandaravaka lands of the Sree Padmanabhaswami Temple.",
+  "quote": {
+   "text": "Nothing in this Act shall apply to- (i) lands belonging to the Government; (ii) Sreepandaravaka lands belonging to the Sree Padmanabha- swami Temple;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 2 (Exemptions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_004",
+  "topic": "Land tax: Exemptions",
+  "prompt": "Who can exempt land of a public body from the Act?",
+  "tip": "The Government can do it by a Gazette notification. They must be satisfied that it is needed in the public interest. They can also cancel it by like notification.",
+  "quote": {
+   "text": "The Government may, by notification in the Gazette, exempt any land belonging to any public body or institution from the provisions of this Act, if the Government are satisfied that such exemption is necessary in the public interest;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 2 (Exemptions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_005",
+  "topic": "Land tax: Exemptions",
+  "prompt": "For how long must exemption notifications be laid before the Assembly?",
+  "tip": "They must be laid before the Legislative Assembly for not less than fourteen days.",
+  "quote": {
+   "text": "shall as soon as may be after they are issued, be laid before the Legislative Assembly for a period of not less than fourteen days,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 2 (Exemptions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_006",
+  "topic": "Land tax: Definitions",
+  "prompt": "What is basic tax?",
+  "tip": "Basic tax is the tax imposed under this Act.",
+  "quote": {
+   "text": "(1) “basic tax” means the tax imposed under the provision of this Act;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_007",
+  "topic": "Land tax: Definitions",
+  "prompt": "Who is the landholder of land held by a cultivating tenant?",
+  "tip": "It is the cultivating tenant, as defined in the Kerala Land Reforms Act, 1963.",
+  "quote": {
+   "text": "(a) in relation to any land held by a cultivating tenant as defined in the Kerala Land Reforms Act, 1963 (1 of 1964), such cultivating tenant;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_008",
+  "topic": "Land tax: Definitions",
+  "prompt": "Who is the landholder of land in the possession of a kanam tenant?",
+  "tip": "It is the kanam tenant, as defined in the Kanam Tenancy Act, 1955.",
+  "quote": {
+   "text": "(b) in relation to any land in the possession of a kanam tenant as defined in the Kanam Tenancy Act, 1955 (XXIV of 1955), such kanam tenant;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_009",
+  "topic": "Land tax: Definitions",
+  "prompt": "Who is the landholder of any other land?",
+  "tip": "It is the registered holder for the time being of that land.",
+  "quote": {
+   "text": "(d) in relation to any other land, the registered holder for the time being of such land,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_010",
+  "topic": "Land tax: Definitions",
+  "prompt": "What is Oodukur holdings?",
+  "tip": "Oodukur holdings are holdings recognised as such by customary law.",
+  "quote": {
+   "text": "(5) “Oodukur holdings” means holdings which are by customary law recognized as such;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_011",
+  "topic": "Land tax: Definitions",
+  "prompt": "Who is the prescribed authority?",
+  "tip": "It is the authority appointed by the Government by Gazette notification to do the prescribed authority's functions under the Act.",
+  "quote": {
+   "text": "means the authority appointed by the Government by notification in the Gazette to perform the functions of the prescribed authority under this Act;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 3 (Definitions)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_012",
+  "topic": "Land tax: General revenue settlement",
+  "prompt": "How does the Act treat the arrangement for basic tax?",
+  "tip": "It is deemed a general revenue settlement of the State, despite any other enactment, grant or deed.",
+  "quote": {
+   "text": "the arrangement herein made for the levy of the basic tax shall be deemed inter alia to be a general revenue settlement of the State:",
+   "ref": "Kerala Land Tax Act 1961, Sec. 4 (General revenue settlement)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_013",
+  "topic": "Land tax: Devaswoms",
+  "prompt": "What does basic tax replace for incorporated Devaswoms in the Cochin area?",
+  "tip": "Basic tax replaces the land revenue assessment charged on those lands before the Act began.",
+  "quote": {
+   "text": "in the case of lands belonging to incorporated Devaswoms in the Cochin area the basic tax levied under this Act shall be in lieu of the land revenue assessment charged on such lands immediately before the commencement of this Act",
+   "ref": "Kerala Land Tax Act 1961, Sec. 4 (General revenue settlement)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_014",
+  "topic": "Land tax: Charge of tax",
+  "prompt": "On what lands is basic tax charged?",
+  "tip": "On all lands, of whatever description and held under whatever tenure.",
+  "quote": {
+   "text": "there shall be charged and levied a tax called “basic tax” on all lands, of whatever description and held under whatever tenure,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 5 (Charge of land tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_015",
+  "topic": "Land tax: Charge of tax",
+  "prompt": "Who pays the basic tax on a land?",
+  "tip": "The landholder of that land pays it, before the date prescribed.",
+  "quote": {
+   "text": "The basic tax charged on any land shall be paid by the landholder of that land",
+   "ref": "Kerala Land Tax Act 1961, Sec. 5 (Charge of land tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_016",
+  "topic": "Land tax: Recovery",
+  "prompt": "How is unpaid basic tax recovered?",
+  "tip": "It is public revenue due on land. It is recoverable under the Revenue Recovery Act.",
+  "quote": {
+   "text": "shall be deemed to be public revenue due on land within the meaning of the Revenue Recovery Act for the time being in force and shall be recoverable under the provisions of that Act.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 5 (Charge of land tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_017",
+  "topic": "Land tax: Rate",
+  "prompt": "What is the basic tax rate in Panchayat, Town Panchayat/Municipal Council and Corporation areas?",
+  "tip": "One rupee in Panchayats, two rupees in Town Panchayats and Municipal Councils, four rupees in Corporations. All are per Are per year.",
+  "quote": {
+   "text": "at the rate of one rupee in Panchayat areas, two rupees in Town Panchayats and Municipal Council areas and four rupees in Municipal Corporation areas, per Are per annum:",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_018",
+  "topic": "Land tax: Rate",
+  "prompt": "What reduced rate applies to small holdings in a Panchayat area?",
+  "tip": "Holdings up to twenty ares in a Panchayat pay fifty paise per Are per year.",
+  "quote": {
+   "text": "does not exceed twenty ares in a Panchayat area, six ares in a Town Panchayat or Municipal Council area",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_019",
+  "topic": "Land tax: Rate",
+  "prompt": "What was the rate of basic tax from 1983-84?",
+  "tip": "Twenty rupees per hectare per year. It does not apply if the landholder holds less than one hectare in the State.",
+  "quote": {
+   "text": "the rate of basic tax for every financial year commencing with the financial year 1983-84 shall, subject to the provisions of sub-section (2) and section 7, be twenty rupees per hectare per annum:",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_020",
+  "topic": "Land tax: Low income relief",
+  "prompt": "When is the basic tax fixed at one-fifth of gross income?",
+  "tip": "When gross income is proved to be below five times the basic tax. The prescribed authority fixes tax at one-fifth of gross income.",
+  "quote": {
+   "text": "the basic tax payable on such land shall be at a rate fixed by the prescribed authority calculated at one-firth of the gross income from such land",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_021",
+  "topic": "Land tax: Gross income",
+  "prompt": "What does gross income mean for basic tax?",
+  "tip": "It is the actual gross income, or what could be made with due diligence, whichever is higher.",
+  "quote": {
+   "text": "shall mean the gross income actually made from the land or the gross income that could be made from the land with due diligence, whichever is higher.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_022",
+  "topic": "Land tax: Gross income",
+  "prompt": "How are lands in the same survey number treated for gross income?",
+  "tip": "Lands in the same survey or sub-division number held by one landholder are a single unit.",
+  "quote": {
+   "text": "held by the same landholder shall be treated as a single unit for calculating the gross income",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_023",
+  "topic": "Land tax: Rate fixation",
+  "prompt": "Within what time must an application to fix the basic tax rate be made?",
+  "tip": "Within four months from the date of publication of the Gazette notification.",
+  "quote": {
+   "text": "shall be made to the prescribed authority within four months from the date of",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_024",
+  "topic": "Land tax: Rate fixation",
+  "prompt": "Within what time should the prescribed authority pass orders on a rate application?",
+  "tip": "As far as practicable, within six months from the applicant's first appearance.",
+  "quote": {
+   "text": "pass orders on the application within six months from the date of first appearance of the applicant.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6 (Rate of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_025",
+  "topic": "Land tax: Assessment",
+  "prompt": "What is a provisional notice of demand under Sec. 6A?",
+  "tip": "It is served by the prescribed authority on the landholder. It states the land extent, tax rate and amount, and who must pay.",
+  "quote": {
+   "text": "a provisional notice of demand in the prescribed form specifying the extent of the land, the rate and amount of basic tax payable in respect thereof and the person or persons liable to pay the basic tax",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6A (Assessment of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_026",
+  "topic": "Land tax: Assessment",
+  "prompt": "What is the minimum time to object to a provisional notice of demand?",
+  "tip": "Not less than fifteen days from receipt of the notice.",
+  "quote": {
+   "text": "which shall not be less than fifteen days from the date of receipt of the notice by the landholder or such other person.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 6A (Assessment of basic tax)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_027",
+  "topic": "Land tax: Unsurveyed land",
+  "prompt": "Who makes a provisional assessment on unsurveyed lands?",
+  "tip": "The prescribed authority can make a provisional assessment of the basic tax on unsurveyed lands.",
+  "quote": {
+   "text": "in the case of lands which have not been surveyed, the prescribed authority may make a provisional assessment of the basic tax payable on such lands.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 7 (Provisional assessment of unsurveyed lands)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_028",
+  "topic": "Land tax: Unsurveyed land",
+  "prompt": "How is tax under provisional assessment recovered?",
+  "tip": "It is recoverable in the same manner as the basic tax.",
+  "quote": {
+   "text": "shall be recoverable in the same manner as the basic tax.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 7 (Provisional assessment of unsurveyed lands)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_029",
+  "topic": "Land tax: Refund",
+  "prompt": "What is the maximum tax for Travancore-Cochin from 1 April 1956 to 1 September 1957?",
+  "tip": "Three rupees and eighty-five paise per hectare per year.",
+  "quote": {
+   "text": "Nothing in this Act shall be deemed to require a person to pay basic tax on any land situated in the area comprising the former State of Travancore-Cochin",
+   "ref": "Kerala Land Tax Act 1961, Sec. 8 (Periods prior to publication of the Act)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_030",
+  "topic": "Land tax: Refund",
+  "prompt": "Within what time can a refund of excess tax be claimed?",
+  "tip": "Within ninety days from the date the final tax order was communicated. Later claims are not heard.",
+  "quote": {
+   "text": "within a period of ninety days from the date on which the order finally fixing the basic tax payable under this Act was communicated to him;",
+   "ref": "Kerala Land Tax Act 1961, Sec. 8 (Periods prior to publication of the Act)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_031",
+  "topic": "Land tax: Appeal",
+  "prompt": "To whom does an appeal lie under the Land Tax Act?",
+  "tip": "To the Collector of the district where the land is situated. If in many districts, the district with the major portion.",
+  "quote": {
+   "text": "may appeal to the Collector of the district in which the land is situated, and if the land is situated in more than one district the Collector of the district in which the major portion of the land is situated:",
+   "ref": "Kerala Land Tax Act 1961, Sec. 9 (Appeals)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_032",
+  "topic": "Land tax: Appeal",
+  "prompt": "What is the condition for filing an appeal?",
+  "tip": "The tax must be paid first. No appeal lies unless the tax has been paid.",
+  "quote": {
+   "text": "Provided that no such appeal shall lie unless the tax has been paid.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 9 (Appeals)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_033",
+  "topic": "Land tax: Appeal",
+  "prompt": "What is the appeal fee and the time limit?",
+  "tip": "The fee is five rupees. The appeal is to be filed within thirty days of receiving the order.",
+  "quote": {
+   "text": "accompanied by a fee of five rupees.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 9 (Appeals)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_034",
+  "topic": "Land tax: Appeal",
+  "prompt": "What is the time limit for presenting an appeal?",
+  "tip": "Thirty days from receipt of the order. A late appeal can be admitted for sufficient cause.",
+  "quote": {
+   "text": "The appeal shall be presented within thirty days of the receipt of the order appealed against,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 9 (Appeals)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_035",
+  "topic": "Land tax: District Court",
+  "prompt": "Within what time can the assessee seek reference to the District Court?",
+  "tip": "Within thirty days of being served the appeal order. The appellate authority then has sixty days to refer.",
+  "quote": {
+   "text": "within thirty days of the date upon which he is served with notice of an order under sub-section (4) of section 9",
+   "ref": "Kerala Land Tax Act 1961, Sec. 10 (Reference to District Court)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_036",
+  "topic": "Land tax: District Court",
+  "prompt": "How final is the District Judge's decision on a reference?",
+  "tip": "It is final.",
+  "quote": {
+   "text": "(4) The decision of the District Judge on such reference shall be final.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 10 (Reference to District Court)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_037",
+  "topic": "Land tax: Revision",
+  "prompt": "What is the Board of Revenue's power of revision?",
+  "tip": "It can call for records of the appellate authority on its own motion, or on application within thirty days of the appeal order.",
+  "quote": {
+   "text": "may, at any time, of its own motion or within thirty days from the date of the order of the appellate authority on the application of any party,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 11 (Power of revision by Board of Revenue)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_038",
+  "topic": "Land tax: Revision",
+  "prompt": "When must notice be given before a revision order?",
+  "tip": "An order raising the tax rate or the provisional assessment needs notice to the affected party first.",
+  "quote": {
+   "text": "no order enhancing the rate of basic tax or the amount of provisional assessment shall be passed without notice to the party who may be affected by the order:",
+   "ref": "Kerala Land Tax Act 1961, Sec. 11 (Power of revision by Board of Revenue)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_039",
+  "topic": "Land tax: Other dues",
+  "prompt": "Is jenmikaram payable in addition to basic tax?",
+  "tip": "Yes. Jenmikaram continues to be paid to the Jenmies in addition to basic tax paid to the Government.",
+  "quote": {
+   "text": "shall continue to be paid to the Jenmies in addition to the basic tax thereon payable to the Government.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 13 (Jenmikaram)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_040",
+  "topic": "Land tax: Other dues",
+  "prompt": "Is melvaram payable in addition to basic tax?",
+  "tip": "Yes. Melvaram continues to be paid to those entitled, in addition to basic tax.",
+  "quote": {
+   "text": "shall continue to be paid to those entitled to it as heretofore in addition to the basic tax thereon payable to the Government",
+   "ref": "Kerala Land Tax Act 1961, Sec. 14 (Melvaram)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_041",
+  "topic": "Land tax: Irrigation cess",
+  "prompt": "Does the Land Tax Act affect irrigation or water cess?",
+  "tip": "No. The Government may still levy or alter irrigation or water cess as they deem fit.",
+  "quote": {
+   "text": "Nothing in this Act shall affect the power of the Government to levy any rate, or alter any existing rate, of irrigation or water cess on any land as they deem fit.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 15 (Irrigation or water cess)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_042",
+  "topic": "Land tax: Protection",
+  "prompt": "What protection do officers get under the Act?",
+  "tip": "No suit or prosecution lies against an officer for anything done in good faith under the Act or its rules.",
+  "quote": {
+   "text": "No suit, prosecution or other legal proceeding shall lie against any officer for anything in good faith done or intended to be done under this Act or the rules made thereunder.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 17 (Bar of suits and protection)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_043",
+  "topic": "Land tax: Rectification",
+  "prompt": "Within what time can a mistake in an order be rectified?",
+  "tip": "Within four years from the date of the order.",
+  "quote": {
+   "text": "At any time within four years from the date of any order passed by it the prescribed authority or the appellate authority or the revisional authority may,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 18 (Rectification of mistakes)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_044",
+  "topic": "Land tax: Rules",
+  "prompt": "How long must rules be laid before the Legislative Assembly?",
+  "tip": "For not less than fourteen days, as soon as may be after they are made.",
+  "quote": {
+   "text": "All rules made under this Act shall be laid for a period of not less than fourteen days before the Legislative Assembly,",
+   "ref": "Kerala Land Tax Act 1961, Sec. 20 (Rule-making power)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_045",
+  "topic": "Land tax: Repeal",
+  "prompt": "Which laws did the Land Tax Act 1961 repeal?",
+  "tip": "The Land Tax Act, 1955 and the Kerala Land Tax Ordinance, 1961.",
+  "quote": {
+   "text": "The Land Tax Act, 1955 and the Kerala Land Tax Ordinance, 1961 (Ordinance 2 of 1961), are hereby repealed.",
+   "ref": "Kerala Land Tax Act 1961, Sec. 21 (Repeal)",
+   "book": "Kerala_Land_Tax_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_046",
+  "topic": "Land relinquishment: Basics",
+  "prompt": "What does the Land Relinquishment Act 1958 apply to?",
+  "tip": "It extends to the whole of the State of Kerala. It came into force at once.",
+  "quote": {
+   "text": "(2) It extends to the whole of the State of Kerala.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 1 (Short title, extent and commencement)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_047",
+  "topic": "Land relinquishment: Definitions",
+  "prompt": "Who is a registered holder?",
+  "tip": "A person whose name is registered in the revenue records as proprietor of the land.",
+  "quote": {
+   "text": "“registered holder” in relation to any land means a person whose name is registered in the revenue records as the proprietor of the land;",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 2 (Definitions)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_048",
+  "topic": "Land relinquishment: Definitions",
+  "prompt": "What is relinquishment for land held by a cultivating tenant?",
+  "tip": "It is the unconditional surrender, jointly by the registered holder, cultivating tenant and intermediaries, of all their rights.",
+  "quote": {
+   "text": "the unconditional surrender jointly by the registered holder, the cultivating tenant and the intermediaries, if any, of all their rights over the land;",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 2 (Definitions)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_049",
+  "topic": "Land relinquishment: Who can relinquish",
+  "prompt": "Who can relinquish land to the Government, and on what condition?",
+  "tip": "A registered holder can, if the land is in his possession and free of encumbrances.",
+  "quote": {
+   "text": "A registered holder may relinquish in favour of the Government the whole or any position of any land entered in his name in the revenue records, provided that such land or portion of land is in his possession and free of encumbrances.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 3 (Relinquishment of land)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_050",
+  "topic": "Land relinquishment: Who can relinquish",
+  "prompt": "How is land held by a cultivating tenant relinquished?",
+  "tip": "The registered holder, cultivating tenant and intermediaries do it jointly. The land must be free of encumbrances.",
+  "quote": {
+   "text": "may jointly relinquish the same or any portion thereof in favour of the Government, provided that such land or portion of land is free of encumbrances.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 3 (Relinquishment of land)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_051",
+  "topic": "Land relinquishment: Procedure",
+  "prompt": "To whom is the relinquishment application made?",
+  "tip": "To the Revenue Divisional Officer of the division, in the prescribed form.",
+  "quote": {
+   "text": "may submit an application in the prescribed form to",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4 (Procedure for relinquishment)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_052",
+  "topic": "Land relinquishment: Procedure",
+  "prompt": "What notice does the RDO issue on receiving an application?",
+  "tip": "A notice to interested persons asking them to show cause why the relinquishment may not be accepted.",
+  "quote": {
+   "text": "calling upon them, before a date specified in the notice, to show cause why the relinquishment may not be accepted.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4 (Procedure for relinquishment)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_053",
+  "topic": "Land relinquishment: Procedure",
+  "prompt": "Where is the relinquishment notice displayed?",
+  "tip": "On the notice board of the RDO's office. It is also published in the village where the land is.",
+  "quote": {
+   "text": "on the notice board of his office and shall cause it to be published in such manner as may be prescribed in the village where the land is situate.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4 (Procedure for relinquishment)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_054",
+  "topic": "Land relinquishment: Rejection",
+  "prompt": "Name a ground on which the RDO may reject a relinquishment.",
+  "tip": "Arrears of land revenue due on the land is one ground. Another is no access except through non-Government land.",
+  "quote": {
+   "text": "(iii) that there are arrears of land revenue due on the land; (iv) that the land is not accessible except through land not belonging to the Government;",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4 (Procedure for relinquishment)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_055",
+  "topic": "Land relinquishment: Appeal",
+  "prompt": "Where does an appeal lie against the RDO's order?",
+  "tip": "To the Collector of the district. His order is final, subject to revision by the Board of Revenue.",
+  "quote": {
+   "text": "to the Collector of the district in which the land is situate and the order of the Collector on such appeal shall, subject to the provisions of section 4B, be final.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4A (Appeal)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_056",
+  "topic": "Land relinquishment: Revision",
+  "prompt": "What is the time limit for a revision application to the Board of Revenue?",
+  "tip": "One month from when the Collector's order was communicated. Late applications may be admitted for sufficient cause.",
+  "quote": {
+   "text": "shall be made within one month from the date on which the order was communicated to the person aggrieved by the order:",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4B (Revision)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_057",
+  "topic": "Land relinquishment: Vesting",
+  "prompt": "What happens to relinquished land once accepted?",
+  "tip": "It vests in the Government free of all encumbrances.",
+  "quote": {
+   "text": "shall vest in the Government free of all encumbrances.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 4C (Land relinquished to vest in Government)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f4_058",
+  "topic": "Land relinquishment: Joint holders",
+  "prompt": "When can jointly registered land be relinquished?",
+  "tip": "Only with the consent of all the persons registered as holders.",
+  "quote": {
+   "text": "shall be relinquished except with the consent of all the persons in whose names the land is registered in the revenue records.",
+   "ref": "Kerala Land Relinquishment Act 1958, Sec. 5 (Relinquishment of land held jointly)",
+   "book": "Kerala_Land_Relinquishment_Act_1958"
+  },
+  "requires": [],
+  "qids": []
+ }
+]

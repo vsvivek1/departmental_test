@@ -1,0 +1,1105 @@
+{
+ "p-01": {
+  "remember": [
+   "A forest offence is any offence punishable under the Forest Act or its rules.",
+   "The Collector is the Chief Revenue Officer of a District, including an acting or officiating one.",
+   "A Third Class Magistrate counts only if Government specially empowers him to try forest offences."
+  ],
+  "questions": [
+   {
+    "q": "Who is the 'Collector' under the Kerala Forest Act?",
+    "options": [
+     "The Chief Revenue Officer of a District",
+     "The Chief Conservator of Forests",
+     "The Divisional Forest Officer",
+     "The District Judge"
+    ],
+    "answer": 0,
+    "why": "Sec. 2: Collector means the Chief Revenue Officer of a District, including an acting or officiating Collector."
+   },
+   {
+    "q": "When is a Third Class Magistrate a 'Magistrate' under the Act?",
+    "options": [
+     "Always",
+     "When empowered by the High Court",
+     "When empowered by the Collector",
+     "When specially empowered by Government to try forest offences"
+    ],
+    "answer": 3,
+    "why": "Sec. 2: a Third Class Magistrate is included only when specially empowered by Government to try forest offences."
+   },
+   {
+    "q": "What is a 'forest offence'?",
+    "options": [
+     "Any offence committed inside a forest",
+     "Only an offence punishable with jail",
+     "An offence punishable under the Act or any rule made under it",
+     "Any offence under the Indian Penal Code in a forest"
+    ],
+    "answer": 2,
+    "why": "Sec. 2: forest offence means an offence punishable under this Act or any rule made thereunder."
+   },
+   {
+    "q": "Which is included in 'timber'?",
+    "options": [
+     "Only sawn planks",
+     "Trees that have fallen or been felled",
+     "Only standing teak trees",
+     "Only wood sold by Government"
+    ],
+    "answer": 1,
+    "why": "Sec. 2: timber includes trees when fallen or felled and all wood, cut up, fashioned or hollowed out or not."
+   }
+  ]
+ },
+ "p-02": {
+  "remember": [
+   "Forest produce wherever found includes timber, charcoal, wood-oil, gum, resin, bark, lac, fibres and roots of sandal wood and rosewood.",
+   "Land at the disposal of Government includes unoccupied, temporarily occupied and unauthorisedly occupied land, assessed or not.",
+   "Government may constitute any land at its disposal a Reserved Forest."
+  ],
+  "questions": [
+   {
+    "q": "Whose roots are forest produce wherever found?",
+    "options": [
+     "Sandal wood and rosewood",
+     "Teak and mahogany",
+     "Coconut and arecanut",
+     "Bamboo and cane"
+    ],
+    "answer": 0,
+    "why": "Sec. 2: forest produce includes fibres and roots of sandal wood and rosewood."
+   },
+   {
+    "q": "Which of these is forest produce wherever found?",
+    "options": [
+     "Paddy",
+     "Rubber sheets",
+     "Tea leaves",
+     "Charcoal"
+    ],
+    "answer": 3,
+    "why": "Sec. 2: timber, charcoal, wood-oil, gum, resin, natural varnish, bark, lac, fibres are forest produce."
+   },
+   {
+    "q": "Which land is 'land at the disposal of Government'?",
+    "options": [
+     "Only assessed land",
+     "Only land with a patta",
+     "Land occupied without permission, assessed or unassessed",
+     "Only land inside a Reserved Forest"
+    ],
+    "answer": 2,
+    "why": "Sec. 2: it includes unoccupied, temporarily occupied and unauthorisedly occupied land, whether assessed or unassessed."
+   },
+   {
+    "q": "Which land can Government constitute a Reserved Forest under Sec. 3?",
+    "options": [
+     "Only land owned by private persons",
+     "Any land at the disposal of Government",
+     "Only land with the Collector's consent",
+     "Only land already having trees"
+    ],
+    "answer": 1,
+    "why": "Sec. 3: Government may constitute any land at its disposal a Reserved Forest as provided in the Act."
+   }
+  ]
+ },
+ "p-03": {
+  "remember": [
+   "Government publishes a Gazette notification giving the limits and the proposal to reserve, and appoints a Forest Settlement Officer.",
+   "No civil court may hear suits against Government on rights between the Sec. 4 and Sec. 19 notifications.",
+   "Time for claims is not less than three and not more than six months from Gazette publication."
+  ],
+  "questions": [
+   {
+    "q": "What is the period fixed for claims in the Forest Settlement Officer's proclamation?",
+    "options": [
+     "Not less than three and not more than six months",
+     "Not less than one and not more than three months",
+     "Not less than six and not more than twelve months",
+     "Exactly ninety days"
+    ],
+    "answer": 0,
+    "why": "Sec. 6: the period is not less than three and not exceeding six months from Gazette publication."
+   },
+   {
+    "q": "What does the Forest Settlement Officer do?",
+    "options": [
+     "Prosecutes forest offenders",
+     "Sells forest produce",
+     "Hears appeals from the District Court",
+     "Inquires into and decides the existence, nature and extent of rights claimed"
+    ],
+    "answer": 3,
+    "why": "Sec. 4: he inquires into and determines the existence, nature and extent of rights claimed."
+   },
+   {
+    "q": "Who is the Forest Settlement Officer ordinarily?",
+    "options": [
+     "Always the Divisional Forest Officer",
+     "Always the Collector",
+     "A person other than a Forest Officer",
+     "A Forest Officer not below Ranger"
+    ],
+    "answer": 2,
+    "why": "Sec. 4: he shall ordinarily be a person other than a Forest Officer."
+   },
+   {
+    "q": "Can a civil court hear a suit against Government to establish rights between the Sec. 4 and Sec. 19 notifications?",
+    "options": [
+     "Yes, any civil court can",
+     "No, it cannot",
+     "Only the District Court can",
+     "Only if filed within six months"
+    ],
+    "answer": 1,
+    "why": "Sec. 5: no civil court shall entertain such a suit between the Sec. 4 and Sec. 19 notifications."
+   },
+   {
+    "q": "Who must be served a notice by the Forest Settlement Officer?",
+    "options": [
+     "Every known or reputed owner or occupier of land in or adjoining the proposed forest",
+     "Only the Village Officer",
+     "Only persons who have filed a claim",
+     "Only Forest Officers"
+    ],
+    "answer": 0,
+    "why": "Sec. 6: notice is served on every known or reputed owner or occupier of land included in or adjoining the proposed forest."
+   }
+  ]
+ },
+ "p-04": {
+  "remember": [
+   "A patta granted in the notified land without Government's previous sanction is null and void.",
+   "Rights recorded: way, water-course or use of water, pasture, forest produce.",
+   "The Forest Settlement Officer has civil court powers in trying suits."
+  ],
+  "questions": [
+   {
+    "q": "What is the effect of a patta granted without Government's previous sanction in the notified land?",
+    "options": [
+     "It is null and void",
+     "It is valid for one year",
+     "It is valid if the Collector signs",
+     "It is valid but taxable"
+    ],
+    "answer": 0,
+    "why": "Sec. 7: every patta granted without previous sanction of Government shall be null and void."
+   },
+   {
+    "q": "Which right is recorded by the Forest Settlement Officer under Sec. 10?",
+    "options": [
+     "Right to fishing in the sea",
+     "Right to mine minerals",
+     "Right to cut sandal wood freely",
+     "Right of pasture"
+    ],
+    "answer": 3,
+    "why": "Sec. 10: way, water-course or use of water, pasture, and forest produce rights are dealt with."
+   },
+   {
+    "q": "What else must he record for a right to forest produce?",
+    "options": [
+     "Whether it may be exported abroad",
+     "Whether it may be gifted to officers",
+     "Whether the produce may be sold or bartered",
+     "Whether it may be burnt"
+    ],
+    "answer": 2,
+    "why": "Sec. 10: he records whether the produce obtained by exercising the right may be sold or bartered."
+   },
+   {
+    "q": "What powers does the Forest Settlement Officer have in the trial of suits?",
+    "options": [
+     "Those of a Sessions Court",
+     "Those of a civil court",
+     "Those of the High Court",
+     "Those of a Magistrate of the First Class"
+    ],
+    "answer": 1,
+    "why": "Sec. 9: he has the powers of a civil court in the trial of suits, and may enter, survey, demarcate and map land."
+   }
+  ]
+ },
+ "p-05": {
+  "remember": [
+   "Appeal from the Forest Settlement Officer's order: 90 days, to the District Court.",
+   "Appeal to the High Court under Sec. 12A: 90 days, with a fee of Rs 100.",
+   "Every order in appeal under Sec. 12A is final."
+  ],
+  "questions": [
+   {
+    "q": "Within what time must a claimant appeal to the District Court against an order on claims?",
+    "options": [
+     "Ninety days from the date of the order",
+     "Thirty days",
+     "Sixty days",
+     "Six months"
+    ],
+    "answer": 0,
+    "why": "Sec. 11: the claimant may appeal to the District Court within ninety days from the date of the order."
+   },
+   {
+    "q": "What is the fee for an appeal to the High Court under Sec. 12A?",
+    "options": [
+     "Ten rupees",
+     "Five hundred rupees",
+     "One thousand rupees",
+     "One hundred rupees"
+    ],
+    "answer": 3,
+    "why": "Sec. 12A: the appeal shall be accompanied by a fee of one hundred rupees."
+   },
+   {
+    "q": "What is the time limit for appeal to the High Court against the District Court's order?",
+    "options": [
+     "Thirty days",
+     "Two months",
+     "Ninety days from the date of that order",
+     "Six months"
+    ],
+    "answer": 2,
+    "why": "Sec. 12A: appeal within ninety days from the date of that order."
+   },
+   {
+    "q": "Is an order passed in appeal under Sec. 12A final?",
+    "options": [
+     "No, a further appeal lies to the Government",
+     "Yes, every such order is final",
+     "No, it can be revised by the Collector",
+     "Only if the fee is paid again"
+    ],
+    "answer": 1,
+    "why": "Sec. 12A: every order passed in appeal under this section shall be final."
+   }
+  ]
+ },
+ "p-06": {
+  "remember": [
+   "Reserved Forest status begins from the date fixed in the Sec. 19 notification.",
+   "Unclaimed rights are extinguished on the Sec. 19 notification.",
+   "Commutation order: suit in District Court within three months of service."
+  ],
+  "questions": [
+   {
+    "q": "Within what time may a person file a suit in the District Court against a commutation order?",
+    "options": [
+     "Three months from service of the order",
+     "Thirty days",
+     "Six months",
+     "Ninety days"
+    ],
+    "answer": 0,
+    "why": "Sec. 18: suit in the District Court within three months from the date of service of the order of commutation."
+   },
+   {
+    "q": "From when does the forest become a Reserved Forest?",
+    "options": [
+     "From the date of the Sec. 4 notification",
+     "From the date the claims are settled in court",
+     "From the date of Collector's order",
+     "From the date fixed in the Sec. 19 notification"
+    ],
+    "answer": 3,
+    "why": "Sec. 19: from the date so fixed, the forest shall be deemed a Reserved Forest."
+   },
+   {
+    "q": "What happens to rights not claimed or established, on the Sec. 19 notification?",
+    "options": [
+     "They continue for ten years",
+     "They pass to the Collector",
+     "They are extinguished",
+     "They become permanent"
+    ],
+    "answer": 2,
+    "why": "Sec. 20: such rights are extinguished on issue of the Sec. 19 notification, unless sufficient cause for delay is shown."
+   },
+   {
+    "q": "What may Government do on a claim to a right of pasture or forest produce under Sec. 17?",
+    "options": [
+     "Only reject the claim",
+     "Agree to a surrender, alter limits to exclude land, or continue the right under rules",
+     "Only pay cash compensation to the Collector",
+     "Only refer it to the High Court"
+    ],
+    "answer": 1,
+    "why": "Sec. 17: Government may agree to surrender, alter limits to exclude suitable land, or record an order continuing the right."
+   },
+   {
+    "q": "Where must a suit under Sec. 20 be filed, and within what time of the Sec. 19 notification?",
+    "options": [
+     "District Court, within six months",
+     "Munsiff Court, within three months",
+     "High Court, within ninety days",
+     "District Court, within one year"
+    ],
+    "answer": 0,
+    "why": "Sec. 20: within six months of publication of the Sec. 19 notification, in the District Court."
+   }
+  ]
+ },
+ "p-07": {
+  "remember": [
+   "Notice of re-defining limits: objections within 30 days of publication by the Divisional Forest Officer.",
+   "The DFO submits the record to Government through the Chief Conservator of Forests.",
+   "Rights in a Reserved Forest only under a written grant or contract; rights under Sec. 17 cannot be alienated without sanction."
+  ],
+  "questions": [
+   {
+    "q": "Within what time may objections be made after the DFO publishes the notice under Sec. 21?",
+    "options": [
+     "Thirty days",
+     "Fifteen days",
+     "Sixty days",
+     "Ninety days"
+    ],
+    "answer": 0,
+    "why": "Sec. 21: objections within thirty days from the date of publication of the notice."
+   },
+   {
+    "q": "Through whom does the DFO submit the record of proceedings to Government?",
+    "options": [
+     "The Collector",
+     "The District Judge",
+     "The Conservator of Forests",
+     "The Chief Conservator of Forests"
+    ],
+    "answer": 3,
+    "why": "Sec. 21: the DFO submits it to Government through the Chief Conservator of Forests."
+   },
+   {
+    "q": "How can a right be acquired in a Reserved Forest?",
+    "options": [
+     "By long use",
+     "By oral permission of the Ranger",
+     "Only under a grant or contract in writing by or on behalf of Government",
+     "By paying tax to the Collector"
+    ],
+    "answer": 2,
+    "why": "Sec. 22: no right shall be acquired except under a grant or contract in writing."
+   },
+   {
+    "q": "Can a right continued under Sec. 17 be sold or mortgaged freely?",
+    "options": [
+     "Yes, freely",
+     "No, it needs Government sanction",
+     "Yes, with the Collector's sanction",
+     "Only to Forest Officers"
+    ],
+    "answer": 1,
+    "why": "Sec. 23: no right continued under Sec. 17 shall be alienated without Government sanction, and any such alienation is void."
+   }
+  ]
+ },
+ "p-08": {
+  "remember": [
+   "Breach of Sec. 23: fine up to Rs 200.",
+   "Chief Conservator may stop a way or water-course in a Reserved Forest with Government's previous sanction.",
+   "Sec. 27 penalty: 1 to 5 years jail and fine Rs 1000 to Rs 5000."
+  ],
+  "questions": [
+   {
+    "q": "What is the penalty under Sec. 27 for prohibited acts in a Reserved Forest?",
+    "options": [
+     "Jail 1 to 5 years and fine Rs 1000 to Rs 5000",
+     "Jail up to six months or fine up to Rs 500",
+     "Jail up to two years or fine up to Rs 1000",
+     "Fine up to Rs 200 only"
+    ],
+    "answer": 0,
+    "why": "Sec. 27: imprisonment not less than one year and up to five years, and fine from Rs 1000 to Rs 5000."
+   },
+   {
+    "q": "Who may stop a public or private way in a Reserved Forest?",
+    "options": [
+     "The Ranger alone",
+     "The Collector alone",
+     "The Divisional Forest Officer alone",
+     "The Chief Conservator, with Government's previous sanction"
+    ],
+    "answer": 3,
+    "why": "Sec. 24: the Chief Conservator, with Government's previous sanction, may stop any way or water-course if a reasonable substitute exists or is provided."
+   },
+   {
+    "q": "What is the maximum fine for alienating a right in breach of Sec. 23?",
+    "options": [
+     "One hundred rupees",
+     "Five hundred rupees",
+     "Two hundred rupees",
+     "One thousand rupees"
+    ],
+    "answer": 2,
+    "why": "Sec. 23: punished with fine which may extend to two hundred rupees."
+   },
+   {
+    "q": "If Government declares a forest no longer reserved, do extinguished rights revive?",
+    "options": [
+     "Yes, all revive",
+     "No, they do not revive",
+     "Yes, but only pasture rights",
+     "Only if the Collector orders"
+    ],
+    "answer": 1,
+    "why": "Sec. 26: rights extinguished shall not revive in consequence of such cessation."
+   }
+  ]
+ },
+ "p-09": {
+  "remember": [
+   "Sec. 27 covers setting fire, receiving illicit produce, trespass and cattle trespass.",
+   "Government may suspend pasture and forest produce rights after a fire, for as long as it thinks fit."
+  ],
+  "questions": [
+   {
+    "q": "Is setting fire to a Reserved Forest punishable under Sec. 27?",
+    "options": [
+     "Yes, including leaving a fire burning so as to endanger it",
+     "No, only felling trees is punishable",
+     "Only if timber is burnt",
+     "Only if cattle are harmed"
+    ],
+    "answer": 0,
+    "why": "Sec. 27: setting fire or kindling or leaving burning any fire so as to endanger the forest is punishable."
+   },
+   {
+    "q": "Is knowingly possessing forest produce illicitly removed from a Reserved Forest punishable under Sec. 27?",
+    "options": [
+     "No, only the thief is punishable",
+     "Only if the value exceeds Rs 1000",
+     "Only if found with tools",
+     "Yes"
+    ],
+    "answer": 3,
+    "why": "Sec. 27: knowingly receiving or having in possession such produce is an offence."
+   },
+   {
+    "q": "Is pasturing cattle in a Reserved Forest punishable under Sec. 27?",
+    "options": [
+     "No, never",
+     "Only at night",
+     "Yes, also permitting or causing cattle to trespass",
+     "Only for more than ten cattle"
+    ],
+    "answer": 2,
+    "why": "Sec. 27: trespassing or pasturing cattle, or permitting cattle to trespass, is punishable."
+   },
+   {
+    "q": "What may Government do about rights after a forest fire under Sec. 28?",
+    "options": [
+     "Cancel all rights forever",
+     "Suspend rights of pasture or forest produce for as long as it thinks fit",
+     "Suspend them for exactly one year",
+     "Transfer them to the Collector"
+    ],
+    "answer": 1,
+    "why": "Sec. 28: the rights shall be suspended for such period as Government thinks fit, even after a penalty."
+   }
+  ]
+ },
+ "p-10": {
+  "remember": [
+   "Right-holders, permit-holders, their employees and Village Officers must give information to the nearest Forest or Police Officer.",
+   "Failure: fine up to Rs 200.",
+   "Sec. 30: jail up to six months or fine up to Rs 100 or both; crops or sheds are liable to confiscation."
+  ],
+  "questions": [
+   {
+    "q": "Whom must information about forest offences or fires be given to?",
+    "options": [
+     "The nearest Forest Officer or Police Officer",
+     "The Collector only",
+     "The District Judge",
+     "The Chief Conservator only"
+    ],
+    "answer": 0,
+    "why": "Sec. 29: information must be furnished without unnecessary delay to the nearest Forest Officer or Police Officer."
+   },
+   {
+    "q": "What is the penalty for failing to give information or help under Sec. 29?",
+    "options": [
+     "Jail up to six months",
+     "Fine up to one thousand rupees",
+     "Jail up to one year",
+     "Fine up to two hundred rupees"
+    ],
+    "answer": 3,
+    "why": "Sec. 29: fine which may extend to two hundred rupees; the burden of proving lawful excuse is on the person."
+   },
+   {
+    "q": "What is the penalty under Sec. 30 for the acts it prohibits on land not in Reserved Forests?",
+    "options": [
+     "Jail up to one month, or fine up to Rs 100",
+     "Jail up to two years, or fine up to Rs 1000",
+     "Jail up to six months, or fine up to Rs 100, or both",
+     "Fine up to Rs 500 only"
+    ],
+    "answer": 2,
+    "why": "Sec. 30: imprisonment up to six months, or fine up to one hundred rupees, or both."
+   },
+   {
+    "q": "What may the convicting Magistrate order about crops or sheds under Sec. 30?",
+    "options": [
+     "Free sale to the public",
+     "Confiscation",
+     "Return to the offender",
+     "Transfer to the Collector"
+    ],
+    "answer": 1,
+    "why": "Sec. 30: such crop, shed or structure is liable to confiscation by order of the convicting Magistrate."
+   }
+  ]
+ },
+ "p-11": {
+  "remember": [
+   "Sec. 32 penalty for pasturing in closed land: jail up to one month, or fine up to Rs 100, or both.",
+   "Sec. 33 allows regulation of forests not at Government's disposal for storms, floods, landslips, soil and water.",
+   "Owner who declines: Government may take on lease or owner may require acquisition."
+  ],
+  "questions": [
+   {
+    "q": "What is the penalty under Sec. 32 for pasturing in closed land?",
+    "options": [
+     "Jail up to one month, or fine up to Rs 100, or both",
+     "Jail up to six months",
+     "Jail up to one year",
+     "Fine up to Rs 1000 only"
+    ],
+    "answer": 0,
+    "why": "Sec. 32: imprisonment up to one month, or fine up to one hundred rupees, or both."
+   },
+   {
+    "q": "Who gets a show-cause notice under Sec. 33?",
+    "options": [
+     "The Ranger",
+     "The Village Officer",
+     "The District Judge",
+     "The owner of the forest or land"
+    ],
+    "answer": 3,
+    "why": "Sec. 33: the owner is called upon to show cause, and his objections are heard by an appointed officer."
+   },
+   {
+    "q": "Which purpose is listed for regulating private forests under Sec. 33?",
+    "options": [
+     "Increasing timber sales",
+     "Collecting more tax",
+     "Protecting against storms, floods and landslips",
+     "Providing pasture for Government cattle"
+    ],
+    "answer": 2,
+    "why": "Sec. 33: includes protection against storms, floods, landslips, preserving soil, water supply, roads and public health."
+   },
+   {
+    "q": "If the owner declines to comply, what may happen under Sec. 34?",
+    "options": [
+     "The land is forfeited at once",
+     "Government may take the land on lease, or the owner may require acquisition",
+     "The owner is jailed",
+     "The Collector sells the land"
+    ],
+    "answer": 1,
+    "why": "Sec. 34: Government may take it on lease, or the owner may require that it be acquired for public purposes."
+   }
+  ]
+ },
+ "p-12": {
+  "remember": [
+   "Owners of at least two thirds of the land may ask the Chief Conservator of Forests in writing for management.",
+   "A person employed under the Act is deemed a Forest Officer (Sec. 38).",
+   "Timber in transit is presumed so until the contrary is proved (Sec. 39)."
+  ],
+  "questions": [
+   {
+    "q": "What share of the land must owners hold to request management under Sec. 36?",
+    "options": [
+     "At least two thirds",
+     "One half",
+     "At least one third",
+     "All of it"
+    ],
+    "answer": 0,
+    "why": "Sec. 36: owners holding at least two thirds of the land may represent in writing to the Chief Conservator of Forests."
+   },
+   {
+    "q": "To whom is the written request for management made under Sec. 36?",
+    "options": [
+     "The Collector",
+     "The District Judge",
+     "The Forest Settlement Officer",
+     "The Chief Conservator of Forests"
+    ],
+    "answer": 3,
+    "why": "Sec. 36: they represent in writing to the Chief Conservator of Forests."
+   },
+   {
+    "q": "What is the status of a person employed under Sec. 38?",
+    "options": [
+     "He is deemed a Police Officer",
+     "He is deemed a Magistrate",
+     "He is deemed a Forest Officer under the Act",
+     "He has no official status"
+    ],
+    "answer": 2,
+    "why": "Sec. 38: such person shall be deemed to be a Forest Officer within the meaning of the Act."
+   },
+   {
+    "q": "What is presumed about timber found moving on a route covered by transit rules?",
+    "options": [
+     "That it is private property",
+     "That it is timber or forest produce in transit, until the contrary is proved",
+     "That it is stolen",
+     "That it is confiscated"
+    ],
+    "answer": 1,
+    "why": "Sec. 39: it shall be presumed until the contrary is proved to be timber or forest produce in transit."
+   }
+  ]
+ },
+ "p-13": {
+  "remember": [
+   "Sec. 40 breach of rules: jail up to six months, or fine up to Rs 500, or both.",
+   "Sec. 41: pass-holder failing to produce timber: jail up to one month or fine up to Rs 100 or both.",
+   "Drift timber is deemed Government property until right and title is proved."
+  ],
+  "questions": [
+   {
+    "q": "What is the penalty under Sec. 40 for breaching transit rules?",
+    "options": [
+     "Jail up to six months, or fine up to Rs 500, or both",
+     "Jail up to one month, or fine up to Rs 100",
+     "Jail up to two years, or fine up to Rs 1000",
+     "Fine up to Rs 200 only"
+    ],
+    "answer": 0,
+    "why": "Sec. 40: imprisonment up to six months, or fine up to five hundred rupees, or both."
+   },
+   {
+    "q": "What is the penalty under Sec. 41 for a pass-holder failing to produce timber?",
+    "options": [
+     "Jail up to six months, or fine up to Rs 500",
+     "Fine up to Rs 1000",
+     "Jail up to one year",
+     "Jail up to one month, or fine up to Rs 100, or both"
+    ],
+    "answer": 3,
+    "why": "Sec. 41: imprisonment up to one month or fine up to one hundred rupees or both."
+   },
+   {
+    "q": "Whose property is drift timber deemed to be until a claim is proved?",
+    "options": [
+     "The finder's",
+     "The nearest panchayat's",
+     "Government's",
+     "The Collector's personally"
+    ],
+    "answer": 2,
+    "why": "Sec. 42: it is deemed Government property unless and until a person establishes right and title."
+   },
+   {
+    "q": "What is the minimum time for a written claim after the DFO's Gazette notice under Sec. 43?",
+    "options": [
+     "Not less than seven days",
+     "Not less than one month",
+     "Not more than fourteen days",
+     "Not less than six months"
+    ],
+    "answer": 1,
+    "why": "Sec. 43: claim within a period of not less than one month from the date of the notice."
+   }
+  ]
+ },
+ "p-14": {
+  "remember": [
+   "Claimant to state his case within 14 days of service of the notice (Sec. 43).",
+   "Suit within one month of service of the order (Sec. 44).",
+   "Unclaimed timber vests in Government; no wild elephant may be killed without sanction."
+  ],
+  "questions": [
+   {
+    "q": "Within what time must a person respond to the notice served under Sec. 43?",
+    "options": [
+     "Fourteen days from service",
+     "Seven days",
+     "Thirty days",
+     "Ninety days"
+    ],
+    "answer": 0,
+    "why": "Sec. 43: within fourteen days from the date of service of such notice."
+   },
+   {
+    "q": "Within what time may a suit be instituted to recover possession under Sec. 44?",
+    "options": [
+     "Fourteen days",
+     "Three months",
+     "Six months",
+     "One month from service of the order"
+    ],
+    "answer": 3,
+    "why": "Sec. 44: within one month from the date of service of the order."
+   },
+   {
+    "q": "What happens to unclaimed drift timber under Sec. 45?",
+    "options": [
+     "It is auctioned by the Collector only",
+     "It goes to the finder",
+     "Ownership vests in Government",
+     "It is destroyed"
+    ],
+    "answer": 2,
+    "why": "Sec. 45: the ownership of such timber shall vest in the Government."
+   },
+   {
+    "q": "Can a wild elephant be killed, wounded or captured without Government sanction under Sec. 48?",
+    "options": [
+     "Yes, anywhere",
+     "No, except as the Act provides",
+     "Yes, by the Ranger",
+     "Yes, on private land"
+    ],
+    "answer": 1,
+    "why": "Sec. 48: no wild elephant shall be killed, wounded or captured in the State except as the Act provides, with sanction."
+   }
+  ]
+ },
+ "p-15": {
+  "remember": [
+   "Killing a wild elephant: jail up to two years, or fine up to Rs 3000, or both, per animal.",
+   "Elephants and tusks are Government property and must be delivered to the nearest Forest or Police Officer.",
+   "A Forest or Police Officer may seize; he must mark the property and report to the Magistrate."
+  ],
+  "questions": [
+   {
+    "q": "What is the penalty under Sec. 49 for killing a wild elephant?",
+    "options": [
+     "Jail up to two years, or fine up to Rs 3000, or both, for each animal",
+     "Jail up to six months, or fine up to Rs 500",
+     "Jail 1 to 5 years and fine Rs 1000 to Rs 5000",
+     "Fine up to Rs 200 only"
+    ],
+    "answer": 0,
+    "why": "Sec. 49: imprisonment up to two years or fine up to three thousand rupees or both for each animal."
+   },
+   {
+    "q": "Whose property are elephants' tusks under Sec. 50?",
+    "options": [
+     "The finder's",
+     "The landowner's",
+     "The Collector's personally",
+     "Government's, to be delivered to the nearest Forest or Police Officer"
+    ],
+    "answer": 3,
+    "why": "Sec. 50: they shall be regarded as Government property and delivered to the nearest Forest or Police Officer."
+   },
+   {
+    "q": "Who may seize forest produce and tools used in an offence under Sec. 52?",
+    "options": [
+     "Only the Magistrate",
+     "Only a Ranger",
+     "Any Forest Officer or Police Officer",
+     "Only the Collector"
+    ],
+    "answer": 2,
+    "why": "Sec. 52: property may be seized by any Forest Officer or Police Officer."
+   },
+   {
+    "q": "What must the seizing officer do after seizure under Sec. 52?",
+    "options": [
+     "Sell it at once",
+     "Mark the property as seized and report to the Magistrate as soon as may be",
+     "Hand it back to the owner",
+     "Report only to the Collector"
+    ],
+    "answer": 1,
+    "why": "Sec. 52: he places a mark indicating seizure and reports the seizure to the Magistrate."
+   }
+  ]
+ },
+ "p-16": {
+  "remember": [
+   "Release of seized property: Forest Officer not below Ranger (Sec. 53).",
+   "On conviction the Magistrate may confiscate produce and tools, boats, vehicles, cattle used.",
+   "Sec. 57: no order before one month from seizure when offender is unknown."
+  ],
+  "questions": [
+   {
+    "q": "Which Forest Officer may release seized property under Sec. 53?",
+    "options": [
+     "Not below the rank of Ranger",
+     "Not below Forest Guard",
+     "Not below Conservator of Forests",
+     "Only the Collector"
+    ],
+    "answer": 0,
+    "why": "Sec. 53: a Forest Officer of a rank not inferior to that of the Ranger."
+   },
+   {
+    "q": "What is liable to confiscation by the convicting Magistrate under Sec. 55?",
+    "options": [
+     "Only the forest produce",
+     "Only the offender's house",
+     "Only the vehicles",
+     "Forest produce and the tools, boats, vehicles and cattle used in the offence"
+    ],
+    "answer": 3,
+    "why": "Sec. 55: produce and tools, ropes, chains, boats, vehicles, cattle or other articles used are liable to confiscation."
+   },
+   {
+    "q": "When the offender is unknown, what is the earliest a confiscation order may be made under Sec. 57?",
+    "options": [
+     "Immediately",
+     "After seven days",
+     "After one month from seizure",
+     "After six months"
+    ],
+    "answer": 2,
+    "why": "Sec. 57: no such order until the expiration of one month from the date of seizing."
+   },
+   {
+    "q": "May perishable seized property be sold under Sec. 58?",
+    "options": [
+     "No, it must be kept until trial",
+     "Yes, the Magistrate may order sale, and proceeds go to the Treasury",
+     "Yes, but only by the Collector",
+     "Yes, and the proceeds go to the officer"
+    ],
+    "answer": 1,
+    "why": "Sec. 58: the Magistrate may direct sale of property subject to speedy and natural decay; proceeds are remitted to the Treasury."
+   }
+  ]
+ },
+ "p-17": {
+  "remember": [
+   "Appeal against confiscation orders under Sec. 55, 56, 57: two months (Sec. 59).",
+   "Property vests in Government free from encumbrances after the appeal period or confirmation.",
+   "Sec. 61A: an officer not below Assistant Conservator of Forests may order confiscation, with or without prosecution."
+  ],
+  "questions": [
+   {
+    "q": "Within what time may an appeal be presented against an order under Sec. 55, 56 or 57?",
+    "options": [
+     "Two months from the order",
+     "Thirty days",
+     "Ninety days",
+     "Six months"
+    ],
+    "answer": 0,
+    "why": "Sec. 59: within two months from the date of the order."
+   },
+   {
+    "q": "When does confiscated property vest in Government under Sec. 60?",
+    "options": [
+     "Immediately on seizure",
+     "Only after the Collector approves",
+     "After one year",
+     "After the appeal period ends with no appeal, or after the appellate court confirms the order"
+    ],
+    "answer": 3,
+    "why": "Sec. 60: it vests in Government free from all encumbrances."
+   },
+   {
+    "q": "Who may direct immediate release of seized property under Sec. 61, and when?",
+    "options": [
+     "A Ranger, within seven days",
+     "The Collector only",
+     "An officer not below Assistant Conservator of Forests holding charge of a Division, at any time",
+     "Any Forest Guard, at any time"
+    ],
+    "answer": 2,
+    "why": "Sec. 61: a Forest Officer not below ACF holding charge of a Forest Division may direct release at any time."
+   },
+   {
+    "q": "May an authorised officer order confiscation under Sec. 61A without a prosecution?",
+    "options": [
+     "No, a conviction is needed first",
+     "Yes, whether or not a prosecution is instituted",
+     "Only after the Magistrate approves",
+     "Only if the offender is unknown"
+    ],
+    "answer": 1,
+    "why": "Sec. 61A: he may order confiscation whether or not a prosecution is instituted."
+   },
+   {
+    "q": "Before whom must the seizing officer produce the property under Sec. 61A?",
+    "options": [
+     "An officer authorised by Gazette notification, not below Assistant Conservator of Forests",
+     "The nearest Police Station",
+     "A Magistrate of the Third Class",
+     "The Ranger of the area"
+    ],
+    "answer": 0,
+    "why": "Sec. 61A: produced before an authorised officer not below the rank of Assistant Conservator of Forests."
+   }
+  ]
+ },
+ "p-18": {
+  "remember": [
+   "Before confiscation: written notice of grounds, chance to reply in writing, reasonable hearing (Sec. 61B).",
+   "Revision (Sec. 61C): officer not below Conservator of Forests, within 30 days, suo motu.",
+   "Appeal (Sec. 61D): to the District Judge within 30 days of communication."
+  ],
+  "questions": [
+   {
+    "q": "What must the owner be given before confiscation under Sec. 61A, as per Sec. 61B?",
+    "options": [
+     "A written notice of grounds, a chance to reply in writing, and a reasonable hearing",
+     "Only an oral warning",
+     "Only a notice to the Police",
+     "A fine receipt"
+    ],
+    "answer": 0,
+    "why": "Sec. 61B: notice of grounds, an opportunity of representation in writing within reasonable time, and a reasonable opportunity of being heard."
+   },
+   {
+    "q": "Who may call for the record of a Sec. 61A order on his own motion under Sec. 61C?",
+    "options": [
+     "Any Ranger",
+     "The Collector",
+     "An Assistant Conservator of Forests",
+     "A Forest Officer not below Conservator of Forests authorised by notification"
+    ],
+    "answer": 3,
+    "why": "Sec. 61C: any Forest Officer not below Conservator of Forests authorised by Gazette notification, within thirty days."
+   },
+   {
+    "q": "Within what time must a revision be started under Sec. 61C?",
+    "options": [
+     "Within seven days",
+     "Within two months",
+     "Before expiry of thirty days from the order",
+     "Within six months"
+    ],
+    "answer": 2,
+    "why": "Sec. 61C: before the expiry of thirty days from the date of the order."
+   },
+   {
+    "q": "Where does an appeal against a Sec. 61A order lie under Sec. 61D?",
+    "options": [
+     "To the High Court, within ninety days",
+     "To the District Judge, within thirty days of communication",
+     "To the Collector, within two months",
+     "To the Magistrate, within fourteen days"
+    ],
+    "answer": 1,
+    "why": "Sec. 61D: appeal to the District Judge within thirty days from the date of communication of the order."
+   },
+   {
+    "q": "When may an owner get the tools or vehicle released under Sec. 61B?",
+    "options": [
+     "If he proves it was used without the knowledge or connivance of himself, his agent and the person in charge, and reasonable precautions were taken",
+     "If he pays a fine of Rs 100",
+     "If he is a Government servant",
+     "If he is a first offender"
+    ],
+    "answer": 0,
+    "why": "Sec. 61B: the owner must prove use without knowledge or connivance of himself, his agent and the person in charge."
+   }
+  ]
+ },
+ "p-19": {
+  "remember": [
+   "The District Judge's order in a Sec. 61D appeal is final.",
+   "Confiscation does not stop punishment under the Act (Sec. 61E).",
+   "Confiscated property vests in Government when the order becomes final (Sec. 61F)."
+  ],
+  "questions": [
+   {
+    "q": "Is the District Judge's order under Sec. 61D final?",
+    "options": [
+     "Yes, it is final",
+     "No, it can be appealed to the High Court in ninety days",
+     "No, it can be revised by the Collector",
+     "Only if the amount is above Rs 1000"
+    ],
+    "answer": 0,
+    "why": "Sec. 61D(2): an order of the District Judge shall be final."
+   },
+   {
+    "q": "Does confiscation prevent punishment under the Act?",
+    "options": [
+     "Yes, it replaces punishment",
+     "Yes, for first offenders",
+     "Only for fines, not jail",
+     "No, punishment can still be imposed"
+    ],
+    "answer": 3,
+    "why": "Sec. 61E: confiscation shall not prevent the infliction of any punishment the person is liable to under the Act."
+   },
+   {
+    "q": "When does confiscated property vest in Government under Sec. 61F?",
+    "options": [
+     "On the date of seizure",
+     "After one year",
+     "When the order has become final, free from all encumbrances",
+     "On the Collector's approval"
+    ],
+    "answer": 2,
+    "why": "Sec. 61F: when the order becomes final, the property vests in Government free from all encumbrances."
+   },
+   {
+    "q": "What is the penalty under Sec. 62 for altering or defacing a boundary mark?",
+    "options": [
+     "Jail up to six months, or fine up to Rs 500",
+     "Jail up to two years, or fine up to Rs 1000, or both",
+     "Jail up to one month, or fine up to Rs 100",
+     "Jail 1 to 5 years and fine Rs 1000 to Rs 5000"
+    ],
+    "answer": 1,
+    "why": "Sec. 62: imprisonment up to two years, or fine up to one thousand rupees, or both."
+   }
+  ]
+ },
+ "p-20": {
+  "remember": [
+   "Sec. 62 offences: unlawfully affixing a Forest Officer's mark; altering, defacing or obliterating marks.",
+   "Arrest without warrant (Sec. 63): when the suspect refuses or gives false name and residence, or may abscond.",
+   "Bail (Sec. 64): Forest Officer not below Ranger, on bond to appear."
+  ],
+  "questions": [
+   {
+    "q": "Which act is an offence relating to marks under Sec. 62?",
+    "options": [
+     "Unlawfully affixing to timber a mark used by Forest Officers",
+     "Selling marked timber at a market",
+     "Measuring timber",
+     "Stacking timber in a depot"
+    ],
+    "answer": 0,
+    "why": "Sec. 62: unlawfully affixing a mark used by Forest Officers, or altering, defacing or obliterating a mark placed by their authority."
+   },
+   {
+    "q": "Who may arrest without warrant under Sec. 63?",
+    "options": [
+     "Only a Magistrate",
+     "Only the Collector",
+     "Only a Ranger",
+     "Any Forest Officer or Police Officer"
+    ],
+    "answer": 3,
+    "why": "Sec. 63: any Forest Officer or Police Officer may arrest, without Magistrate's orders and without a warrant."
+   },
+   {
+    "q": "Where must a person arrested under Sec. 63 be taken?",
+    "options": [
+     "To the Collector's office",
+     "To the nearest Forest Office",
+     "Forthwith to the nearest Police Station",
+     "To the District Court"
+    ],
+    "answer": 2,
+    "why": "Sec. 63: he is informed of the grounds as soon as may be and taken or sent forthwith to the nearest Police Station."
+   },
+   {
+    "q": "Who may release an arrested person on bail under Sec. 64?",
+    "options": [
+     "Any Forest Guard",
+     "A Forest Officer not below Ranger, on a bond to appear",
+     "Only the District Judge",
+     "The Collector only"
+    ],
+    "answer": 1,
+    "why": "Sec. 64: a Forest Officer not inferior to a Ranger may release on bail on the person executing a bond to appear."
+   }
+  ]
+ }
+}

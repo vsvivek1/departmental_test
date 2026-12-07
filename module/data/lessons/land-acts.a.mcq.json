@@ -1,0 +1,1278 @@
+{
+ "p-01": {
+  "remember": [
+   "The Land Conservancy Act checks unauthorised occupation of Government lands.",
+   "It extends to the whole of Kerala and repealed the TC Act 1951 and Madras Act 1905 (Malabar)."
+  ],
+  "questions": [
+   {
+    "q": "What is the aim of the Kerala Land Conservancy Act?",
+    "options": [
+     "To collect tax on private lands",
+     "To check unauthorised occupation of Government lands",
+     "To survey all private holdings",
+     "To grant pattas to landless people"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Preamble."
+   },
+   {
+    "q": "Where does the Land Conservancy Act apply?",
+    "options": [
+     "Only Malabar area",
+     "Only Travancore-Cochin area",
+     "Only municipal areas",
+     "The whole of the State of Kerala"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 1."
+   },
+   {
+    "q": "Which Act did it repeal in Malabar?",
+    "options": [
+     "The Madras Land Encroachment Act, 1905",
+     "The Madras Land Tax Act, 1905",
+     "The Malabar Tenancy Act, 1951",
+     "The Cochin Land Conservancy Act, 1905"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 2."
+   },
+   {
+    "q": "Which older Act of Travancore-Cochin was repealed by this Act?",
+    "options": [
+     "The Travancore-Cochin Land Tax Act, 1951",
+     "The Travancore Land Conservancy Act, 1905",
+     "The Travancore-Cochin Land Conservancy Act, 1951",
+     "The Cochin Land Encroachment Act, 1957"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 2."
+   }
+  ]
+ },
+ "p-02": {
+  "remember": [
+   "High-water mark: highest point reached by the ordinary spring tide at any season.",
+   "Poramboke is unassessed Government land for public purposes."
+  ],
+  "questions": [
+   {
+    "q": "What is the high-water mark?",
+    "options": [
+     "The lowest point of the neap tide",
+     "The average level of all tides in a year",
+     "The highest point reached by the ordinary spring tide at any season of the year",
+     "The highest flood level of a river"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 3 (Explanation II)."
+   },
+   {
+    "q": "Are abandoned or relinquished lands Government property?",
+    "options": [
+     "Yes, they are Government property",
+     "No, they stay private property",
+     "Only if abandoned for ten years",
+     "Only if the Collector orders so"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 3 (Explanation I)."
+   },
+   {
+    "q": "What is poramboke?",
+    "options": [
+     "Assessed land held by a tenant",
+     "Land held by a temple",
+     "Private land used by the public",
+     "Unassessed land which is the property of Government"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 4(1)."
+   },
+   {
+    "q": "Which of these is an example of poramboke?",
+    "options": [
+     "Registered house sites",
+     "Burial grounds",
+     "Private paddy fields",
+     "Assessed garden land"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 4(1)."
+   }
+  ]
+ },
+ "p-03": {
+  "remember": [
+   "An occupant is a person actually in possession of Government land.",
+   "No occupation of Government land without permission, poramboke or not.",
+   "Wall, fence, building or overhanging structure counts as occupation; licence needed."
+  ],
+  "questions": [
+   {
+    "q": "Who is an occupant under the Act?",
+    "options": [
+     "Any registered holder of private land",
+     "A person actually in possession or occupation of land that is Government property",
+     "Only a tenant paying assessment",
+     "Only a person with a licence"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 4(2)."
+   },
+   {
+    "q": "Can anyone occupy Government land without permission?",
+    "options": [
+     "Yes, if it is not poramboke",
+     "Yes, if no crop is raised",
+     "No, permission of the Government or empowered officer is needed, even for non-poramboke",
+     "Yes, for up to one year"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 5."
+   },
+   {
+    "q": "Does building a wall or fence on Government land amount to occupation?",
+    "options": [
+     "Yes, it is deemed occupation, even if temporary",
+     "No, only crops count",
+     "No, only permanent buildings count",
+     "Only if it is on poramboke"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 5 (Explanation)."
+   },
+   {
+    "q": "What is needed to build a wall or fence on Government land?",
+    "options": [
+     "A permit from the Panchayat only",
+     "A notice to the Village Officer",
+     "A decree of the civil court",
+     "A licence from the Government or an empowered officer"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 5(2)."
+   }
+  ]
+ },
+ "p-04": {
+  "remember": [
+   "Earth, sand, metal, laterite, lime-shell: no removal without permit.",
+   "Fine for metal, laterite, lime-shell: up to Rs 50 (Collector).",
+   "Earth or sand: Rs 100 first offence, Rs 200 later."
+  ],
+  "questions": [
+   {
+    "q": "What is needed to remove earth, laterite or lime-shell from Government land?",
+    "options": [
+     "A licence from the Village Officer",
+     "A permit from the Government",
+     "No permission, if for personal use",
+     "Consent of the neighbouring owners"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 6(1)."
+   },
+   {
+    "q": "What fine can the Collector impose for unauthorised removal of metal, laterite or lime-shell?",
+    "options": [
+     "Not exceeding one hundred rupees",
+     "Not exceeding five hundred rupees",
+     "Not exceeding two hundred rupees",
+     "Not exceeding fifty rupees"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 6(3)."
+   },
+   {
+    "q": "What is the fine for unauthorised removal of earth or sand for a first offence?",
+    "options": [
+     "Not exceeding one hundred rupees",
+     "Not exceeding fifty rupees",
+     "Not exceeding two hundred rupees",
+     "Not exceeding five hundred rupees"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 6(3A)."
+   },
+   {
+    "q": "Who is an agricultural labourer under Sec. 6?",
+    "options": [
+     "A person who owns paddy land",
+     "A person who leases land from the Government",
+     "A person whose principal livelihood is wages from agricultural operations",
+     "A person who trades in farm produce"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 6(4)."
+   }
+  ]
+ },
+ "p-05": {
+  "remember": [
+   "Unauthorised occupation: fine up to Rs 200 plus up to Rs 200 per day.",
+   "Structure without licence: magistrate, fine up to Rs 200.",
+   "Collector fixes assessment for non-poramboke occupation."
+  ],
+  "questions": [
+   {
+    "q": "What fine can the Collector impose for unauthorised occupation of Government land?",
+    "options": [
+     "Up to fifty rupees",
+     "Up to one hundred rupees",
+     "Up to two hundred rupees",
+     "Up to five hundred rupees"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 7(1)."
+   },
+   {
+    "q": "What is the additional fine for each day the contravention continues?",
+    "options": [
+     "Not exceeding two hundred rupees per day",
+     "Not exceeding fifty rupees per day",
+     "Not exceeding twenty rupees per day",
+     "Not exceeding one hundred rupees per day"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 7(1)."
+   },
+   {
+    "q": "Who punishes a person who builds a wall in breach of Sec. 5(2)?",
+    "options": [
+     "The Collector, by summary order",
+     "The Tahsildar, by notice",
+     "The Board of Revenue",
+     "A magistrate, on conviction"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 7(2)."
+   },
+   {
+    "q": "Is a tenant holding over after the lease expires liable to fine?",
+    "options": [
+     "No, only trespassers are liable",
+     "Yes, under Sec. 7",
+     "No, he pays only rent",
+     "Only if the lease was for over a year"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 7 (Explanation)."
+   },
+   {
+    "q": "Who fixes assessment on unauthorised occupation of non-poramboke land?",
+    "options": [
+     "The Village Officer",
+     "The Collector, at the rate prescribed by Government",
+     "The Tahsildar alone",
+     "The Board of Revenue"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 8(1)."
+   }
+  ]
+ },
+ "p-06": {
+  "remember": [
+   "Assessment gives no right of occupancy.",
+   "Occupation for any part of a financial year counts for the whole year.",
+   "Tree destruction: damages up to 3 times value."
+  ],
+  "questions": [
+   {
+    "q": "Does paying assessment confer a right of occupancy?",
+    "options": [
+     "Yes, after one year",
+     "Yes, if paid in full",
+     "No, it does not",
+     "Only on non-poramboke land"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 8(2)."
+   },
+   {
+    "q": "How is occupation for part of a financial year treated for assessment?",
+    "options": [
+     "As occupation for the whole financial year",
+     "As occupation for that part only",
+     "As occupation for six months",
+     "As occupation for the next year"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 8 (Explanation)."
+   },
+   {
+    "q": "What damages can be adjudged for destroying a Government tree?",
+    "options": [
+     "Up to the value of the tree only",
+     "Up to twice the value of the tree",
+     "Up to five times the value of the tree",
+     "Up to three times the value of the tree"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 10."
+   },
+   {
+    "q": "Who can summarily evict an unauthorised occupant?",
+    "options": [
+     "The Village Officer",
+     "The Collector",
+     "The civil court",
+     "The Board of Revenue"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 11(1)."
+   }
+  ]
+ },
+ "p-07": {
+  "remember": [
+   "Resisting eviction: Civil Jail up to 30 days.",
+   "Before any order, notice to the affected person and record his evidence.",
+   "Enquiry by an officer not below Deputy Tahsildar."
+  ],
+  "questions": [
+   {
+    "q": "What is the maximum Civil Jail term for resisting eviction?",
+    "options": [
+     "Fifteen days",
+     "Sixty days",
+     "Six months",
+     "Thirty days"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 11(2)."
+   },
+   {
+    "q": "When may the Collector take urgent action to evict?",
+    "options": [
+     "When he thinks it is expedient in the public interest",
+     "Whenever the occupant is a tenant",
+     "Only after a court order",
+     "Only on poramboke land"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 11(3)."
+   },
+   {
+    "q": "What must the Collector do before passing an order under the Act?",
+    "options": [
+     "Take the consent of the Government",
+     "Publish it in the Gazette",
+     "Give notice to the person likely to be affected and record his evidence",
+     "Obtain a magistrate's warrant"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 12."
+   },
+   {
+    "q": "Who may hold the enquiry on the Collector's behalf?",
+    "options": [
+     "Any Village Officer",
+     "A Revenue Inspector",
+     "A subordinate officer not below the rank of Deputy Tahsildar",
+     "An officer not below Tahsildar only"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 12."
+   }
+  ]
+ },
+ "p-08": {
+  "remember": [
+   "Rules laid before Assembly for fourteen days in session.",
+   "Fines and assessments recovered as arrears of land revenue.",
+   "Appeal or revision within thirty days of receipt."
+  ],
+  "questions": [
+   {
+    "q": "For how long are rules placed before the Assembly?",
+    "options": [
+     "Fourteen days, when it is in session",
+     "Seven days",
+     "Thirty days",
+     "Sixty days"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 13(2)."
+   },
+   {
+    "q": "How are fines and assessments recovered?",
+    "options": [
+     "By civil suit",
+     "Through the criminal court",
+     "By attachment of crops only",
+     "As arrears of land revenue under the Revenue Recovery Act"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 14."
+   },
+   {
+    "q": "Who may be authorised to exercise a Collector's powers?",
+    "options": [
+     "Only the Tahsildar",
+     "Any officer notified by Government, including Secretaries of Panchayats and Municipalities",
+     "Only the Revenue Divisional Officer",
+     "Only the District Judge"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 15."
+   },
+   {
+    "q": "What is the time limit to appeal or seek revision?",
+    "options": [
+     "Fifteen days",
+     "Thirty days from the date the order was received",
+     "Sixty days",
+     "Ninety days"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 17(1)."
+   }
+  ]
+ },
+ "p-09": {
+  "remember": [
+   "Suo motu revision not after one year from the order.",
+   "Appeal from Collector's order to Board of Revenue.",
+   "Civil courts barred from eviction and recovery matters."
+  ],
+  "questions": [
+   {
+    "q": "After how long can the Collector not start suo motu revision?",
+    "options": [
+     "After thirty days",
+     "After six months",
+     "After the expiry of one year from the date of the order",
+     "After three years"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 17(3)."
+   },
+   {
+    "q": "Who hears an appeal from the Collector's order?",
+    "options": [
+     "The Board of Revenue",
+     "The District Court",
+     "The High Court",
+     "The Tahsildar"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 16(3)."
+   },
+   {
+    "q": "Within what time must a suit against the Government over an order be filed?",
+    "options": [
+     "Within thirty days",
+     "Within six months",
+     "Within three years",
+     "Within one year from the date the cause of action arose"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 20."
+   },
+   {
+    "q": "Can a civil court try a suit for eviction of an unauthorised occupant under this Act?",
+    "options": [
+     "Yes, always",
+     "No, Sec. 20A bars its jurisdiction",
+     "Yes, if the value is small",
+     "Only the District Court can"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Conservancy Act 1957, Sec. 20A."
+   }
+  ]
+ },
+ "p-10": {
+  "remember": [
+   "Kerala Land Tax Act, 1961; whole of Kerala.",
+   "Travancore-Cochin from 1 April 1956; Malabar from 1 September 1957.",
+   "Not applicable to Government lands and Sreepandaravaka lands."
+  ],
+  "questions": [
+   {
+    "q": "What is the short title of the 1961 land tax law?",
+    "options": [
+     "The Kerala Land Revenue Act, 1961",
+     "The Kerala Land Tax Act, 1955",
+     "The Kerala Basic Tax Act, 1961",
+     "The Kerala Land Tax Act, 1961"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 1."
+   },
+   {
+    "q": "From when did the Act apply in the former Travancore-Cochin State?",
+    "options": [
+     "1 April 1956",
+     "1 September 1957",
+     "1 April 1961",
+     "1 January 1956"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 1."
+   },
+   {
+    "q": "From when did the Act apply in the Malabar area?",
+    "options": [
+     "1 April 1956",
+     "1 November 1956",
+     "1 September 1957",
+     "1 April 1957"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 1."
+   },
+   {
+    "q": "To which lands does the Act not apply?",
+    "options": [
+     "Lands of private temples",
+     "Lands held by tenants",
+     "Lands belonging to the Government",
+     "Garden lands in Malabar"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 2."
+   },
+   {
+    "q": "How can the Government exempt land of a public body?",
+    "options": [
+     "By notification in the Gazette, if exemption is necessary in the public interest",
+     "By a resolution of the Assembly",
+     "By order of the Collector",
+     "By an order of the High Court"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 2."
+   }
+  ]
+ },
+ "p-11": {
+  "remember": [
+   "Exemption notifications laid before Assembly not less than fourteen days.",
+   "Landholder: cultivating tenant, kanam tenant, or registered holder.",
+   "Basic tax means tax imposed under this Act."
+  ],
+  "questions": [
+   {
+    "q": "For how long must exemption notifications be laid before the Legislative Assembly?",
+    "options": [
+     "Not less than seven days",
+     "Not less than thirty days",
+     "Not less than sixty days",
+     "Not less than fourteen days"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 2."
+   },
+   {
+    "q": "What is basic tax?",
+    "options": [
+     "The tax on buildings",
+     "The tax imposed under the provisions of this Act",
+     "The water cess on land",
+     "The tax paid to the jenmi"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   },
+   {
+    "q": "Who is the landholder of land held by a cultivating tenant?",
+    "options": [
+     "The jenmi",
+     "The cultivating tenant",
+     "The registered holder",
+     "The Government"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   },
+   {
+    "q": "Who is the landholder of land in the possession of a kanam tenant?",
+    "options": [
+     "The jenmi of the land",
+     "The Devaswom",
+     "The kanam tenant, as defined in the Kanam Tenancy Act, 1955",
+     "The Village Officer"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   }
+  ]
+ },
+ "p-12": {
+  "remember": [
+   "Landholder of other land: registered holder for the time being.",
+   "Oodukur holdings are recognised by customary law.",
+   "Basic tax is a general revenue settlement."
+  ],
+  "questions": [
+   {
+    "q": "Who is the landholder of any other land (not held by tenants)?",
+    "options": [
+     "The registered holder for the time being",
+     "The Village Officer",
+     "The first owner of the land",
+     "The Collector"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   },
+   {
+    "q": "What are Oodukur holdings?",
+    "options": [
+     "Holdings of temples",
+     "Holdings of the Government",
+     "Holdings of kanam tenants",
+     "Holdings recognised as such by customary law"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   },
+   {
+    "q": "Who is the prescribed authority?",
+    "options": [
+     "The Collector of each district",
+     "The authority appointed by Government by Gazette notification",
+     "The Village Officer",
+     "The Board of Revenue"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 3."
+   },
+   {
+    "q": "How is the arrangement for basic tax treated?",
+    "options": [
+     "As a temporary levy",
+     "As a local tax",
+     "As a tax in lieu of rent",
+     "As a general revenue settlement of the State"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 4."
+   }
+  ]
+ },
+ "p-13": {
+  "remember": [
+   "Basic tax in lieu of land revenue for Cochin incorporated Devaswoms.",
+   "Charged on all lands; paid by landholder.",
+   "Unpaid tax is public revenue due on land under Revenue Recovery Act."
+  ],
+  "questions": [
+   {
+    "q": "What does basic tax replace for incorporated Devaswoms in the Cochin area?",
+    "options": [
+     "The land revenue assessment charged immediately before the Act began",
+     "The jenmikaram",
+     "The melvaram",
+     "The irrigation cess"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 4."
+   },
+   {
+    "q": "On which lands is basic tax charged?",
+    "options": [
+     "Only agricultural lands",
+     "Only assessed lands",
+     "All lands, of whatever description and held under whatever tenure",
+     "Only lands held by jenmies"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 5."
+   },
+   {
+    "q": "Who pays the basic tax on a land?",
+    "options": [
+     "The Village Officer",
+     "The Collector",
+     "The landholder of that land",
+     "The jenmi always"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 5."
+   },
+   {
+    "q": "How is unpaid basic tax recovered?",
+    "options": [
+     "As public revenue due on land under the Revenue Recovery Act",
+     "By a civil suit",
+     "By a criminal case",
+     "By the Board of Revenue only"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 5."
+   }
+  ]
+ },
+ "p-14": {
+  "remember": [
+   "Rate: Rs 1 Panchayat, Rs 2 Town Panchayat/Municipal Council, Rs 4 Corporation per Are.",
+   "From 1983-84: Rs 20 per hectare per year.",
+   "One-fifth of gross income when income is low."
+  ],
+  "questions": [
+   {
+    "q": "What is the original basic tax rate per Are per annum in Municipal Corporation areas?",
+    "options": [
+     "One rupee",
+     "Two rupees",
+     "Eight rupees",
+     "Four rupees"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "What is the original rate per Are per annum in Panchayat areas?",
+    "options": [
+     "Two rupees",
+     "One rupee",
+     "Four rupees",
+     "Fifty paise"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "What is the rate of basic tax from the financial year 1983-84?",
+    "options": [
+     "Ten rupees per hectare per annum",
+     "Twenty rupees per hectare per annum",
+     "Twenty rupees per Are per annum",
+     "Fifty rupees per hectare per annum"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "At what fraction of gross income does the prescribed authority fix the tax when income is low?",
+    "options": [
+     "One-tenth of the gross income",
+     "One-third of the gross income",
+     "One-fifth of the gross income",
+     "One-half of the gross income"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   }
+  ]
+ },
+ "p-15": {
+  "remember": [
+   "Gross income: actual or what could be made with due diligence, whichever is higher.",
+   "Application for rate within four months; orders within six months."
+  ],
+  "questions": [
+   {
+    "q": "What does gross income mean for basic tax?",
+    "options": [
+     "The actual gross income or that possible with due diligence, whichever is higher",
+     "The actual gross income only",
+     "The average of the past three years",
+     "The income that is lower of the two"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "How are lands in the same survey number held by one landholder treated?",
+    "options": [
+     "As separate units",
+     "As a unit only if above one hectare",
+     "As exempt from tax",
+     "As a single unit for calculating gross income"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "Within what time must an application to fix the basic tax rate be made?",
+    "options": [
+     "Within thirty days",
+     "Within four months of publication of the Gazette notification",
+     "Within six months",
+     "Within one year"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   },
+   {
+    "q": "Within what time should the prescribed authority pass orders on the application?",
+    "options": [
+     "Within four months",
+     "Within three months",
+     "Within one year",
+     "Within six months from the applicant's first appearance"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 6."
+   }
+  ]
+ },
+ "p-16": {
+  "remember": [
+   "Provisional notice of demand: land extent, rate, amount, person liable.",
+   "Objection time: not less than fifteen days.",
+   "Unsurveyed lands: provisional assessment."
+  ],
+  "questions": [
+   {
+    "q": "What does a provisional notice of demand under Sec. 6A specify?",
+    "options": [
+     "The extent of land, rate and amount of tax, and the persons liable",
+     "Only the amount of tax",
+     "Only the name of the landholder",
+     "The market value of the land"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 6A."
+   },
+   {
+    "q": "What is the minimum time allowed to object to the notice?",
+    "options": [
+     "Not less than seven days",
+     "Not less than thirty days",
+     "Not less than fifteen days from receipt",
+     "Not less than sixty days"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 6A."
+   },
+   {
+    "q": "Who may make a provisional assessment on unsurveyed lands?",
+    "options": [
+     "The Village Officer",
+     "The Collector alone",
+     "The prescribed authority",
+     "The Government"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 7."
+   },
+   {
+    "q": "How is tax under a provisional assessment recovered?",
+    "options": [
+     "In the same manner as the basic tax",
+     "By civil suit only",
+     "As a fine by a magistrate",
+     "By sale of the crop only"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 7."
+   }
+  ]
+ },
+ "p-17": {
+  "remember": [
+   "Refund claim within ninety days of the final tax order.",
+   "Appeal to Collector of the district; tax must be paid first."
+  ],
+  "questions": [
+   {
+    "q": "What was the maximum tax for Travancore-Cochin from 1 April 1956 to 1 September 1957?",
+    "options": [
+     "Three rupees and fifty paise per hectare per annum",
+     "Three rupees and eighty-five paise per Are per annum",
+     "Five rupees per hectare per annum",
+     "Three rupees and eighty-five paise per hectare per annum"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 8."
+   },
+   {
+    "q": "Within what time can a refund of excess tax be claimed?",
+    "options": [
+     "Within thirty days",
+     "Within ninety days of the communication of the final order",
+     "Within sixty days",
+     "Within one year"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 8."
+   },
+   {
+    "q": "To whom does an appeal lie under the Land Tax Act?",
+    "options": [
+     "The Board of Revenue",
+     "The Collector of the district where the land is situated",
+     "The District Court",
+     "The prescribed authority"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 9."
+   },
+   {
+    "q": "What is the condition for an appeal?",
+    "options": [
+     "A fee of fifty rupees",
+     "Consent of the landholder",
+     "The tax must have been paid",
+     "Leave of the Government"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 9."
+   }
+  ]
+ },
+ "p-18": {
+  "remember": [
+   "Appeal fee Rs 5; within thirty days of order.",
+   "Reference to District Court within thirty days; District Judge's decision final."
+  ],
+  "questions": [
+   {
+    "q": "What is the appeal fee under Sec. 9?",
+    "options": [
+     "Five rupees",
+     "Two rupees",
+     "Ten rupees",
+     "One rupee"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 9."
+   },
+   {
+    "q": "What is the time limit for presenting an appeal?",
+    "options": [
+     "Fifteen days",
+     "Sixty days",
+     "Ninety days",
+     "Thirty days from receipt of the order"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 9."
+   },
+   {
+    "q": "Within what time can the assessee seek a reference to the District Court?",
+    "options": [
+     "Within fifteen days",
+     "Within thirty days of being served the appeal order",
+     "Within sixty days",
+     "Within one year"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 10."
+   },
+   {
+    "q": "How final is the District Judge's decision on a reference?",
+    "options": [
+     "It is subject to appeal to the Collector",
+     "It is subject to revision by the Board of Revenue",
+     "It is only advisory",
+     "It shall be final"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 10(4)."
+   }
+  ]
+ },
+ "p-19": {
+  "remember": [
+   "Board of Revenue revision: own motion, or on application within thirty days.",
+   "No tax-raising order without notice.",
+   "Jenmikaram and melvaram payable in addition to basic tax."
+  ],
+  "questions": [
+   {
+    "q": "Within what time can a party apply to the Board of Revenue for revision of the appellate order?",
+    "options": [
+     "Within thirty days from the date of the order",
+     "Within fifteen days",
+     "Within ninety days",
+     "Within one year"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 11."
+   },
+   {
+    "q": "When is notice required before a revision order?",
+    "options": [
+     "Before every order",
+     "Only before an order reducing tax",
+     "Before an order enhancing the tax rate or provisional assessment",
+     "Never, in revision"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 11."
+   },
+   {
+    "q": "Is jenmikaram payable in addition to basic tax?",
+    "options": [
+     "No, it is abolished",
+     "No, basic tax replaces it",
+     "Yes, it continues to be paid to the Jenmies",
+     "Only for Malabar lands"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 13."
+   },
+   {
+    "q": "Is melvaram payable in addition to basic tax?",
+    "options": [
+     "Yes, it continues to be paid to those entitled to it",
+     "No, it is merged in basic tax",
+     "No, it is paid to the Government",
+     "Only for Cochin lands"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 14."
+   }
+  ]
+ },
+ "p-20": {
+  "remember": [
+   "Irrigation or water cess not affected.",
+   "Good-faith acts of officers protected.",
+   "Rectify mistakes within four years; rules laid fourteen days."
+  ],
+  "questions": [
+   {
+    "q": "Does the Land Tax Act affect the power to levy irrigation or water cess?",
+    "options": [
+     "Yes, it abolishes the cess",
+     "Yes, the cess needs Assembly approval",
+     "Yes, basic tax includes the cess",
+     "No, the Government may levy or alter it as they deem fit"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Tax Act 1961, Sec. 15."
+   },
+   {
+    "q": "What protection do officers get under the Act?",
+    "options": [
+     "Immunity from all actions",
+     "No suit or prosecution for anything done in good faith under the Act",
+     "Protection only for the Collector",
+     "Protection only for three years"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 17."
+   },
+   {
+    "q": "Within what time can a mistake in an order be rectified?",
+    "options": [
+     "Within one year",
+     "Within four years from the date of the order",
+     "Within two years",
+     "Within six years"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Tax Act 1961, Sec. 18."
+   },
+   {
+    "q": "For how long must rules be laid before the Legislative Assembly?",
+    "options": [
+     "Not less than seven days",
+     "Not less than thirty days",
+     "Not less than fourteen days",
+     "Not less than sixty days"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Tax Act 1961, Sec. 20."
+   }
+  ]
+ },
+ "p-21": {
+  "remember": [
+   "Land Tax Act 1961 repealed the Land Tax Act 1955 and the Ordinance of 1961.",
+   "Land Relinquishment Act 1958: whole of Kerala.",
+   "Registered holder: name in revenue records as proprietor."
+  ],
+  "questions": [
+   {
+    "q": "Which laws did the Land Tax Act 1961 repeal?",
+    "options": [
+     "The Land Tax Act, 1955 and the Kerala Land Tax Ordinance, 1961",
+     "The Land Conservancy Act, 1957",
+     "The Land Tax Act, 1951 and the Ordinance of 1957",
+     "The Land Relinquishment Act, 1958"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Tax Act 1961, Sec. 21."
+   },
+   {
+    "q": "Where does the Land Relinquishment Act 1958 extend?",
+    "options": [
+     "Only Malabar",
+     "Only Travancore-Cochin",
+     "Only taluks notified by Government",
+     "The whole of the State of Kerala"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 1."
+   },
+   {
+    "q": "Who is a registered holder?",
+    "options": [
+     "A person in actual possession",
+     "A person whose name is registered in the revenue records as proprietor of the land",
+     "A person who pays tax to the jenmi",
+     "A tenant with a lease deed"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 2."
+   },
+   {
+    "q": "What is relinquishment for land held by a cultivating tenant?",
+    "options": [
+     "Surrender by the registered holder alone",
+     "Surrender by the tenant alone",
+     "Conditional surrender to the Government",
+     "Unconditional surrender, jointly by the registered holder, cultivating tenant and intermediaries, of all their rights"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 2."
+   }
+  ]
+ },
+ "p-22": {
+  "remember": [
+   "A registered holder may relinquish land in his possession and free of encumbrances.",
+   "Application to the RDO; RDO issues show-cause notice."
+  ],
+  "questions": [
+   {
+    "q": "Who can relinquish land to the Government, and on what condition?",
+    "options": [
+     "A registered holder, if the land is in his possession and free of encumbrances",
+     "Any tenant, if the land is in use",
+     "The Village Officer, if land is unassessed",
+     "A registered holder, even if the land is encumbered"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 3."
+   },
+   {
+    "q": "How is land held by a cultivating tenant relinquished?",
+    "options": [
+     "By the registered holder alone",
+     "By the cultivating tenant alone",
+     "Jointly by the registered holder, cultivating tenant and intermediaries, free of encumbrances",
+     "By the Collector on request"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 3."
+   },
+   {
+    "q": "To whom is the application for relinquishment made?",
+    "options": [
+     "The Tahsildar",
+     "The Collector",
+     "The Revenue Divisional Officer of the division",
+     "The Village Officer"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4."
+   },
+   {
+    "q": "What does the RDO do on receiving an application?",
+    "options": [
+     "Issues notice to interested persons to show cause why the relinquishment may not be accepted",
+     "Accepts it at once",
+     "Refers it to the Board of Revenue",
+     "Orders a civil court enquiry"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4."
+   }
+  ]
+ },
+ "p-23": {
+  "remember": [
+   "Notice displayed on RDO's office board and published in the village.",
+   "Rejection grounds include arrears of land revenue.",
+   "Appeal to Collector; revision to Board within one month."
+  ],
+  "questions": [
+   {
+    "q": "Where is the relinquishment notice displayed?",
+    "options": [
+     "At the Collectorate only",
+     "At the Taluk office only",
+     "In the Gazette only",
+     "On the notice board of the RDO's office, and published in the village"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4."
+   },
+   {
+    "q": "Which is a ground on which the RDO may reject a relinquishment?",
+    "options": [
+     "The land is near a public road",
+     "Arrears of land revenue due on the land",
+     "The land is held by one registered holder",
+     "The land has no cultivation"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4."
+   },
+   {
+    "q": "Where does an appeal lie against the RDO's order?",
+    "options": [
+     "To the Board of Revenue",
+     "To the Collector of the district",
+     "To the District Court",
+     "To the Tahsildar"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4A."
+   },
+   {
+    "q": "What is the time limit for a revision application to the Board of Revenue?",
+    "options": [
+     "Fifteen days",
+     "Sixty days",
+     "One month from the date the Collector's order was communicated",
+     "Ninety days"
+    ],
+    "answer": 2,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4B."
+   }
+  ]
+ },
+ "p-24": {
+  "remember": [
+   "Relinquished land vests in Government free of all encumbrances.",
+   "Joint holders: consent of all registered holders needed."
+  ],
+  "questions": [
+   {
+    "q": "What happens to relinquished land once accepted?",
+    "options": [
+     "It vests in the Government free of all encumbrances",
+     "It reverts to the tenant",
+     "It vests subject to existing encumbrances",
+     "It is auctioned by the Collector"
+    ],
+    "answer": 0,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4C."
+   },
+   {
+    "q": "When can land registered jointly be relinquished?",
+    "options": [
+     "With the consent of the majority",
+     "With the consent of the first named holder",
+     "With the consent of the RDO alone",
+     "Only with the consent of all persons registered as holders"
+    ],
+    "answer": 3,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 5."
+   },
+   {
+    "q": "Land relinquished and accepted under the Act vests free of what?",
+    "options": [
+     "Land revenue arrears only",
+     "All encumbrances",
+     "Government claims only",
+     "Tenants' rights only"
+    ],
+    "answer": 1,
+    "why": "Kerala Land Relinquishment Act 1958, Sec. 4C."
+   }
+  ]
+ }
+}

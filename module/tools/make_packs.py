@@ -4,7 +4,7 @@ Lessons without valid questions are dropped (reported). Usage: python3 -I tools/
 import json,glob,pathlib,sys
 NAMES={'paper1-ksr':'Departmental Test Paper I: Kerala Service Rules','paper2-kfc':'Departmental Test Paper II: Kerala Financial Code',
 'paper3-kac':'Departmental Test Paper III: Account Code and Budget Manual','paper4-ktc':'Departmental Test Paper IV: Kerala Treasury Code',
-'service-rules':'Departmental Test: Subordinate Service and CCA Rules','public-works':'Departmental Test: Public Works Accounts and Stores'}
+'service-rules':'Departmental Test: Subordinate Service and CCA Rules','public-works':'Departmental Test: Public Works Accounts and Stores','forest-act':'Forest Test: Kerala Forest Act and Cattle Trespass Act','land-acts':'Revenue Test: Land Tax, Land Conservancy and Land Relinquishment Acts'}
 def okq(q):
     o=q.get('options',[])
     return (0<len(q.get('q',''))<=1200 and 2<=len(o)<=6 and len(set(o))==len(o) and all(0<len(x)<=300 for x in o)

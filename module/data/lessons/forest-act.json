@@ -1,0 +1,2490 @@
+[
+ {
+  "slug": "p-01",
+  "unit": "Definitions",
+  "title": "Definitions (1)",
+  "facts": [
+   {
+    "id": "f1_001",
+    "topic": "Definitions",
+    "prompt": "What is a 'forest offence'?",
+    "tip": "A forest offence is any offence punishable under the Forest Act or its rules.",
+    "quote": {
+     "text": "\"forest offence\" means an offence punishable under this Act or any rule made thereunder;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_002",
+    "topic": "Definitions",
+    "prompt": "Who is the 'Collector' under the Act?",
+    "tip": "The Collector is the Chief Revenue Officer of a District. It includes an acting or officiating Collector.",
+    "quote": {
+     "text": "\"Collector\" means the Chief Revenue Officer of a District and includes an acting or officiating Collector",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_003",
+    "topic": "Definitions",
+    "prompt": "What does 'timber' include?",
+    "tip": "Timber includes fallen or felled trees. It also covers all wood, cut up, fashioned or hollowed out or not.",
+    "quote": {
+     "text": "\"timber\" includes trees when they have fallen or have been felled, and all wood, whether cut up or fashioned or hollowed out for any purpose or not;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_004",
+    "topic": "Definitions",
+    "prompt": "Which Magistrates are covered by the Act?",
+    "tip": "First and Second Class Magistrates. A Third Class Magistrate counts only if the Government specially empowers him to try forest offences.",
+    "quote": {
+     "text": "\"Magistrate\" means a Magistrate of the First or Second Class and includes a Magistrate of the Third Class when he is specially empowered by Government to try forest offences;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-02",
+  "unit": "Forest produce",
+  "title": "Forest produce (2)",
+  "facts": [
+   {
+    "id": "f1_005",
+    "topic": "Forest produce",
+    "prompt": "Name items that are forest produce wherever found.",
+    "tip": "Timber, charcoal, wood-oil, gum, resin, natural varnish, bark, lac, fibres, and roots of sandal wood and rosewood.",
+    "quote": {
+     "text": "timber, charcoal, wood-oil, gum, resin, natural varnish bark lac, fibres and roots of sandal wood and rosewood;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_006",
+    "topic": "Forest produce",
+    "prompt": "Which items are forest produce only when found in or brought from a forest?",
+    "tip": "Trees, leaves, flowers, fruits, plants, grass, creepers, reeds, moss, silk cocoons, honey, wax, peat, soil, rock and minerals.",
+    "quote": {
+     "text": "(c) silk cocoons, honey and wax;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_005"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_007",
+    "topic": "Definitions",
+    "prompt": "What is 'land at the disposal of Government'?",
+    "tip": "It includes all unoccupied land, temporarily occupied land, and land occupied without permission, assessed or not.",
+    "quote": {
+     "text": "\"Land at the disposal of Government\" includes all unoccupied land, all temporarily occupied land and all land occupied without permission, whether assessed or unassessed;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_008",
+    "topic": "Reserved forests",
+    "prompt": "Who can constitute a Reserved Forest?",
+    "tip": "The Government can make any land at its disposal a Reserved Forest.",
+    "quote": {
+     "text": "The Government may constitute any land at the disposal of the Government a Reserved Forest in the manner hereinafter provided.",
+     "ref": "Kerala Forest Act 1961, Sec. 3 (Constitution of Reserved Forest)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-03",
+  "unit": "Reserved forests",
+  "title": "Reserved forests (3)",
+  "facts": [
+   {
+    "id": "f1_009",
+    "topic": "Reserved forests",
+    "prompt": "How does the Government begin to reserve a forest?",
+    "tip": "It publishes a notification in the Gazette. It states the limits of the land and the proposal to reserve it.",
+    "quote": {
+     "text": "Whenever it is proposed to constitute any land a Reserved Forest, the Government shall publish a notification in the Gazette-",
+     "ref": "Kerala Forest Act 1961, Sec. 4 (Notification by Government)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_010",
+    "topic": "Reserved forests",
+    "prompt": "What does the Forest Settlement Officer do?",
+    "tip": "He inquires into and decides the existence, nature and extent of rights claimed over the land or its forest produce.",
+    "quote": {
+     "text": "appointing an officer (hereinafter called the Forest Settlement Officer) to inquire into and determine the existence, nature and extent of any rights claimed by",
+     "ref": "Kerala Forest Act 1961, Sec. 4 (Notification by Government)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_009"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_011",
+    "topic": "Reserved forests",
+    "prompt": "Who is usually appointed Forest Settlement Officer?",
+    "tip": "Ordinarily a person other than a Forest Officer. A Forest Officer may attend the inquiry for the Government.",
+    "quote": {
+     "text": "shall ordinarily be a person other than a Forest Officer;",
+     "ref": "Kerala Forest Act 1961, Sec. 4 (Notification by Government)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_010"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_012",
+    "topic": "Reserved forests",
+    "prompt": "Can civil courts take rights suits after the section 4 notification?",
+    "tip": "No. Between the section 4 notification and the section 19 notification, no civil court may hear a suit against Government to establish rights over the land.",
+    "quote": {
+     "text": "no civil court shall, between the dates of the publication of the notification under section 4, and of the notification to be issued under section 19, entertain any suit against the Government",
+     "ref": "Kerala Forest Act 1961, Sec. 5 (Bar of suits)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_009"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_013",
+    "topic": "Reserved forests",
+    "prompt": "What time must the proclamation give for claims?",
+    "tip": "A period of not less than three and not more than six months from the Gazette date.",
+    "quote": {
+     "text": "fixing a period not less than three and not exceeding six months from the date of publishing such proclamation in the Gazette",
+     "ref": "Kerala Forest Act 1961, Sec. 6 (Proclamation by Forest Settlement Officer)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_014",
+    "topic": "Reserved forests",
+    "prompt": "Who gets a notice by registered post under section 6?",
+    "tip": "Every known or reputed owner or occupier of land in or next to the proposed forest, or his recognized agent or manager.",
+    "quote": {
+     "text": "shall also serve a notice to the same effect on every known or reputed owner or occupier of any land included in or adjoining the land proposed to be constituted a Reserved Forest",
+     "ref": "Kerala Forest Act 1961, Sec. 6 (Proclamation by Forest Settlement Officer)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-04",
+  "unit": "Reserved forests",
+  "title": "Reserved forests (4)",
+  "facts": [
+   {
+    "id": "f1_015",
+    "topic": "Reserved forests",
+    "prompt": "Can a patta be granted on land proposed for reservation?",
+    "tip": "Only with the previous sanction of Government. A patta given without sanction is null and void.",
+    "quote": {
+     "text": "No patta shall, without the previous sanction of the Government, be granted in such land, and every patta granted without such sanction shall be null and void.",
+     "ref": "Kerala Forest Act 1961, Sec. 7 (Bar of accrual of forest-rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_009"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_016",
+    "topic": "Reserved forests",
+    "prompt": "Which powers does the Forest Settlement Officer have in an inquiry?",
+    "tip": "He may enter, survey, demarcate and map land. He also has the powers of a civil court in the trial of suits.",
+    "quote": {
+     "text": "the powers of a civil court in the trial of suits.",
+     "ref": "Kerala Forest Act 1961, Sec. 9 (Powers of Forest Settlement Officer)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_010"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_017",
+    "topic": "Reserved forests",
+    "prompt": "Which admitted rights need the officer to record land details?",
+    "tip": "Right of way, right to a water-course or use of water, right of pasture, and right to forest produce.",
+    "quote": {
+     "text": "a right of way; (b) a right to a water-course, or to a use of water; (c) a right of pasture; (d) a right to forest produce;",
+     "ref": "Kerala Forest Act 1961, Sec. 10 (Order on claims)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_018",
+    "topic": "Reserved forests",
+    "prompt": "What must be recorded for a right to forest produce?",
+    "tip": "Whether the forest produce obtained by that right may be sold or bartered.",
+    "quote": {
+     "text": "he shall also record whether the forest produce obtained by the exercise of such right may be sold or bartered.",
+     "ref": "Kerala Forest Act 1961, Sec. 10 (Order on claims)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_017"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-05",
+  "unit": "Appeals",
+  "title": "Appeals (5)",
+  "facts": [
+   {
+    "id": "f1_019",
+    "topic": "Appeals",
+    "prompt": "How long does a claimant have to appeal a rejected claim?",
+    "tip": "Ninety days from the date of the order, to the District Court. Time for getting copies is excluded.",
+    "quote": {
+     "text": "the claimant may, within ninety days from the date of the order prefer an appeal to the District Court",
+     "ref": "Kerala Forest Act 1961, Sec. 11 (Appeal from order)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_020",
+    "topic": "Appeals",
+    "prompt": "What is the time limit for appeal to the High Court?",
+    "tip": "Ninety days from the District Court order. The High Court may admit a late appeal if there was sufficient cause.",
+    "quote": {
+     "text": "may, within a period of ninety days from the date of that order, appeal against such order to the High Court:",
+     "ref": "Kerala Forest Act 1961, Sec. 12A (Appeal to the High Court)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_019"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_021",
+    "topic": "Appeals",
+    "prompt": "What fee goes with a High Court appeal under section 12A?",
+    "tip": "One hundred rupees.",
+    "quote": {
+     "text": "shall be accompanied by a fee of one hundred rupees.",
+     "ref": "Kerala Forest Act 1961, Sec. 12A (Appeal to the High Court)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_020"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_022",
+    "topic": "Appeals",
+    "prompt": "Is the High Court order in a section 12A appeal final?",
+    "tip": "Yes. Every order passed in appeal under section 12A is final.",
+    "quote": {
+     "text": "Every order passed in appeal under this section shall be final.",
+     "ref": "Kerala Forest Act 1961, Sec. 12A (Appeal to the High Court)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_020"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-06",
+  "unit": "Rights",
+  "title": "Rights (6)",
+  "facts": [
+   {
+    "id": "f1_023",
+    "topic": "Rights",
+    "prompt": "What may Government do about admitted rights other than way, water, pasture or produce?",
+    "tip": "Agree to a surrender, exclude the land from the reserve, or acquire the land.",
+    "quote": {
+     "text": "come to an agreement with the claimant for the surrender of the right, or",
+     "ref": "Kerala Forest Act 1961, Sec. 15 (Acquisition of land)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_024",
+    "topic": "Rights",
+    "prompt": "What may Government do for an admitted right of pasture or forest produce?",
+    "tip": "Agree to a surrender, alter the limits to exclude suitable land, or record an order continuing the right under rules.",
+    "quote": {
+     "text": "the Government shall either come to an agreement with the claimant for the surrender of such right or provide for the exercise of such right-",
+     "ref": "Kerala Forest Act 1961, Sec. 17 (Pasture or forest produce rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_017"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_025",
+    "topic": "Rights",
+    "prompt": "How long to sue over the commutation amount?",
+    "tip": "Three months from service of the commutation order, in the District Court.",
+    "quote": {
+     "text": "he may, within three months from the date of service of the order of commutation, file a suit in the District Court",
+     "ref": "Kerala Forest Act 1961, Sec. 18 (Commutation of rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_024"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_026",
+    "topic": "Reserved forests",
+    "prompt": "When does a forest become 'Reserved Forest'?",
+    "tip": "From the date fixed in the section 19 Gazette notification.",
+    "quote": {
+     "text": "From the date so fixed, the forest shall be deemed to be \"Reserved Forest\".",
+     "ref": "Kerala Forest Act 1961, Sec. 19 (Notification declaring forest reserved)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_009"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_027",
+    "topic": "Rights",
+    "prompt": "What happens to rights not claimed under section 6?",
+    "tip": "They are extinguished on the section 19 notification, unless sufficient cause for delay is shown before it.",
+    "quote": {
+     "text": "shall, on the issue of the notification under section 19, be extinguished",
+     "ref": "Kerala Forest Act 1961, Sec. 20 (Extinction of rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_026"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_028",
+    "topic": "Rights",
+    "prompt": "How long to sue for compensation for extinguished rights?",
+    "tip": "Within six months of publication of the section 19 notification, in the District Court.",
+    "quote": {
+     "text": "within six months of the publication of the notification under section 19",
+     "ref": "Kerala Forest Act 1961, Sec. 20 (Extinction of rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_027"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-07",
+  "unit": "Reserved forests",
+  "title": "Reserved forests (7)",
+  "facts": [
+   {
+    "id": "f1_029",
+    "topic": "Reserved forests",
+    "prompt": "How long to object to a proposed redefinition of limits?",
+    "tip": "Thirty days from publication of the notice by the Divisional Forest Officer.",
+    "quote": {
+     "text": "of thirty days from the date of publication of the notice",
+     "ref": "Kerala Forest Act 1961, Sec. 21 (Re-defining limits)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_030",
+    "topic": "Reserved forests",
+    "prompt": "Who sends the redefinition report to Government?",
+    "tip": "The Divisional Forest Officer, through the Chief Conservator of Forests.",
+    "quote": {
+     "text": "the Divisional Forest Officer shall submit to the Government through the Chief Conservator of Forests the record of the proceedings held by him",
+     "ref": "Kerala Forest Act 1961, Sec. 21 (Re-defining limits)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_029"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_031",
+    "topic": "Reserved forests",
+    "prompt": "Can rights be acquired in a Reserved Forest?",
+    "tip": "Only under a written grant or contract by or for Government. No patta without Government's previous sanction.",
+    "quote": {
+     "text": "No right of any description shall be acquired in or over a Reserved Forest except under a grant or contract in writing",
+     "ref": "Kerala Forest Act 1961, Sec. 22 (Acquisition of rights)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_026"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_032",
+    "topic": "Rights",
+    "prompt": "Can a right continued under section 17 be alienated freely?",
+    "tip": "No. It needs Government sanction. Any alienation against this rule is null and void.",
+    "quote": {
+     "text": "no right continued under section 17 shall be alienated by way of grant, sale, lease, mortgage or otherwise, without the sanction of the Government",
+     "ref": "Kerala Forest Act 1961, Sec. 23 (Rights not alienable)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_024"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-08",
+  "unit": "Penalties",
+  "title": "Penalties (8)",
+  "facts": [
+   {
+    "id": "f1_033",
+    "topic": "Penalties",
+    "prompt": "What is the fine for selling forest produce taken under a continued right?",
+    "tip": "A fine up to two hundred rupees.",
+    "quote": {
+     "text": "shall be punished with fine which may extend to two hundred rupees.",
+     "ref": "Kerala Forest Act 1961, Sec. 23 (Rights not alienable)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_032"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_034",
+    "topic": "Reserved forests",
+    "prompt": "Who may stop a public or private way in a Reserved Forest?",
+    "tip": "The Chief Conservator, with Government's previous sanction, if a reasonable substitute exists or is provided.",
+    "quote": {
+     "text": "The Chief Conservator may, from time to time, with the previous sanction of the Government stop any public or private way or water-course in a Reserved Forest",
+     "ref": "Kerala Forest Act 1961, Sec. 24 (Power to stop ways)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_026"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_035",
+    "topic": "Reserved forests",
+    "prompt": "Can Government de-reserve a forest?",
+    "tip": "Yes, by Gazette notification. Rights already extinguished do not revive.",
+    "quote": {
+     "text": "the rights if any which have been extinguished therein shall not revive in consequence of such cessation.",
+     "ref": "Kerala Forest Act 1961, Sec. 26 (Power to declare forest no longer reserved)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_026"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_036",
+    "topic": "Offences",
+    "prompt": "What is the punishment for offences in a Reserved Forest under section 27?",
+    "tip": "Jail from one to five years and fine from Rs 1000 to Rs 5000, plus compensation as the court directs.",
+    "quote": {
+     "text": "shall be punished with imprisonment for a team which shall not be less than one year but may extend to five years and with fine which shall not be less than one thousand rupees but may extend to five thousand",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts prohibited in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_026"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-09",
+  "unit": "Offences",
+  "title": "Offences (9)",
+  "facts": [
+   {
+    "id": "f1_037",
+    "topic": "Offences",
+    "prompt": "Is setting fire to a Reserved Forest an offence under section 27?",
+    "tip": "Yes. Setting fire, or leaving a fire burning so as to endanger the forest, is punishable.",
+    "quote": {
+     "text": "sets fire to a Reserved Forest or kindles or leaves burning any fire in such manner as to endanger the same;",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts prohibited in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_036"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_038",
+    "topic": "Offences",
+    "prompt": "Is possessing forest produce illicitly removed an offence?",
+    "tip": "Yes. Knowingly receiving or having such produce from a Reserved Forest is punishable under section 27.",
+    "quote": {
+     "text": "knowingly receives or has in possession any forest produce illicitly removed from a Reserved Forest",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts prohibited in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_036"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_039",
+    "topic": "Offences",
+    "prompt": "Is grazing cattle in a Reserved Forest an offence?",
+    "tip": "Yes. Trespassing or pasturing cattle, or letting cattle trespass, is punishable under section 27.",
+    "quote": {
+     "text": "trespasses or pastures cattle or permits or causes cattle to trespass; or",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts prohibited in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_036"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_040",
+    "topic": "Reserved forests",
+    "prompt": "What can Government do after a fire in a Reserved Forest?",
+    "tip": "Suspend all rights of pasture or to forest produce there for as long as it thinks fit, even after a penalty.",
+    "quote": {
+     "text": "the exercise of all rights of pasture or to forest produce shall be suspended for such period as they think fit.",
+     "ref": "Kerala Forest Act 1961, Sec. 28 (Forest produce rights suspended after fire)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_036"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-10",
+  "unit": "Duties",
+  "title": "Duties (10)",
+  "facts": [
+   {
+    "id": "f1_041",
+    "topic": "Duties",
+    "prompt": "Who must report forest fires or offences?",
+    "tip": "Right-holders, permit-holders, their employees and Village Officers near the forest must tell the nearest Forest or Police Officer.",
+    "quote": {
+     "text": "shall be bound to furnish without unnecessary delay to the nearest Forest Officer or Police Officer, any information he may possess respecting the occurrence of a",
+     "ref": "Kerala Forest Act 1961, Sec. 29 (Duty to give information and help)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_042",
+    "topic": "Penalties",
+    "prompt": "What is the fine for failing the duties in section 29?",
+    "tip": "A fine up to two hundred rupees. The burden of proving lawful excuse is on the person.",
+    "quote": {
+     "text": "shall be punished with fine which may extend to two hundred rupees.",
+     "ref": "Kerala Forest Act 1961, Sec. 29 (Duty to give information and help)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_041"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_043",
+    "topic": "Protection of other land",
+    "prompt": "What penalty applies for breaking rules made under section 30?",
+    "tip": "Jail up to six months, or fine up to one hundred rupees, or both, on conviction before a Magistrate.",
+    "quote": {
+     "text": "six months, or to fine which may extend to one hundred rupees, or to both.",
+     "ref": "Kerala Forest Act 1961, Sec. 30 (Protection of land not in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_044",
+    "topic": "Protection of other land",
+    "prompt": "What happens to crops or sheds put up against section 30 rules?",
+    "tip": "They are liable to confiscation by order of the convicting Magistrate.",
+    "quote": {
+     "text": "such crop or shed or other structure shall be liable to confiscation by order of the convicting Magistrate",
+     "ref": "Kerala Forest Act 1961, Sec. 30 (Protection of land not in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_043"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-11",
+  "unit": "Protection of other land",
+  "title": "Protection of other land (11)",
+  "facts": [
+   {
+    "id": "f1_045",
+    "topic": "Protection of other land",
+    "prompt": "What is the penalty for grazing cattle on land closed under section 31?",
+    "tip": "Jail up to one month, or fine up to one hundred rupees, or both.",
+    "quote": {
+     "text": "imprisonment for a tenn which may extend to one month, or with fine which may extend to one hundred rupees or with both.",
+     "ref": "Kerala Forest Act 1961, Sec. 32 (Penalty for pasturing in closed land)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_046",
+    "topic": "Private forests",
+    "prompt": "When may Government regulate private forests or waste land?",
+    "tip": "To protect against storms, floods and landslips, preserve soil, maintain water supply, protect roads and preserve public health.",
+    "quote": {
+     "text": "regulate or prohibit in any forest or waste land not at the disposal of Government",
+     "ref": "Kerala Forest Act 1961, Sec. 33 (Regulation of forests not at Government's disposal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_047",
+    "topic": "Private forests",
+    "prompt": "Who must be heard before a section 33 notification?",
+    "tip": "The owner. He gets a show-cause notice and his objections are heard by an appointed officer.",
+    "quote": {
+     "text": "calling upon him to show cause, within a reasonable period to be specified in such notice why such",
+     "ref": "Kerala Forest Act 1961, Sec. 33 (Regulation of forests not at Government's disposal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_046"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_048",
+    "topic": "Private forests",
+    "prompt": "What if an owner refuses to follow the section 33 notification?",
+    "tip": "Government may take the land on lease, or the owner may require that it be acquired for public purposes.",
+    "quote": {
+     "text": "to take the said forest or land or so much of it as they may see fit, on lease from the owner",
+     "ref": "Kerala Forest Act 1961, Sec. 34 (Owner declines to comply)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_046"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-12",
+  "unit": "Private forests",
+  "title": "Private forests (12)",
+  "facts": [
+   {
+    "id": "f1_049",
+    "topic": "Private forests",
+    "prompt": "What share of owners may ask for forest management?",
+    "tip": "Owners holding at least two thirds of the land may ask the Chief Conservator of Forests in writing.",
+    "quote": {
+     "text": "amounting in the aggregate to at least two thirds thereof, may, with a view to the formation or conservation of forests thereon represent in writing to the Chief Conservator of Forests",
+     "ref": "Kerala Forest Act 1961, Sec. 36 (Management at owner's request)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_050",
+    "topic": "Private forests",
+    "prompt": "Is a person employed under sections 34, 36 and 37 a Forest Officer?",
+    "tip": "Yes. He is deemed a Forest Officer under the Act.",
+    "quote": {
+     "text": "shall be deemed to be a Forest Officer within the meaning of this Act.",
+     "ref": "Kerala Forest Act 1961, Sec. 38 (Persons employed deemed Forest Officers)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_051",
+    "topic": "Forest produce",
+    "prompt": "What may transit rules regulate under section 39?",
+    "tip": "Routes for import and export of timber, passes, check stations, property marks and river obstruction.",
+    "quote": {
+     "text": "The Government may make rules to regulate the transit of all timber or of certain classes of timber or forest produce",
+     "ref": "Kerala Forest Act 1961, Sec. 39 (Power to make rules for transit)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_052",
+    "topic": "Forest produce",
+    "prompt": "What is presumed about timber found on a public road or in a river?",
+    "tip": "It is presumed to be timber or forest produce in transit, until the contrary is proved.",
+    "quote": {
+     "text": "shall be presumed until the contrary is proved to be timber or forest produce in transit.",
+     "ref": "Kerala Forest Act 1961, Sec. 39 (Power to make rules for transit)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_051"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-13",
+  "unit": "Penalties",
+  "title": "Penalties (13)",
+  "facts": [
+   {
+    "id": "f1_053",
+    "topic": "Penalties",
+    "prompt": "What penalty may transit rules prescribe?",
+    "tip": "Jail up to six months, or fine up to five hundred rupees, or both. Double for repeat offenders or resistance.",
+    "quote": {
+     "text": "imprisonment for a term which may extend to six months, or fine which may extend to five hundred rupees or both.",
+     "ref": "Kerala Forest Act 1961, Sec. 40 (Penalty for breach of rules)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_051"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_054",
+    "topic": "Penalties",
+    "prompt": "What if a pass-holder does not produce timber for inspection?",
+    "tip": "Jail up to one month, or fine up to one hundred rupees, or both.",
+    "quote": {
+     "text": "imprisonment which may extend to one month of fine which may extend to one hundred rupees or both.",
+     "ref": "Kerala Forest Act 1961, Sec. 41 (Pass-holder to produce timber)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_055",
+    "topic": "Drift timber",
+    "prompt": "Who owns drift, stranded or sunk timber?",
+    "tip": "It is deemed Government property until a person proves right and title.",
+    "quote": {
+     "text": "shall be deemed to be the property of Government unless and until any person establishes his right and title thereto",
+     "ref": "Kerala Forest Act 1961, Sec. 42 (Drift timber)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_056",
+    "topic": "Drift timber",
+    "prompt": "How long to claim collected drift timber?",
+    "tip": "Not less than one month from the Gazette notice by the Divisional Forest Officer.",
+    "quote": {
+     "text": "within a period of not less than one month from the date of such notice, a written statement of such claim.",
+     "ref": "Kerala Forest Act 1961, Sec. 43 (Notice for claims)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_055"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-14",
+  "unit": "Drift timber",
+  "title": "Drift timber (14)",
+  "facts": [
+   {
+    "id": "f1_057",
+    "topic": "Drift timber",
+    "prompt": "What is the claim period for unmarked timber notice?",
+    "tip": "Fourteen days from service of the notice.",
+    "quote": {
+     "text": "within a period of fourteen days from the date of service of such notice",
+     "ref": "Kerala Forest Act 1961, Sec. 43 (Notice for claims)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_056"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_058",
+    "topic": "Drift timber",
+    "prompt": "How long to sue after a timber claim is rejected?",
+    "tip": "Within one month from service of the order. No compensation against Government or Forest Officers.",
+    "quote": {
+     "text": "within one month from the date of service of order, institute a suit to recover possession of the",
+     "ref": "Kerala Forest Act 1961, Sec. 44 (Procedure on claims)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_056"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_059",
+    "topic": "Drift timber",
+    "prompt": "What if no timber claim is made in time?",
+    "tip": "Ownership vests in the Government.",
+    "quote": {
+     "text": "the ownership of such timber shall vest in the Government",
+     "ref": "Kerala Forest Act 1961, Sec. 45 (Vesting of unclaimed timber)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_056"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_060",
+    "topic": "Wild elephants",
+    "prompt": "Can a wild elephant be killed or captured?",
+    "tip": "Not without Government sanction, except as the Act provides.",
+    "quote": {
+     "text": "No wild elephant shall be killed, wounded or captured in any place within the State",
+     "ref": "Kerala Forest Act 1961, Sec. 48 (Protection of wild elephants)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-15",
+  "unit": "Wild elephants",
+  "title": "Wild elephants (15)",
+  "facts": [
+   {
+    "id": "f1_061",
+    "topic": "Wild elephants",
+    "prompt": "What is the penalty for killing or capturing a wild elephant?",
+    "tip": "Jail up to two years, or fine up to Rs 3000, or both, per animal. Repeat offenders face double.",
+    "quote": {
+     "text": "shall be punished with imprisonment which may extend to two years or with fine which may extend to three thousand rupees or both for each animal",
+     "ref": "Kerala Forest Act 1961, Sec. 49 (Penalty for killing wild elephants)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_060"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_062",
+    "topic": "Wild elephants",
+    "prompt": "Who owns a captured elephant or tusks of a dead wild elephant?",
+    "tip": "The Government. They must be delivered to the nearest Forest or Police Officer.",
+    "quote": {
+     "text": "shall be regarded as the property of Government and shall be delivered to the nearest Forest or Police Officer.",
+     "ref": "Kerala Forest Act 1961, Sec. 50 (Elephants and tusks are Government property)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_060"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_063",
+    "topic": "Seizure",
+    "prompt": "What may be seized for a forest offence?",
+    "tip": "The timber or produce, with tools, ropes, chains, boats, vehicles and cattle used. A Forest or Police Officer can seize.",
+    "quote": {
+     "text": "may be seized by any Forest Officer or Police Officer.",
+     "ref": "Kerala Forest Act 1961, Sec. 52 (Seizure)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_064",
+    "topic": "Seizure",
+    "prompt": "What must the seizing officer do?",
+    "tip": "Mark the property as seized and report the seizure to the Magistrate as soon as may be.",
+    "quote": {
+     "text": "shall place on such property or the receptacle, if any, in which it is contained, a mark indicating that the same has been so seized",
+     "ref": "Kerala Forest Act 1961, Sec. 52 (Seizure)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_063"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-16",
+  "unit": "Seizure",
+  "title": "Seizure (16)",
+  "facts": [
+   {
+    "id": "f1_065",
+    "topic": "Seizure",
+    "prompt": "Who can release seized tools, boats or cattle on a bond?",
+    "tip": "A Forest Officer not below the rank of Ranger.",
+    "quote": {
+     "text": "Any Forest Officer of a rank not inferior to that of the Ranger",
+     "ref": "Kerala Forest Act 1961, Sec. 53 (Release of seized property)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_063"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_066",
+    "topic": "Confiscation",
+    "prompt": "What can the Magistrate confiscate on conviction?",
+    "tip": "The forest produce and the tools, ropes, chains, boats, vehicles, cattle or other articles used in the offence.",
+    "quote": {
+     "text": "shall be liable, by order of the convicting Magistrate to confiscation.",
+     "ref": "Kerala Forest Act 1961, Sec. 55 (Confiscation on conviction)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f1_067",
+    "topic": "Confiscation",
+    "prompt": "What if the offender is unknown?",
+    "tip": "On application, the Magistrate may confiscate the property, but not before one month from seizure.",
+    "quote": {
+     "text": "no such order shall be made until the expiration of one month from the date of seizing such property",
+     "ref": "Kerala Forest Act 1961, Sec. 57 (Confiscation when offender unknown)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_066"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_068",
+    "topic": "Seizure",
+    "prompt": "Can seized perishable property be sold?",
+    "tip": "Yes. The Magistrate may order sale. The officer may sell it himself if time is short, and remit the proceeds to the Treasury.",
+    "quote": {
+     "text": "The Magistrate may direct the sale of any property seized under section 52, which is subject to speedy and natural decay",
+     "ref": "Kerala Forest Act 1961, Sec. 58 (Sale of perishable property)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_063"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-17",
+  "unit": "Confiscation",
+  "title": "Confiscation (17)",
+  "facts": [
+   {
+    "id": "f1_069",
+    "topic": "Confiscation",
+    "prompt": "How long to appeal a confiscation order?",
+    "tip": "Two months from the order passed under sections 55, 56 or 57.",
+    "quote": {
+     "text": "within two months from the date of any order passed under section 55, section 56 or section 57, present an appeal",
+     "ref": "Kerala Forest Act 1961, Sec. 59 (Appeal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_066"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f1_070",
+    "topic": "Confiscation",
+    "prompt": "When does confiscated property vest in Government?",
+    "tip": "After the appeal period ends with no appeal, or after the appellate court confirms the order. It vests free from encumbrances.",
+    "quote": {
+     "text": "shall vest in the Government free from all encumbrances.",
+     "ref": "Kerala Forest Act 1961, Sec. 60 (Vesting of confiscated property)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f1_069"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_001",
+    "topic": "Release of seized property",
+    "prompt": "Who can order immediate release of property seized under Sec. 52?",
+    "tip": "A Forest Officer not below Assistant Conservator of Forests, holding charge of a Forest Division. He can do it at any time.",
+    "quote": {
+     "text": "Nothing hereinbefore contained shall be deemed to prevent a Forest Officer not below the rank of an Assistant Conservator of Forests holding charge of a Forest Division from directing at any time the immediate release of any property seized under section 52",
+     "ref": "Kerala Forest Act 1961, Sec. 61 (release of seized property)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_002",
+    "topic": "Confiscation",
+    "prompt": "Where must seized Government timber be produced under Sec. 61A?",
+    "tip": "The seizing officer must produce it without unreasonable delay with the tools, boats, vehicles and cattle. It goes before the authorized officer, not below Assistant Conservator of Forests.",
+    "quote": {
+     "text": "the officer seizing the property under sub-section (1) of section 52 shall, without any unreasonable delay, produce it, together with all tools, ropes, chains, boats, vehicles and cattle used in committing such offence, before an officer authorized by the Government in this behalf by notification in the Gazette, not being below the rank of an Assistant Conservator of Forests",
+     "ref": "Kerala Forest Act 1961, Sec. 61A (Confiscation by Forest Officers in certain cases)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_003",
+    "topic": "Confiscation",
+    "prompt": "Can the authorized officer confiscate even without a prosecution?",
+    "tip": "Yes. He may order confiscation whether or not a prosecution is started. Tools, ropes, chains, boats, vehicles and cattle used in the offence go with it.",
+    "quote": {
+     "text": "such authorized officer may, whether or not a prosecution is instituted for the commission of such forest offence, order confiscation of the property so seized together with all tools, ropes, chains, boats vehicles and cattle used in committing such offence.",
+     "ref": "Kerala Forest Act 1961, Sec. 61A (Confiscation by Forest Officers in certain cases)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_002"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-18",
+  "unit": "Show cause notice",
+  "title": "Show cause notice (18)",
+  "facts": [
+   {
+    "id": "f2_004",
+    "topic": "Show cause notice",
+    "prompt": "What must be given to the person before confiscation under Sec. 61A?",
+    "tip": "A written notice of the grounds. A chance to reply in writing within the time set. A reasonable hearing.",
+    "quote": {
+     "text": "is given an opportunity of making a representation in writing within such reasonable time as may be specified in the notice against the grounds of confiscation; and (c) is given a reasonable opportunity of being heard in the matter.",
+     "ref": "Kerala Forest Act 1961, Sec. 61B (Issue of show cause notice before confiscation under section 61A)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_005",
+    "topic": "Show cause notice",
+    "prompt": "When can tools, vehicles or cattle not be confiscated under Sec. 61B?",
+    "tip": "If the owner proves they were used without the knowledge or connivance of the owner, his agent and the person in charge, and all took reasonable precautions.",
+    "quote": {
+     "text": "if the owner of the tools, rope, chain, boat, vehicle or cattle proves to the satisfaction of the authorized officer that it was used in carrying the timber, charcoal, firewood or ivory without the knowledge or connivance of the owner himself, his agent, if any,",
+     "ref": "Kerala Forest Act 1961, Sec. 61B (Issue of show cause notice before confiscation under section 61A)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_004"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_006",
+    "topic": "Revision",
+    "prompt": "Who can revise a confiscation order under Sec. 61C, and within what time?",
+    "tip": "A Forest Officer not below Conservator of Forests, authorised by notification. He can act on his own within thirty days of the order.",
+    "quote": {
+     "text": "Any Forest Officer not below the rank of Conservator of Forests authorised by the Government in the behalf by notification in the Gazette may, before the expiry of thirty days from the date of the order of the authorised officer under section 61 A, suo motu call for and examine the record of that order",
+     "ref": "Kerala Forest Act 1961, Sec. 61C (Revision)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_007",
+    "topic": "Appeal against confiscation",
+    "prompt": "To whom is the appeal against a Sec. 61A or 61C order, and in what time?",
+    "tip": "Appeal goes to the District Judge within thirty days of the order being communicated. The District Judge hears the appellant first.",
+    "quote": {
+     "text": "may, within thirty days from the date of communication to him of such order appeal to the District Judge having jurisdiction over the area in which the property to which the order relates has been seized",
+     "ref": "Kerala Forest Act 1961, Sec. 61D (Appeal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-19",
+  "unit": "Appeal against confiscation",
+  "title": "Appeal against confiscation (19)",
+  "facts": [
+   {
+    "id": "f2_008",
+    "topic": "Appeal against confiscation",
+    "prompt": "Is the District Judge's order under Sec. 61D final?",
+    "tip": "Yes. The order of the District Judge in this appeal is final.",
+    "quote": {
+     "text": "(2) An order of the District Judge under sub-section (1) shall be final.",
+     "ref": "Kerala Forest Act 1961, Sec. 61D (Appeal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_007"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_009",
+    "topic": "Confiscation",
+    "prompt": "Does confiscation prevent other punishment under the Act?",
+    "tip": "No. Confiscation does not stop punishment under the Act.",
+    "quote": {
+     "text": "shall not prevent the infliction of any punishment to which the person affected thereby is liable under this Act.",
+     "ref": "Kerala Forest Act 1961, Sec. 61E (Award of confiscation not to interfere with other punishments)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_002"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_010",
+    "topic": "Confiscation",
+    "prompt": "When does confiscated property vest in the Government?",
+    "tip": "When the confiscation order becomes final. It vests free from all encumbrances.",
+    "quote": {
+     "text": "such order has become final in respect of the whole or any portion of such property, such property or portion thereof, as the case may be, shall vest in the Government free from all encumbrances.",
+     "ref": "Kerala Forest Act 1961, Sec. 61F (Property confiscated when to vest in Government)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_002"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_011",
+    "topic": "Offences on marks and boundaries",
+    "prompt": "What is the penalty for altering or moving a forest boundary mark?",
+    "tip": "Jail up to two years, or fine up to one thousand rupees, or both.",
+    "quote": {
+     "text": "(d) alters, moves, destroys or defaces any boundary mark of any forest or any land to which any provisions of this Act apply, shall be punished with imprisonment for a term which may extend to two years, or with fine which may extend to one thousand rupees, or with both.",
+     "ref": "Kerala Forest Act 1961, Sec. 62 (Offences relating to marks)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-20",
+  "unit": "Offences on marks and boundaries",
+  "title": "Offences on marks and boundaries (20)",
+  "facts": [
+   {
+    "id": "f2_012",
+    "topic": "Offences on marks and boundaries",
+    "prompt": "Name two mark offences on timber or trees under Sec. 62.",
+    "tip": "Unlawfully affixing a Forest Officer's mark. Altering, defacing or obliterating a mark placed by or under a Forest Officer.",
+    "quote": {
+     "text": "(b) unlawfully affixes to any timber or standing tree a mark used by Forest Officers; or (c) alters, defaces or obliterates any mark placed on any timber or standing tree by or under the authority of a Forest Officer; or",
+     "ref": "Kerala Forest Act 1961, Sec. 62 (Offences relating to marks)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_011"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_013",
+    "topic": "Arrest",
+    "prompt": "When can a Forest Officer or Police Officer arrest without warrant?",
+    "tip": "When a person suspected of a forest offence refuses his name and residence, or gives false ones, or may abscond. No Magistrate order is needed.",
+    "quote": {
+     "text": "Any forest Officer or Police Officer may, without orders from a Magistrate and without a warrant, arrest any person reasonably suspected of having been concerned in any forest offence, if such person refuses to give his name and residence, or gives his name or residence which there is reason to believe to be false, or if there is reason to believe he will abscond.",
+     "ref": "Kerala Forest Act 1961, Sec. 63 (Arrest without warrant)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_014",
+    "topic": "Arrest",
+    "prompt": "What must be done with a person arrested under Sec. 63?",
+    "tip": "He must be told the grounds of arrest soon. He must be sent at once to the nearest Police Station.",
+    "quote": {
+     "text": "Any person arrested under this section shall be informed, as soon as may be, of the grounds of arrest and shall forthwith be taken or sent to the nearest Police Station",
+     "ref": "Kerala Forest Act 1961, Sec. 63 (Arrest without warrant)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_013"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_015",
+    "topic": "Bail",
+    "prompt": "Who can release an arrested person on bail under Sec. 64?",
+    "tip": "A Forest Officer not below the rank of Ranger, who or whose subordinates made the arrest. The person executes a bond to appear.",
+    "quote": {
+     "text": "Any Forest Officer of a rank not inferior to that of a Ranger who or whose subordinates have arrested any person under the provisions of section 63 may release such person on bail on his executing a bond to appear, if and when so required, before the Magistrate having jurisdiction in the case, or before the officer-in-charge of the nearest Police Station.",
+     "ref": "Kerala Forest Act 1961, Sec. 64 (Release on bail)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-21",
+  "unit": "Vexatious seizure or arrest",
+  "title": "Vexatious seizure or arrest (21)",
+  "facts": [
+   {
+    "id": "f2_016",
+    "topic": "Vexatious seizure or arrest",
+    "prompt": "What is the penalty for vexatious and malicious seizure or arrest?",
+    "tip": "Jail up to six months, or fine up to two hundred rupees, or both.",
+    "quote": {
+     "text": "Any Forest Officer or Police Officer who vexatiously and maliciously seizes any property on pretence of seizing property liable to confiscation under this Act, or who vexatiously and maliciously arrests any person, shall be punished with imprisonment for a term which may extend to six months, or with fine which may extend to two hundred rupees, or with both.",
+     "ref": "Kerala Forest Act 1961, Sec. 65 (Vexatious seizure or arrest)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_017",
+    "topic": "Duties of officers",
+    "prompt": "What power do officers have against encroachers in Reserved Forests?",
+    "tip": "They can evict encroachers and squatters. They can confiscate or demolish sheds or structures put up there.",
+    "quote": {
+     "text": "shall have power to evict all encroachers and squatters from Reserved Forests or other lands under the control of the Forest Department and to confiscate or demolish any sheds or other structures put up in such lands.",
+     "ref": "Kerala Forest Act 1961, Sec. 66 (Duty to prevent offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_018",
+    "topic": "Duties of officers",
+    "prompt": "What police powers do Forest Officers have?",
+    "tip": "They have the powers of Police Officers for investigating or preventing forest offences and collecting evidence.",
+    "quote": {
+     "text": "Forest Officers shall have the powers of the Police Officers for the purposes of investigation or prevention of forest offences and the collection of evidence.",
+     "ref": "Kerala Forest Act 1961, Sec. 66 (Duty to prevent offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_019",
+    "topic": "Other laws",
+    "prompt": "Can a person be prosecuted under another law for a forest offence?",
+    "tip": "Yes, under another law. But nobody can be prosecuted and punished twice for the same offence.",
+    "quote": {
+     "text": "Nothing in this Act shall be deemed to prevent any person from being prosecuted under any other law for any act or omission which constitutes a forest offence or from being liable under such other law to any higher punishment or penalty than that provided by this Act or the rules made thereunder: Provided that no person shall be prosecuted and punished twice for the same offence.",
+     "ref": "Kerala Forest Act 1961, Sec. 67 (Act not a bar to other laws)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-22",
+  "unit": "Compensation",
+  "title": "Compensation (22)",
+  "facts": [
+   {
+    "id": "f2_020",
+    "topic": "Compensation",
+    "prompt": "Who may accept compensation for a forest offence under Sec. 68?",
+    "tip": "A Forest Officer not below Assistant Conservator of Forests. This does not apply to offences under Sec. 62 or Sec. 65.",
+    "quote": {
+     "text": "Any forest Officer not below the rank of an Assistant Conservator of Forests may accept from any person, reasonably suspected of having committed any forest offence other than an offence under section 62 or section 65, a sum of money by way of compensation for the offence which may have been committed",
+     "ref": "Kerala Forest Act 1961, Sec. 68 (Power to compound offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_021",
+    "topic": "Compensation",
+    "prompt": "What happens after compensation is paid under Sec. 68?",
+    "tip": "The accused in custody is discharged. Seized property is released. No further proceedings against the person or property.",
+    "quote": {
+     "text": "On the payment of such sum of money or such value or both, as the case may be, to such officer, the accused person, if in custody, shall be discharged, the property seized shall be released and no further proceedings shall be taken against such person or property.",
+     "ref": "Kerala Forest Act 1961, Sec. 68 (Power to compound offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_020"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_022",
+    "topic": "Presumption",
+    "prompt": "Who is presumed to own forest produce when ownership is disputed?",
+    "tip": "It is presumed to be the property of the Central or State Government until the contrary is proved.",
+    "quote": {
+     "text": "When, in any proceedings taken under this Act, or in consequence of anything done under this Act, a question arises as to whether any forest produce is the property of the Central or State Government, such produce shall be presumed to be the property of the Central or State Government, as the case may be, until the contrary is proved.",
+     "ref": "Kerala Forest Act 1961, Sec. 69 (Presumption as to ownership of forest produce)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_023",
+    "topic": "Cattle trespass",
+    "prompt": "How is cattle trespassing in a Reserved Forest treated?",
+    "tip": "It is deemed to be cattle damaging a public plantation under the Kerala Cattle Trespass Act, 1961. A Forest Officer or Police Officer may seize and impound it.",
+    "quote": {
+     "text": "Cattle trespassing in a Reserved Forest or on lands on which the grazing of cattle has been prohibited by rules made under this Act, or which has been closed under section 31, shall be deemed to be cattle doing damage to a public plantation within the meaning of the Kerala Cattle Trespass Act, 1961, and may be seized and impounded as such by any Forest Officer or Police Officer.",
+     "ref": "Kerala Forest Act 1961, Sec. 70 (Cattle trespass)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-23",
+  "unit": "Cattle trespass",
+  "title": "Cattle trespass (23)",
+  "facts": [
+   {
+    "id": "f2_024",
+    "topic": "Cattle trespass",
+    "prompt": "What is the highest fine per elephant and per buffalo or camel under Sec. 71?",
+    "tip": "Elephant: Rs. 50.00. Buffalo or camel: Rs. 5.00.",
+    "quote": {
+     "text": "For each elephant 50.00 For each buffalo or camel 5.00",
+     "ref": "Kerala Forest Act 1961, Sec. 71 (Fines for cattle impounded)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_023"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_025",
+    "topic": "Cattle trespass",
+    "prompt": "What is the highest fine for a cow or bull, and for a goat or pig, under Sec. 71?",
+    "tip": "Horse, bull, bullock, cow, calf, heifer and similar: Rs. 3.00. Ass, pig, sheep, goat, kid and similar: Rs. 1.00.",
+    "quote": {
+     "text": "For each horse, mare, gelding, pony, colt, filly, mule, bull, bullock, cow, calf or heifer 3.00 For each ass, pig, ram, ewe, sheep, lamb, goat or kid 1.00",
+     "ref": "Kerala Forest Act 1961, Sec. 71 (Fines for cattle impounded)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_023"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_026",
+    "topic": "Powers of Forest Officers",
+    "prompt": "Which officers can the Government invest with special powers under Sec. 72?",
+    "tip": "Any Forest Officer not below Assistant Conservator of Forests. The Government can withdraw the powers.",
+    "quote": {
+     "text": "The Government may invest any Forest Officer not below the rank of an Assistant Conservator of Forests with all or any of the following powers, and may withdraw the same:-",
+     "ref": "Kerala Forest Act 1961, Sec. 72 (Special powers of Forest Officers)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_027",
+    "topic": "Powers of Forest Officers",
+    "prompt": "What inquiry power can be given under Sec. 72(d)?",
+    "tip": "Power to inquire into forest offences, record evidence and issue search warrants under the Code of Criminal Procedure 1898.",
+    "quote": {
+     "text": "Power to hold inquiries into forest offences and, in the course of such inquiries, to receive and record evidence and to issue search warrants which may be executed in the manner provided by the Code of Criminal Procedure 1898;",
+     "ref": "Kerala Forest Act 1961, Sec. 72 (Special powers of Forest Officers)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-24",
+  "unit": "Powers of Forest Officers",
+  "title": "Powers of Forest Officers (24)",
+  "facts": [
+   {
+    "id": "f2_028",
+    "topic": "Powers of Forest Officers",
+    "prompt": "When is evidence recorded in a forest inquiry admissible in trial?",
+    "tip": "When taken in the presence of the accused and recorded as the Code of Criminal Procedure, 1898 requires.",
+    "quote": {
+     "text": "Any evidence recorded under clause (d) of this section shall be admissible in any subsequent trial of the alleged offender before a Magistrate; provided that it has been taken in the presence of the accused person and recorded in the manner provided by the Code of Criminal Procedure, 1898.",
+     "ref": "Kerala Forest Act 1961, Sec. 72 (Special powers of Forest Officers)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_026"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_029",
+    "topic": "Forest Officers",
+    "prompt": "Are Forest Officers public servants?",
+    "tip": "Yes. They are public servants within the meaning of the Indian Penal Code.",
+    "quote": {
+     "text": "All Forest Officers shall be deemed to be public servants within the meaning of the Indian Penal Code.",
+     "ref": "Kerala Forest Act 1961, Sec. 73 (Forest Officers deemed public servants)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_030",
+    "topic": "Forest Officers",
+    "prompt": "Are acts done in good faith under the Act protected?",
+    "tip": "Yes. No suit, prosecution or proceeding lies against a public servant for acts done in good faith under the Act.",
+    "quote": {
+     "text": "No suit or criminal prosecution or other proceeding shall lie against any public servant for any act done, or omitted or ordered to be done, in good faith, in pursuance of this Act.",
+     "ref": "Kerala Forest Act 1961, Sec. 74 (Protection for acts in good faith)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_031",
+    "topic": "Forest Officers",
+    "prompt": "What are Forest Officers barred from doing without Government's written permission?",
+    "tip": "They cannot trade in timber or forest produce. They cannot hold interest in forest leases, mortgages or contracts.",
+    "quote": {
+     "text": "no Forest Officer shall, as principal or agent, trade in timber or forest produce, or be or become interested in any lease or mortgage of any forest or in any contract for working any forest whether in the State or outside.",
+     "ref": "Kerala Forest Act 1961, Sec. 75 (Forest Officers not to trade)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-25",
+  "unit": "Forest development tax",
+  "title": "Forest development tax (25)",
+  "facts": [
+   {
+    "id": "f2_032",
+    "topic": "Forest development tax",
+    "prompt": "What is the rate of forest development tax on Government sale of forest produce?",
+    "tip": "Five per cent of the consideration paid.",
+    "quote": {
+     "text": "in respect of forest produce disposed of by the Government by sale, there shall be levied and collected a tax at the rate of five per cent of the amount of consideration paid therefor",
+     "ref": "Kerala Forest Act 1961, Sec. 75A (Levy of forest development tax)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_033",
+    "topic": "Forest development tax",
+    "prompt": "Who gets exemption from forest development tax on produce other than timber, charcoal, cane, bamboo and firewood?",
+    "tip": "Sales to Scheduled Caste or Scheduled Tribe members for their bona fide personal use or traditional crafts. Timber, charcoal, cane, bamboo and firewood are not exempt.",
+    "quote": {
+     "text": "Provided that no tax under this sub-section shall be levied and collected on any forest produce, except timber, charcoal, cane, bamboo and firewood, sold,- (a) to members of Scheduled Castes or Scheduled Tribes for their bona fide personal use or for use connected with their traditional crafts; or",
+     "ref": "Kerala Forest Act 1961, Sec. 75A (Levy of forest development tax)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_034",
+    "topic": "Forest development tax",
+    "prompt": "Is forest development tax in place of sales tax?",
+    "tip": "No. It is in addition to Kerala General Sales Tax or any other tax.",
+    "quote": {
+     "text": "The tax levied under sub-section (1) in respect of any forest produce shall be in addition to and not in lieu of any tax payable in respect of such forest produce under the Kerala General Sales Tax Act 1963 (15 of 1963) or under any other law for the time being in force.",
+     "ref": "Kerala Forest Act 1961, Sec. 75A (Levy of forest development tax)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_032"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_035",
+    "topic": "Forest Development Fund",
+    "prompt": "What Fund is set up under Sec. 75B?",
+    "tip": "The Kerala Forest Development Fund, for the State.",
+    "quote": {
+     "text": "There shall be established for the State a Fund to be called the Kerala Forest Development Fund",
+     "ref": "Kerala Forest Act 1961, Sec. 75B (Kerala Forest Development Fund)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-26",
+  "unit": "Forest Development Fund",
+  "title": "Forest Development Fund (26)",
+  "facts": [
+   {
+    "id": "f2_036",
+    "topic": "Forest Development Fund",
+    "prompt": "How is the tax money moved into the Development Fund?",
+    "tip": "First credited to the Consolidated Fund. Collection costs are deducted. The rest is transferred to the Development Fund.",
+    "quote": {
+     "text": "The proceeds of the tax levied and collected under section 75 A shall first be credited to the Consolidated Fund of the State and after deducting the expenses for collection as determined by the Government",
+     "ref": "Kerala Forest Act 1961, Sec. 75B (Kerala Forest Development Fund)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_037",
+    "topic": "Forest Development Fund",
+    "prompt": "How is the Development Fund split?",
+    "tip": "Sixty per cent for soft-wood and industrial tree planting. Forty per cent for forest research.",
+    "quote": {
+     "text": "(a) sixty per cent, for the planting and maintenance of soft-wood trees and other species of trees, which form raw material for industries; and (b) forty per cent, for forest research.",
+     "ref": "Kerala Forest Act 1961, Sec. 75B (Kerala Forest Development Fund)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_035"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_038",
+    "topic": "Forest Development Fund",
+    "prompt": "Who administers the Development Fund?",
+    "tip": "An officer not below Chief Conservator of Forests, under Government directions.",
+    "quote": {
+     "text": "The Development Fund shall be held and administered on behalf of the Government by an officer not below the rank of Chief Conservator of Forests",
+     "ref": "Kerala Forest Act 1961, Sec. 75B (Kerala Forest Development Fund)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_035"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_039",
+    "topic": "Rules",
+    "prompt": "Which rule-making power concerns hill tribes?",
+    "tip": "Government may make rules by Gazette notification for the protection, advancement, treatment and management of hill tribes.",
+    "quote": {
+     "text": "The Government may by notification in the Gazette make rules— (a) for the protection, advancement, treatment and management of hill tribes;",
+     "ref": "Kerala Forest Act 1961, Sec. 76 (Power to make rules)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-27",
+  "unit": "Rules",
+  "title": "Rules (27)",
+  "facts": [
+   {
+    "id": "f2_040",
+    "topic": "Rules",
+    "prompt": "Rules under Sec. 76 can regulate what about rewards?",
+    "tip": "Rewards paid to officers and informers from fines and confiscations or from the Public Treasury.",
+    "quote": {
+     "text": "to regulate the rewards to be paid to officers and informers from the proceeds of fines and confiscations under this Act or from the Public Treasury;",
+     "ref": "Kerala Forest Act 1961, Sec. 76 (Power to make rules)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_041",
+    "topic": "Rules",
+    "prompt": "For how long must rules be laid before the Legislative Assembly?",
+    "tip": "Not less than fourteen days, as soon as possible after they are made.",
+    "quote": {
+     "text": "All rules made under this Act shall be laid for not less than fourteen days before the Legislative Assembly, as soon as possible after they are made",
+     "ref": "Kerala Forest Act 1961, Sec. 77 (Rules to be laid before Assembly)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_042",
+    "topic": "Contractors",
+    "prompt": "Who is liable for acts of a contractor's subordinates?",
+    "tip": "Contractors and permit, licence or lease holders. They answer for loss or damage caused by their servants or agents breaking the Act.",
+    "quote": {
+     "text": "shall be held responsible for any loss or damage caused by any act or omission on the part of any of their subordinates, servants or agents infringing any of the provisions of this Act or of any rule framed thereunder.",
+     "ref": "Kerala Forest Act 1961, Sec. 78 (Responsibility of contractors)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_043",
+    "topic": "Recovery of dues",
+    "prompt": "How are unpaid Government dues under the Act recovered?",
+    "tip": "As an arrear of land revenue.",
+    "quote": {
+     "text": "may, if not paid when due, be recovered under the law for the time being in force, as if it were an arrear of land revenue.",
+     "ref": "Kerala Forest Act 1961, Sec. 79 (Recovery of money due)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-28",
+  "unit": "Recovery of dues",
+  "title": "Recovery of dues (28)",
+  "facts": [
+   {
+    "id": "f2_044",
+    "topic": "Recovery of dues",
+    "prompt": "What is the first charge on forest produce under Sec. 80?",
+    "tip": "Money payable for forest produce is a first charge on that produce. A Forest Officer not below Assistant Conservator of Forests may take possession of it if unpaid.",
+    "quote": {
+     "text": "the amount thereof shall be deemed to be a first charge on such produce, and if such amount be not paid when due, such produce may be taken possession of by or under the authority of a Forest Officer not below the rank of an Assistant Conservator of Forests",
+     "ref": "Kerala Forest Act 1961, Sec. 80 (First charge on forest produce)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_045",
+    "topic": "Recovery of dues",
+    "prompt": "What happens to surplus sale proceeds under Sec. 80?",
+    "tip": "If unclaimed within six months of the sale, it is forfeited to the Government.",
+    "quote": {
+     "text": "The surplus, if any, if not claimed by the person entitled thereto within six months from the date of the sale, shall be forfeited to the Government.",
+     "ref": "Kerala Forest Act 1961, Sec. 80 (First charge on forest produce)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_046",
+    "topic": "Land acquisition",
+    "prompt": "Is land needed for the Act a public purpose?",
+    "tip": "Yes. Land needed for the purposes of the Act is deemed needed for a public purpose under the Land Acquisition Act.",
+    "quote": {
+     "text": "such land shall be deemed to be needed for a public purpose within the meaning of the Land Acquisition Act for the time being in force.",
+     "ref": "Kerala Forest Act 1961, Sec. 81 (Land for public purpose)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_047",
+    "topic": "Trees on granted land",
+    "prompt": "What is the rule for trees on land granted for permanent cultivation?",
+    "tip": "Trees belong to Government. They must be removed within eighteen months of the grantee's application. Otherwise they pass to the landowner on paying seigniorage.",
+    "quote": {
+     "text": "such trees shall, on the application of the grantee, be removed by the Forest Department within eighteen months from the date of receipt of such application; if not so removed such trees and timber shall become the property of the landowner on payment by him of the seigniorage value fixed by the Government from time to time.",
+     "ref": "Kerala Forest Act 1961, Sec. 82 (Trees on land granted for cultivation)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-29",
+  "unit": "Enforcement of orders",
+  "title": "Enforcement of orders (29)",
+  "facts": [
+   {
+    "id": "f2_048",
+    "topic": "Enforcement of orders",
+    "prompt": "Who enforces orders of a Forest Settlement Officer?",
+    "tip": "The District Court, as if it were its own decree under the Code of Civil Procedure, 1908.",
+    "quote": {
+     "text": "Any decision or order passed by a Forest Settlement Officer under this Act and any order passed in appeal therefrom shall be enforceable by the District Court within whose jurisdiction the land is situated as if it were a decree passed by such District Court under the Code of Civil Procedure, 1908.",
+     "ref": "Kerala Forest Act 1961, Sec. 83 (Enforcement of Settlement Officer's orders)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_049",
+    "topic": "Abetment",
+    "prompt": "How is abetment of an offence under the Act punished?",
+    "tip": "With the same punishment as the offence. This applies even if the abetted act is not committed.",
+    "quote": {
+     "text": "Any person who abets any of the offences specified in this Act shall, whether the act abetted is committed or not in consequence of the abetment, and where no express provision is made by this Act for the punishment of such abetment, be punished with the punishment provided for that offence.",
+     "ref": "Kerala Forest Act 1961, Sec. 84 (Abetment)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_050",
+    "topic": "Repeal",
+    "prompt": "Which older Acts did Sec. 85 repeal?",
+    "tip": "The Travancore-Cochin Forest Act, the Madras Forest Act 1882 and the Madras Wild Elephants Preservation Act 1873 (as in Malabar).",
+    "quote": {
+     "text": "The Travancore-Cochin Forest Act, 1951 (III of 1952) and the Madras Forest Act, 1882 (XXI of 1882) and the Madras Wild Elephants Preservation Act, 1873 (Act 1 of 1873) as in force in the Malabar District referred to in sub-section (2) of section 5 of the States Reorganisation Act, 1956, are hereby repealed.",
+     "ref": "Kerala Forest Act 1961, Sec. 85 (Repeal)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_051",
+    "topic": "Delegation",
+    "prompt": "Who can the Government delegate its powers to under Sec. 87?",
+    "tip": "The Chief Conservator of Forests or another officer or authority the Government appoints.",
+    "quote": {
+     "text": "the Government may delegate to the Chief Conservator of Forests, or to such other officer or authority as the Government may appoint, all or any of the powers which are conferred on the Government under sections 23, 28,",
+     "ref": "Kerala Forest Act 1961, Sec. 87 (Delegation of powers)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-30",
+  "unit": "Unmarked timber",
+  "title": "Unmarked timber (30)",
+  "facts": [
+   {
+    "id": "f2_052",
+    "topic": "Unmarked timber",
+    "prompt": "How is notice given for unmarked timber collected from a timber-yard (1973 change)?",
+    "tip": "The Divisional Forest Officer serves a notice instead of a Gazette notice. He serves the yard owner and others with a claim.",
+    "quote": {
+     "text": "where unmarked timber is collected from any area referred to in section 42, the Divisional Forest Officer shall, instead of publishing a notice in the Gazette as required under sub-section (1), serve a notice",
+     "ref": "Kerala Forest Act 1961, Sec. 43 (Notice for unmarked timber)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_053",
+    "topic": "Unmarked timber",
+    "prompt": "How long do claimants get to prove their claim over unmarked timber?",
+    "tip": "Fourteen days from service of the notice. They give a written statement.",
+    "quote": {
+     "text": "requiring them to present to such officer within a period of fourteen days from the date of service of such notice a written statement to prove their claim over the timber.",
+     "ref": "Kerala Forest Act 1961, Sec. 43 (Notice for unmarked timber)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_054",
+    "topic": "Definition of forest produce",
+    "prompt": "What does forest produce include whether found in a forest or not?",
+    "tip": "Timber, charcoal, wood-oil, gum, resin, natural varnish, bark, lac, fibres, and roots of sandalwood and rosewood.",
+    "quote": {
+     "text": "the following whether found in, or brought from, a forest or not, that is to timber, charcoal, wood-oil, gum, resin, natural varnish bark lac, fibres and roots of sandalwood and rosewood;",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions - forest produce)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_055",
+    "topic": "Definition of forest produce",
+    "prompt": "Name other items counted as forest produce when found in a forest.",
+    "tip": "Silk cocoons, honey, wax, peat, surface soil, rock and minerals such as limestone, laterite and mineral oils.",
+    "quote": {
+     "text": "(c) silk cocoons, honey and wax; (d) peat, surface soil, rock and minerals (including limestone, laterite, mineral oils and all products of mines or quarries);",
+     "ref": "Kerala Forest Act 1961, Sec. 2 (Definitions - forest produce)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-31",
+  "unit": "Appeal to High Court",
+  "title": "Appeal to High Court (31)",
+  "facts": [
+   {
+    "id": "f2_056",
+    "topic": "Appeal to High Court",
+    "prompt": "What is the time limit for an appeal to the High Court under Sec. 12A?",
+    "tip": "Ninety days from the District Court's order. Government or any objecting person may appeal.",
+    "quote": {
+     "text": "The Government or any person objecting to any order of the District Court in an appeal under section 1 1 may, within a period of ninety days from the date of that order, appeal against such order to the High Court",
+     "ref": "Kerala Forest Act 1961, Sec. 12A (Appeal to the High Court)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_057",
+    "topic": "Appeal to High Court",
+    "prompt": "What fee goes with a High Court appeal under Sec. 12A?",
+    "tip": "One hundred rupees. The appeal is in the prescribed form and verified in the prescribed manner.",
+    "quote": {
+     "text": "An appeal under sub-section (1) shall be in the prescribed fonn and shall be verified in the prescribed manner and shall be accompanied by a fee of one hundred rupees.",
+     "ref": "Kerala Forest Act 1961, Sec. 12A (Appeal to the High Court)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_058",
+    "topic": "Penalty for forest offences",
+    "prompt": "What is the jail term and fine under amended Sec. 27 for entering and damaging a Reserved Forest?",
+    "tip": "Jail not less than one year, up to five years. Fine not less than Rs. 1,000, up to Rs. 5,000. Plus compensation the court directs.",
+    "quote": {
+     "text": "shall be punished with imprisonment for a term which shall not be less than one year but may extend to five years and with fine which shall not be less than one thousand rupees but may extend to five thousand rupees in addition to such compensation for damage done to the forest as the convicting court may direct to be paid.",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_059",
+    "topic": "Penalty for forest offences",
+    "prompt": "Is setting fire to a Reserved Forest an offence under Sec. 27?",
+    "tip": "Yes. Setting fire, or kindling or leaving a fire burning so as to endanger it, is an offence.",
+    "quote": {
+     "text": "sets fire to a Reserved Forests or kindles or leaves burning any fire in such manner as to endanger the same;",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_058"
+    ],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-32",
+  "unit": "Penalty for forest offences",
+  "title": "Penalty for forest offences (32)",
+  "facts": [
+   {
+    "id": "f2_060",
+    "topic": "Penalty for forest offences",
+    "prompt": "Is receiving or possessing illicit forest produce an offence under Sec. 27?",
+    "tip": "Yes. Knowingly receiving or having forest produce illicitly removed from a Reserved Forest is an offence.",
+    "quote": {
+     "text": "knowingly receives or has in possession of any forest produce illicitly removed from a Reserved Forest or a land proposed to be constituted a Reserved Forest;",
+     "ref": "Kerala Forest Act 1961, Sec. 27 (Penalty for acts in Reserved Forests)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_058"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f2_061",
+    "topic": "Sandalwood",
+    "prompt": "Within what time must stock of sandalwood above one kilogram be declared?",
+    "tip": "Within ninety days of the commencement of the amending Act. Also applies to oil above one hundred millilitre.",
+    "quote": {
+     "text": "Every person having possession of a quantity of sandalwood in excess of one kilogram or sandalwood oil in excess of one hundred millilitre on the date of commencement of this Act, shall, within ninety days from such date,",
+     "ref": "Kerala Forest Act 1961, Sec. 47D (Declaration of stock of sandalwood)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_062",
+    "topic": "Sandalwood",
+    "prompt": "When can permission to cut a sandal tree not be refused?",
+    "tip": "If the tree is dead, wind fallen or a danger to life or property.",
+    "quote": {
+     "text": "The permission under sub-section (1) shall not be refused if the tree is dead or wind fallen or constitutes a danger to life or property",
+     "ref": "Kerala Forest Act 1961, Sec. 47B (Restriction on cutting sandal trees)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_063",
+    "topic": "Sandalwood",
+    "prompt": "Who may cancel or suspend a sandalwood licence?",
+    "tip": "The authorised officer. He must first give the holder a hearing.",
+    "quote": {
+     "text": "The authorised officer may cancel or suspend any licence granted under sub-section (1), if he is satisfied, after giving an opportunity to the holder thereof being heard, that the licensee has contravened",
+     "ref": "Kerala Forest Act 1961, Sec. 47C (Possession and transport of sandalwood)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-33",
+  "unit": "Sandalwood",
+  "title": "Sandalwood (33)",
+  "facts": [
+   {
+    "id": "f2_064",
+    "topic": "Sandalwood",
+    "prompt": "What is the first-offence penalty for cutting or removing a sandal tree?",
+    "tip": "Jail not less than three years, up to seven years. Fine not less than Rs. 10,000, up to Rs. 25,000.",
+    "quote": {
+     "text": "shall be punishable with imprisonment for a term which shall not be less than three years but may extend to seven years and with fine which shall not be less than ten thousand rupees",
+     "ref": "Kerala Forest Act 1961, Sec. 47G (Penalty for sandalwood offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f2_065",
+    "topic": "Sandalwood",
+    "prompt": "What is the minimum jail term for a repeat sandalwood offence?",
+    "tip": "Not less than five years.",
+    "quote": {
+     "text": "Provided that in case of a second or subsequent offence, the term of imprisonment shall not be less than five years",
+     "ref": "Kerala Forest Act 1961, Sec. 47G (Penalty for sandalwood offences)",
+     "book": "Kerala_Forest_Act_1961"
+    },
+    "requires": [
+     "f2_061"
+    ],
+    "qids": []
+   },
+   {
+    "id": "f3_001",
+    "topic": "Cattle trespass: Short title",
+    "prompt": "Where does the Cattle Trespass Act apply?",
+    "tip": "It extends to the whole of Kerala. Government may exclude any area by Gazette notification.",
+    "quote": {
+     "text": "It extends to the whole of the State of Kerala.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 1 (Short title)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_002",
+    "topic": "Cattle trespass: Definitions",
+    "prompt": "Which animals count as cattle under the Act?",
+    "tip": "Cows, oxen, bulls, elephants, camels, buffaloes, horses, pigs, sheep, goats and fowls. Govt may add more by notification.",
+    "quote": {
+     "text": "\"cattle\" means cows, oxen and bulls and includes elephants, camels, buffaloes, horses, mares, geldings, ponies, colts, fillies, mules, asses, pigs, rams, ewes, sheep, lambs, goats, kids, and fowls",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 2 (Definitions)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-34",
+  "unit": "Cattle trespass: Pounds",
+  "title": "Cattle trespass: Pounds (34)",
+  "facts": [
+   {
+    "id": "f3_003",
+    "topic": "Cattle trespass: Pounds",
+    "prompt": "Who decides to set up pounds?",
+    "tip": "Pounds may be set up in each village panchayat or municipality if the local authority so decides.",
+    "quote": {
+     "text": "Pounds may be established at such places in each village panchayat or municipality if the local authority so decides.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 3 (Establishment of pounds)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_004",
+    "topic": "Cattle trespass: Pounds",
+    "prompt": "Can one local authority use another's pound?",
+    "tip": "Yes. An adjacent local authority may use it on conditions mutually agreed by the authorities.",
+    "quote": {
+     "text": "Any pound established in one local authority may be used by the adjacent local authority subject to the conditions as may be mutually agreed",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 3 (Establishment of pounds)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_005",
+    "topic": "Cattle trespass: Pounds",
+    "prompt": "Who controls pounds and fixes feeding charges?",
+    "tip": "The local authority controls pounds. It fixes and may alter the rates for feeding and watering impounded cattle.",
+    "quote": {
+     "text": "The pounds shall be under the control of the local authority and that authority shall fix, and may, from time to time, alter the rates of charge for feeding and watering impounded cattle.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 4 (Control of pounds)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_006",
+    "topic": "Cattle trespass: Pound-keeper",
+    "prompt": "Who appoints the pound-keeper? What is his status?",
+    "tip": "The local authority appoints him. Every pound is in the charge of a pound-keeper.",
+    "quote": {
+     "text": "Every pound shall be in the charge of a pound- keeper appointed by the local authority concerned.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 5 (Appointment of pound-keepers)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-35",
+  "unit": "Cattle trespass: Pound-keeper",
+  "title": "Cattle trespass: Pound-keeper (35)",
+  "facts": [
+   {
+    "id": "f3_007",
+    "topic": "Cattle trespass: Pound-keeper",
+    "prompt": "What must the pound-keeper enter when cattle are brought in?",
+    "tip": "Number and description of cattle, day and hour, seizer's name and residence, and the owner's if known.",
+    "quote": {
+     "text": "the pound-keeper shall enter in his register-",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 7 (To register seizures)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_008",
+    "topic": "Cattle trespass: Pound-keeper",
+    "prompt": "What is the pound-keeper's duty towards the cattle?",
+    "tip": "He must take charge of, feed and water the cattle until they are disposed of.",
+    "quote": {
+     "text": "The pound-keeper shall take charge of, feed and water the cattle, until they are disposed of as hereinafter directed.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 8 (To take charge of and feed cattle)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_009",
+    "topic": "Cattle trespass: Seizure",
+    "prompt": "Who may seize cattle damaging land, and in what time must they go to the pound?",
+    "tip": "The cultivator or occupier may seize them. They must be sent to the pound within twelve hours.",
+    "quote": {
+     "text": "may seize, or cause to be seized, any cattle trespassing on such land and doing damage thereto or to any crop or produce thereon, and send them or cause them to be sent within twelve hours to the pound",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 9 (Cattle damaging land may be seized)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_010",
+    "topic": "Cattle trespass: Seizure",
+    "prompt": "What must police do when cattle are seized?",
+    "tip": "Police must aid when required in preventing resistance to seizures and rescues from the seizers.",
+    "quote": {
+     "text": "All officers of Police shall, when required, aid in preventing-",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 9 (Cattle damaging land may be seized)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-36",
+  "unit": "Cattle trespass: Seizure",
+  "title": "Cattle trespass: Seizure (36)",
+  "facts": [
+   {
+    "id": "f3_011",
+    "topic": "Cattle trespass: Seizure",
+    "prompt": "Cattle damaging public roads or canals: time to reach the pound?",
+    "tip": "Persons in charge and police may seize them. They must be sent to the nearest pound within twenty-four hours.",
+    "quote": {
+     "text": "shall sent them or cause them to be sent within twenty-four hours , to the nearest pound.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 10 (Cattle damaging public roads, canals and embankments)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_012",
+    "topic": "Cattle trespass: Fines",
+    "prompt": "Who levies the fine on impounded cattle, and per what?",
+    "tip": "The pound-keeper levies a fine for every head of cattle, as per the scale notified in the Gazette.",
+    "quote": {
+     "text": "For every head of cattle impounded as aforesaid the pound-keeper shall levy a fine in accordance with the scale",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 11 (Fines for cattle impounded)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_013",
+    "topic": "Cattle trespass: Fines",
+    "prompt": "Where do fines levied go? Where is the fine list shown?",
+    "tip": "All fines levied go to the fund of the local authority.",
+    "quote": {
+     "text": "shall be credited to the fund of the local authority.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 11 (Fines for cattle impounded)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_014",
+    "topic": "Cattle trespass: Fines",
+    "prompt": "How high can the fine be at an aerodrome?",
+    "tip": "If cattle habitually stray into an aerodrome, the fine may be up to four times the normal fine.",
+    "quote": {
+     "text": "not exceeding four times the fine prescribed under sub-section (1) of section II, shall be levied.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 11A (Cattle straying in aerodromes)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-37",
+  "unit": "Cattle trespass: Delivery and sale",
+  "title": "Cattle trespass: Delivery and sale (37)",
+  "facts": [
+   {
+    "id": "f3_015",
+    "topic": "Cattle trespass: Delivery and sale",
+    "prompt": "How does an owner get back impounded cattle?",
+    "tip": "The owner or agent claims them and pays the fines and charges. The pound-keeper then delivers them.",
+    "quote": {
+     "text": "the pound-keeper shall deliver them to him on payment of the fines and charges incurred in respect of such cattle.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 12 (Owner claims the cattle)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_016",
+    "topic": "Cattle trespass: Delivery and sale",
+    "prompt": "When are unclaimed cattle sold?",
+    "tip": "If not claimed within seven days of the notice, they are sold by public auction by the local authority.",
+    "quote": {
+     "text": "If the cattle be not claimed within seven days from the date of the notice, they shall be sold by public auction by the local authority",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 13 (Cattle not claimed within a week)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_017",
+    "topic": "Cattle trespass: Delivery and sale",
+    "prompt": "Owner says the seizure was illegal. Can he get the cattle?",
+    "tip": "Yes, on depositing the fines and charges. He can then complain under Sec. 19.",
+    "quote": {
+     "text": "then, upon deposit of the fines and charges incurred in respect of the cattle, the cattle shall be delivered to him.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 14 (Owner disputing legality of seizure)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_018",
+    "topic": "Cattle trespass: Delivery and sale",
+    "prompt": "Who may not buy cattle at a pound sale?",
+    "tip": "No police officer, officer, pound-keeper or local authority member may buy cattle at a sale under the Act.",
+    "quote": {
+     "text": "shall, directly or indirectly purchase any cattle at a sale under this Act.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 18 (Officers not to purchase cattle)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-38",
+  "unit": "Cattle trespass: Complaints",
+  "title": "Cattle trespass: Complaints (38)",
+  "facts": [
+   {
+    "id": "f3_019",
+    "topic": "Cattle trespass: Complaints",
+    "prompt": "Within how many days must a complaint of illegal seizure be made?",
+    "tip": "Within ten days from the date of seizure, to the local authority.",
+    "quote": {
+     "text": "may at any time within ten days from the date ofseizure, make a complaint",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 19 (Power to make complaints)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_020",
+    "topic": "Cattle trespass: Complaints",
+    "prompt": "What compensation can be awarded for illegal seizure?",
+    "tip": "Reasonable compensation up to one hundred rupees, plus fines paid and expenses of releasing the cattle.",
+    "quote": {
+     "text": "reasonable compensation not exceeding one hundred rupees, to be paid by the person who made the seizure or detained the cattle",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 21 (Compensation for illegal seizure)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_021",
+    "topic": "Cattle trespass: Penalties",
+    "prompt": "Penalty for forcibly opposing seizure or rescuing cattle?",
+    "tip": "Jail up to six months, or fine up to five hundred rupees, or both.",
+    "quote": {
+     "text": "imprisonment for a period not exceeding six months, or with line not exceeding live hundred rupees, or with both.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 23 (Forcibly opposing the seizure of cattle)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_022",
+    "topic": "Cattle trespass: Penalties",
+    "prompt": "Penalty for owner whose cattle stray and damage land?",
+    "tip": "Fine of Rs 25 to Rs 250, or jail up to three months, or both.",
+    "quote": {
+     "text": "a line not less than twenty five rupees, but not exceeding two hundred and fifty rupees or to imprisonment for a term not exceeding three months, or to both.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 24 (Penalty for damage caused by cattle)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ },
+ {
+  "slug": "p-39",
+  "unit": "Cattle trespass: Penalties",
+  "title": "Cattle trespass: Penalties (39)",
+  "facts": [
+   {
+    "id": "f3_023",
+    "topic": "Cattle trespass: Penalties",
+    "prompt": "Can police investigate and arrest for the Sec. 24 offence?",
+    "tip": "Police may investigate without a Magistrate's order. They cannot arrest without a warrant.",
+    "quote": {
+     "text": "he shall not arrest without warrant from a Magistrate any person accused of an offence under section 24.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 26 (Powers of Police to investigate)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_024",
+    "topic": "Cattle trespass: Penalties",
+    "prompt": "Maximum fine on a pound-keeper who fails his duties?",
+    "tip": "Fine up to fifty rupees. It may be recovered from his salary.",
+    "quote": {
+     "text": "with fine not exceeding fifty rupees. Such fines may be recovered by deductions from the pound- keeper's salary.",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 27 (Penalty on pound-keeper)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_025",
+    "topic": "Cattle trespass: Civil suits",
+    "prompt": "Can a farmer still sue in civil court for crop damage?",
+    "tip": "Yes. The Act does not bar a suit for compensation in a competent civil court.",
+    "quote": {
+     "text": "Nothing herein contained shall be deemed to prohibit any person whose crops or other produce of land have been damaged by trespass of cattle from suing for compensation",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 29 (Saving of right to sue)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   },
+   {
+    "id": "f3_026",
+    "topic": "Cattle trespass: Rules",
+    "prompt": "How long must rules be laid before the Assembly?",
+    "tip": "For not less than fourteen days.",
+    "quote": {
+     "text": "All rules made under this section shall be laid before the Legislative Assembly for a period of not less than fourteen days",
+     "ref": "Kerala Cattle Trespass Act 1961, Sec. 32 (Power to make rules)",
+     "book": "Kerala_Cattle_Trespass_Act_1961"
+    },
+    "requires": [],
+    "qids": []
+   }
+  ]
+ }
+]

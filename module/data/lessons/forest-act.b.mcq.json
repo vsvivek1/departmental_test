@@ -1,0 +1,1152 @@
+{
+ "p-21": {
+  "remember": [
+   "Vexatious and malicious seizure or arrest: jail up to six months, or fine up to Rs. 200, or both.",
+   "Forest Officers can evict encroachers and demolish structures in Reserved Forests.",
+   "A person can be tried under another law, but not punished twice for the same offence."
+  ],
+  "questions": [
+   {
+    "q": "What is the maximum fine for a Forest Officer who vexatiously and maliciously arrests a person?",
+    "options": [
+     "Five hundred rupees",
+     "Two hundred rupees",
+     "One hundred rupees",
+     "One thousand rupees"
+    ],
+    "answer": 1,
+    "why": "Kerala Forest Act Sec. 65: fine may extend to two hundred rupees."
+   },
+   {
+    "q": "What is the maximum jail term for vexatious and malicious seizure of property under Sec. 65?",
+    "options": [
+     "Six months",
+     "Three months",
+     "One year",
+     "Two years"
+    ],
+    "answer": 0,
+    "why": "Sec. 65: imprisonment up to six months, or fine, or both."
+   },
+   {
+    "q": "Which action against encroachers can officers take in Reserved Forests?",
+    "options": [
+     "Only issue a notice to them",
+     "Only collect a fee from them",
+     "Only fine them and leave the sheds",
+     "Evict them and demolish sheds or structures"
+    ],
+    "answer": 3,
+    "why": "Sec. 66: power to evict encroachers and squatters and to confiscate or demolish sheds or structures."
+   },
+   {
+    "q": "A forest offender can be prosecuted under another law. What is the limit?",
+    "options": [
+     "He can be punished twice if the court agrees",
+     "Another law can never be used",
+     "He cannot be prosecuted and punished twice for the same offence",
+     "Only the Forest Act can be used for forest offences"
+    ],
+    "answer": 2,
+    "why": "Sec. 67: the Act is no bar to other laws, but no person shall be prosecuted and punished twice for the same offence."
+   },
+   {
+    "q": "Under Sec. 66, Forest Officers have the powers of which officers for investigation and collecting evidence?",
+    "options": [
+     "Police Officers",
+     "Revenue Officers",
+     "District Judges",
+     "Excise Officers"
+    ],
+    "answer": 0,
+    "why": "Sec. 66: Forest Officers have the powers of Police Officers for investigation or prevention of forest offences."
+   }
+  ]
+ },
+ "p-22": {
+  "remember": [
+   "Compensation can be accepted by a Forest Officer not below Assistant Conservator of Forests (not for Sec. 62 or 65 offences).",
+   "After compensation: accused discharged, property released, no further proceedings.",
+   "Forest produce is presumed Government property until the contrary is proved."
+  ],
+  "questions": [
+   {
+    "q": "Who may accept compensation for a forest offence under Sec. 68?",
+    "options": [
+     "A Forest Officer not below Assistant Conservator of Forests",
+     "A Forest Officer not below Divisional Forest Officer",
+     "Any Forest Guard",
+     "Only a Magistrate"
+    ],
+    "answer": 0,
+    "why": "Sec. 68: any Forest Officer not below the rank of Assistant Conservator of Forests."
+   },
+   {
+    "q": "Compensation under Sec. 68 cannot be accepted for offences under which sections?",
+    "options": [
+     "Sec. 27 and Sec. 62",
+     "Sec. 65 and Sec. 70",
+     "Sec. 66 and Sec. 69",
+     "Sec. 62 and Sec. 65"
+    ],
+    "answer": 3,
+    "why": "Sec. 68 excludes offences under section 62 or section 65."
+   },
+   {
+    "q": "After the compensation is paid under Sec. 68, what happens to the seized property?",
+    "options": [
+     "It is confiscated",
+     "It is auctioned",
+     "It is released",
+     "It is kept until the trial ends"
+    ],
+    "answer": 2,
+    "why": "Sec. 68: the accused is discharged, seized property released, and no further proceedings are taken."
+   },
+   {
+    "q": "When ownership of forest produce is disputed, who is it presumed to belong to?",
+    "options": [
+     "The person in possession",
+     "The Central or State Government, until the contrary is proved",
+     "The local panchayat",
+     "The finder, until the Government proves otherwise"
+    ],
+    "answer": 1,
+    "why": "Sec. 69: produce is presumed to be the property of the Central or State Government until the contrary is proved."
+   },
+   {
+    "q": "Cattle trespassing in a Reserved Forest is deemed to be cattle damaging what, under the Kerala Cattle Trespass Act, 1961?",
+    "options": [
+     "A public plantation",
+     "Private crops",
+     "A public road",
+     "A canal embankment"
+    ],
+    "answer": 0,
+    "why": "Sec. 70: deemed cattle doing damage to a public plantation; may be seized and impounded by a Forest Officer or Police Officer."
+   }
+  ]
+ },
+ "p-23": {
+  "remember": [
+   "Sec. 71 highest fines: elephant Rs. 50; buffalo or camel Rs. 5.",
+   "Horse, bull, bullock, cow, calf, heifer: Rs. 3. Ass, pig, sheep, goat, kid: Rs. 1.",
+   "Sec. 72 special powers: Forest Officer not below Assistant Conservator of Forests."
+  ],
+  "questions": [
+   {
+    "q": "What is the highest fine for each elephant impounded under Sec. 71?",
+    "options": [
+     "Rs. 5.00",
+     "Rs. 3.00",
+     "Rs. 100.00",
+     "Rs. 50.00"
+    ],
+    "answer": 3,
+    "why": "Kerala Forest Act Sec. 71: for each elephant 50.00."
+   },
+   {
+    "q": "What is the highest fine for each buffalo or camel under Sec. 71?",
+    "options": [
+     "Rs. 50.00",
+     "Rs. 3.00",
+     "Rs. 5.00",
+     "Rs. 1.00"
+    ],
+    "answer": 2,
+    "why": "Sec. 71: for each buffalo or camel 5.00."
+   },
+   {
+    "q": "What is the highest fine for each cow or bull under Sec. 71?",
+    "options": [
+     "Rs. 1.00",
+     "Rs. 3.00",
+     "Rs. 5.00",
+     "Rs. 10.00"
+    ],
+    "answer": 1,
+    "why": "Sec. 71: horse, mare, bull, bullock, cow, calf or heifer 3.00."
+   },
+   {
+    "q": "What is the highest fine for each goat or pig under Sec. 71?",
+    "options": [
+     "Rs. 1.00",
+     "Rs. 3.00",
+     "Rs. 5.00",
+     "Rs. 0.50"
+    ],
+    "answer": 0,
+    "why": "Sec. 71: ass, pig, ram, ewe, sheep, lamb, goat or kid 1.00."
+   },
+   {
+    "q": "Who can the Government invest with special powers under Sec. 72?",
+    "options": [
+     "A Forest Officer not below Assistant Conservator of Forests",
+     "A Forest Officer not below Range Officer",
+     "A Forest Officer not below Conservator of Forests",
+     "Any Forest Guard"
+    ],
+    "answer": 0,
+    "why": "Sec. 72: any Forest Officer not below the rank of Assistant Conservator of Forests; powers may be withdrawn."
+   }
+  ]
+ },
+ "p-24": {
+  "remember": [
+   "Evidence recorded in a forest inquiry is admissible if taken in the accused's presence and recorded as per the CrPC 1898.",
+   "Forest Officers are public servants under the Indian Penal Code.",
+   "Forest Officers cannot trade in timber or hold forest leases without Government's written permission."
+  ],
+  "questions": [
+   {
+    "q": "When is evidence recorded in a forest inquiry admissible in a later trial before a Magistrate?",
+    "options": [
+     "When taken in the absence of the accused",
+     "When recorded by any Forest Guard",
+     "When taken in the presence of the accused and recorded under the Code of Criminal Procedure, 1898",
+     "When the Government approves it later"
+    ],
+    "answer": 2,
+    "why": "Sec. 72: evidence is admissible if taken in the presence of the accused and recorded as the CrPC 1898 provides."
+   },
+   {
+    "q": "Forest Officers are deemed public servants under which law?",
+    "options": [
+     "The Code of Civil Procedure",
+     "The Indian Penal Code",
+     "The Land Acquisition Act",
+     "The Kerala Cattle Trespass Act"
+    ],
+    "answer": 1,
+    "why": "Sec. 73: all Forest Officers are deemed public servants within the meaning of the Indian Penal Code."
+   },
+   {
+    "q": "A public servant does an act in good faith under the Forest Act. What protection applies?",
+    "options": [
+     "No suit, prosecution or proceeding lies against him",
+     "Only a civil suit lies against him",
+     "Only a departmental inquiry applies",
+     "He must pay compensation"
+    ],
+    "answer": 0,
+    "why": "Sec. 74: no suit or criminal prosecution or other proceeding lies for an act done in good faith."
+   },
+   {
+    "q": "What is a Forest Officer barred from doing without Government's written permission?",
+    "options": [
+     "Attending court",
+     "Seizing forest produce",
+     "Making an arrest",
+     "Trading in timber or forest produce"
+    ],
+    "answer": 3,
+    "why": "Sec. 75: no Forest Officer shall, as principal or agent, trade in timber or forest produce."
+   },
+   {
+    "q": "Under Sec. 75, a Forest Officer cannot become interested in which of the following?",
+    "options": [
+     "Any lease or mortgage of a forest or contract for working a forest",
+     "Any pension fund",
+     "Any government bond",
+     "Any land purchase for housing"
+    ],
+    "answer": 0,
+    "why": "Sec. 75: not be interested in any lease or mortgage of any forest or contract for working any forest, in the State or outside."
+   }
+  ]
+ },
+ "p-25": {
+  "remember": [
+   "Forest development tax: five per cent of the consideration paid on Government sale of forest produce.",
+   "It is in addition to Kerala General Sales Tax, not in place of it.",
+   "Sec. 75B sets up the Kerala Forest Development Fund."
+  ],
+  "questions": [
+   {
+    "q": "What is the rate of forest development tax on Government sale of forest produce?",
+    "options": [
+     "Ten per cent of the consideration paid",
+     "Five per cent of the consideration paid",
+     "Two per cent of the consideration paid",
+     "Fifteen per cent of the consideration paid"
+    ],
+    "answer": 1,
+    "why": "Sec. 75A: tax at the rate of five per cent of the amount of consideration paid."
+   },
+   {
+    "q": "Who gets exemption from the tax on produce other than timber, charcoal, cane, bamboo and firewood?",
+    "options": [
+     "Scheduled Caste or Scheduled Tribe members for bona fide personal use or traditional crafts",
+     "Any person buying for resale",
+     "Government contractors",
+     "Any person buying in bulk"
+    ],
+    "answer": 0,
+    "why": "Sec. 75A proviso: exemption for sales to SC/ST members for personal use or traditional crafts."
+   },
+   {
+    "q": "The forest development tax is related to Kerala General Sales Tax how?",
+    "options": [
+     "It replaces it",
+     "It is reduced by it",
+     "It is collected only if sales tax is not paid",
+     "It is in addition to it and not in lieu of it"
+    ],
+    "answer": 3,
+    "why": "Sec. 75A: the tax is in addition to and not in lieu of tax under the Kerala General Sales Tax Act 1963."
+   },
+   {
+    "q": "Which Fund is established for the State under Sec. 75B?",
+    "options": [
+     "The Kerala Forest Welfare Fund",
+     "The Forest Research Fund",
+     "The Kerala Forest Development Fund",
+     "The Kerala Wildlife Fund"
+    ],
+    "answer": 2,
+    "why": "Sec. 75B: a Fund called the Kerala Forest Development Fund is established."
+   }
+  ]
+ },
+ "p-26": {
+  "remember": [
+   "Tax proceeds first go to the Consolidated Fund; after collection costs, the rest goes to the Development Fund.",
+   "Fund split: sixty per cent for soft-wood and industrial trees, forty per cent for forest research.",
+   "Fund is administered by an officer not below Chief Conservator of Forests."
+  ],
+  "questions": [
+   {
+    "q": "Where are the proceeds of forest development tax first credited?",
+    "options": [
+     "The Consolidated Fund of the State",
+     "The Kerala Forest Development Fund directly",
+     "The Public Treasury of the district",
+     "The local authority fund"
+    ],
+    "answer": 0,
+    "why": "Sec. 75B: proceeds are first credited to the Consolidated Fund, then collection expenses are deducted."
+   },
+   {
+    "q": "What share of the Development Fund goes to planting soft-wood and industrial trees?",
+    "options": [
+     "Sixty per cent",
+     "Forty per cent",
+     "Fifty per cent",
+     "Seventy per cent"
+    ],
+    "answer": 0,
+    "why": "Sec. 75B(a): sixty per cent for planting and maintenance of soft-wood and raw-material trees."
+   },
+   {
+    "q": "What share of the Development Fund goes to forest research?",
+    "options": [
+     "Sixty per cent",
+     "Twenty per cent",
+     "Thirty per cent",
+     "Forty per cent"
+    ],
+    "answer": 3,
+    "why": "Sec. 75B(b): forty per cent for forest research."
+   },
+   {
+    "q": "Who holds and administers the Development Fund for the Government?",
+    "options": [
+     "An officer not below Conservator of Forests",
+     "An officer not below Divisional Forest Officer",
+     "An officer not below Chief Conservator of Forests",
+     "The District Collector"
+    ],
+    "answer": 2,
+    "why": "Sec. 75B: administered by an officer not below the rank of Chief Conservator of Forests."
+   },
+   {
+    "q": "Under Sec. 76, the Government may make rules by Gazette notification for the protection and management of whom?",
+    "options": [
+     "Plantation workers",
+     "Hill tribes",
+     "Forest guards",
+     "Cattle owners"
+    ],
+    "answer": 1,
+    "why": "Sec. 76: rules for the protection, advancement, treatment and management of hill tribes."
+   }
+  ]
+ },
+ "p-27": {
+  "remember": [
+   "Rules must be laid before the Legislative Assembly for not less than fourteen days.",
+   "Contractors and permit, licence or lease holders answer for acts of their servants or agents.",
+   "Unpaid Government dues are recovered as arrears of land revenue."
+  ],
+  "questions": [
+   {
+    "q": "Rules under Sec. 76 can regulate rewards paid to whom?",
+    "options": [
+     "Officers and informers",
+     "Only Forest Guards",
+     "Only informers",
+     "Contractors and lessees"
+    ],
+    "answer": 0,
+    "why": "Sec. 76: regulate rewards to officers and informers from fines and confiscations or from the Public Treasury."
+   },
+   {
+    "q": "For how long must rules be laid before the Legislative Assembly?",
+    "options": [
+     "Not less than seven days",
+     "Not less than thirty days",
+     "Not less than ten days",
+     "Not less than fourteen days"
+    ],
+    "answer": 3,
+    "why": "Sec. 77: laid for not less than fourteen days as soon as possible after they are made."
+   },
+   {
+    "q": "Who is responsible for loss caused by a contractor's servants or agents breaking the Act?",
+    "options": [
+     "Only the servants themselves",
+     "The Forest Department",
+     "Contractors and permit, licence or lease holders",
+     "The Divisional Forest Officer"
+    ],
+    "answer": 2,
+    "why": "Sec. 78: contractors and holders shall be held responsible for acts of their subordinates, servants or agents."
+   },
+   {
+    "q": "How are unpaid Government dues under the Act recovered?",
+    "options": [
+     "As a civil court decree",
+     "As an arrear of land revenue",
+     "As a fine by the Magistrate",
+     "By sale of the produce only"
+    ],
+    "answer": 1,
+    "why": "Sec. 79: recovered as if it were an arrear of land revenue."
+   }
+  ]
+ },
+ "p-28": {
+  "remember": [
+   "Money due for forest produce is a first charge on it; unclaimed surplus is forfeited after six months.",
+   "Land needed for the Act is a public purpose under the Land Acquisition Act.",
+   "Trees on land granted for cultivation: removed within eighteen months of application."
+  ],
+  "questions": [
+   {
+    "q": "Under Sec. 80, what is money payable for forest produce deemed to be?",
+    "options": [
+     "A first charge on that produce",
+     "A second charge on the produce",
+     "An arrear of tax only",
+     "A personal loan to the buyer"
+    ],
+    "answer": 0,
+    "why": "Sec. 80: the amount is deemed a first charge on the produce."
+   },
+   {
+    "q": "Surplus sale proceeds under Sec. 80 are forfeited to the Government if unclaimed within what period?",
+    "options": [
+     "Six months from the date of sale",
+     "Three months from the date of sale",
+     "One year from the date of sale",
+     "Thirty days from the date of sale"
+    ],
+    "answer": 0,
+    "why": "Sec. 80: surplus not claimed within six months from the date of the sale is forfeited to the Government."
+   },
+   {
+    "q": "Land needed for the purposes of the Act is deemed needed for what, under the Land Acquisition Act?",
+    "options": [
+     "A private purpose",
+     "A military purpose",
+     "A public purpose",
+     "A temporary purpose"
+    ],
+    "answer": 2,
+    "why": "Sec. 81: deemed needed for a public purpose within the meaning of the Land Acquisition Act."
+   },
+   {
+    "q": "On land granted for permanent cultivation, trees must be removed by the Forest Department within what time of the grantee's application?",
+    "options": [
+     "Twelve months",
+     "Eighteen months",
+     "Six months",
+     "Twenty-four months"
+    ],
+    "answer": 1,
+    "why": "Sec. 82: removed within eighteen months of receipt of the application; if not, they pass to the landowner on payment of seigniorage."
+   },
+   {
+    "q": "If the Forest Department fails to remove the trees in time, what happens under Sec. 82?",
+    "options": [
+     "They become the landowner's on payment of seigniorage value",
+     "They become the landowner's free of cost",
+     "They stay with the Government forever",
+     "They are sold by auction"
+    ],
+    "answer": 0,
+    "why": "Sec. 82: trees and timber become the property of the landowner on payment of the seigniorage value fixed by Government."
+   }
+  ]
+ },
+ "p-29": {
+  "remember": [
+   "Settlement Officer's orders are enforced by the District Court as its own decree (CPC 1908).",
+   "Abetment is punished with the same punishment as the offence, even if the act is not committed.",
+   "Sec. 87: Government may delegate powers to the Chief Conservator of Forests or another officer."
+  ],
+  "questions": [
+   {
+    "q": "Which court enforces the orders of a Forest Settlement Officer?",
+    "options": [
+     "The High Court",
+     "The Magistrate Court",
+     "The Supreme Court",
+     "The District Court"
+    ],
+    "answer": 3,
+    "why": "Sec. 83: enforceable by the District Court within whose jurisdiction the land is situated."
+   },
+   {
+    "q": "Settlement Officer's orders are enforced as if they were a decree under which Code?",
+    "options": [
+     "Code of Civil Procedure, 1908",
+     "Code of Criminal Procedure, 1898",
+     "Indian Penal Code",
+     "Land Acquisition Act"
+    ],
+    "answer": 0,
+    "why": "Sec. 83: as if it were a decree under the Code of Civil Procedure, 1908."
+   },
+   {
+    "q": "How is abetment of an offence under the Forest Act punished?",
+    "options": [
+     "With half the punishment of the offence",
+     "With the punishment provided for that offence, even if the act is not committed",
+     "Only if the act abetted is committed",
+     "With a fine of Rs. 100 only"
+    ],
+    "answer": 1,
+    "why": "Sec. 84: abettor is punished with the punishment for that offence whether or not the abetted act is committed."
+   },
+   {
+    "q": "Which Act, as in force in Malabar, was repealed by Sec. 85, along with the Travancore-Cochin Forest Act, 1951?",
+    "options": [
+     "The Madras Forest Act, 1882",
+     "The Indian Forest Act, 1927",
+     "The Madras Forest Act, 1927",
+     "The Kerala Cattle Trespass Act, 1961"
+    ],
+    "answer": 0,
+    "why": "Sec. 85 repealed the Travancore-Cochin Forest Act 1951, the Madras Forest Act 1882 and the Madras Wild Elephants Preservation Act 1873."
+   },
+   {
+    "q": "To whom can the Government delegate its powers under Sec. 87?",
+    "options": [
+     "Only the District Collector",
+     "Only the Divisional Forest Officer",
+     "Only the Legislative Assembly",
+     "The Chief Conservator of Forests or another officer the Government appoints"
+    ],
+    "answer": 3,
+    "why": "Sec. 87: Government may delegate to the Chief Conservator of Forests or to such other officer or authority as it appoints."
+   }
+  ]
+ },
+ "p-30": {
+  "remember": [
+   "Unmarked timber from a timber-yard: the Divisional Forest Officer serves a notice instead of a Gazette notice.",
+   "Claimants get fourteen days from service of notice to give a written statement.",
+   "Forest produce includes timber, charcoal, wood-oil, gum, resin, lac, fibres, and roots of sandalwood and rosewood."
+  ],
+  "questions": [
+   {
+    "q": "For unmarked timber collected from a timber-yard, who serves the notice instead of publishing in the Gazette?",
+    "options": [
+     "The Range Officer",
+     "The District Collector",
+     "The Divisional Forest Officer",
+     "The Chief Conservator of Forests"
+    ],
+    "answer": 2,
+    "why": "Sec. 43 (1973 change): the Divisional Forest Officer serves a notice instead of a Gazette notice."
+   },
+   {
+    "q": "How long do claimants have to present a written statement to prove their claim over unmarked timber?",
+    "options": [
+     "Fourteen days from service of the notice",
+     "Seven days",
+     "Thirty days",
+     "Ninety days"
+    ],
+    "answer": 0,
+    "why": "Sec. 43: within fourteen days from the date of service of the notice."
+   },
+   {
+    "q": "Which of these is forest produce whether found in a forest or not?",
+    "options": [
+     "Roots of sandalwood and rosewood",
+     "Silk cocoons",
+     "Honey",
+     "Limestone"
+    ],
+    "answer": 0,
+    "why": "Sec. 2: timber, charcoal, wood-oil, gum, resin, natural varnish, bark, lac, fibres and roots of sandalwood and rosewood, wherever found."
+   },
+   {
+    "q": "Which items count as forest produce only when found in a forest?",
+    "options": [
+     "Charcoal and timber",
+     "Gum and resin",
+     "Lac and fibres",
+     "Silk cocoons, honey and wax"
+    ],
+    "answer": 3,
+    "why": "Sec. 2(c): silk cocoons, honey and wax, and (d) peat, surface soil, rock and minerals, when found in a forest."
+   }
+  ]
+ },
+ "p-31": {
+  "remember": [
+   "Appeal to the High Court under Sec. 12A: within ninety days of the District Court's order; fee Rs. 100.",
+   "Sec. 27 (amended): jail 1 to 5 years and fine Rs. 1,000 to Rs. 5,000, plus compensation.",
+   "Setting fire to or endangering a Reserved Forest by fire is an offence under Sec. 27."
+  ],
+  "questions": [
+   {
+    "q": "Within what time must an appeal to the High Court under Sec. 12A be made?",
+    "options": [
+     "Thirty days",
+     "Sixty days",
+     "Ninety days from the date of the District Court's order",
+     "One year"
+    ],
+    "answer": 2,
+    "why": "Sec. 12A: within ninety days from the date of that order."
+   },
+   {
+    "q": "What fee must accompany a High Court appeal under Sec. 12A?",
+    "options": [
+     "Fifty rupees",
+     "One hundred rupees",
+     "Five hundred rupees",
+     "One thousand rupees"
+    ],
+    "answer": 1,
+    "why": "Sec. 12A(2): accompanied by a fee of one hundred rupees."
+   },
+   {
+    "q": "What is the jail term under amended Sec. 27 for such offences in a Reserved Forest?",
+    "options": [
+     "Not less than one year but up to five years",
+     "Not less than six months but up to two years",
+     "Not less than three years but up to seven years",
+     "Up to six months only"
+    ],
+    "answer": 0,
+    "why": "Sec. 27: imprisonment not less than one year but may extend to five years."
+   },
+   {
+    "q": "What is the fine under amended Sec. 27?",
+    "options": [
+     "Not less than Rs. 500 but up to Rs. 2,000",
+     "Not less than Rs. 10,000 but up to Rs. 25,000",
+     "Up to Rs. 200 only",
+     "Not less than Rs. 1,000 but up to Rs. 5,000"
+    ],
+    "answer": 3,
+    "why": "Sec. 27: fine not less than one thousand rupees but may extend to five thousand rupees, plus compensation the court directs."
+   },
+   {
+    "q": "Kindling or leaving a fire burning so as to endanger a Reserved Forest is what under Sec. 27?",
+    "options": [
+     "Allowed with permission of a Range Officer",
+     "Only a civil wrong",
+     "An offence",
+     "Allowed in summer"
+    ],
+    "answer": 2,
+    "why": "Sec. 27: setting fire or leaving a fire burning in a manner to endanger the Reserved Forest is an offence."
+   }
+  ]
+ },
+ "p-32": {
+  "remember": [
+   "Knowingly receiving or possessing forest produce illicitly removed from a Reserved Forest is an offence (Sec. 27).",
+   "Sandalwood stock above 1 kg (oil above 100 ml) must be declared within ninety days.",
+   "Sandal tree permission cannot be refused if the tree is dead, wind fallen or a danger."
+  ],
+  "questions": [
+   {
+    "q": "Knowingly receiving forest produce illicitly removed from a Reserved Forest is what under Sec. 27?",
+    "options": [
+     "Not an offence if bought openly",
+     "An offence",
+     "An offence only if more than a ton",
+     "Only a civil matter"
+    ],
+    "answer": 1,
+    "why": "Sec. 27: knowingly receives or has in possession any forest produce illicitly removed from a Reserved Forest."
+   },
+   {
+    "q": "Stock of sandalwood above what quantity must be declared under Sec. 47D?",
+    "options": [
+     "One kilogram",
+     "Ten kilograms",
+     "Five kilograms",
+     "One hundred grams"
+    ],
+    "answer": 0,
+    "why": "Sec. 47D: sandalwood in excess of one kilogram or oil in excess of one hundred millilitre."
+   },
+   {
+    "q": "Within what time must the sandalwood stock be declared from the commencement?",
+    "options": [
+     "Ninety days",
+     "Thirty days",
+     "Sixty days",
+     "One year"
+    ],
+    "answer": 0,
+    "why": "Sec. 47D: within ninety days from such date."
+   },
+   {
+    "q": "When can permission to cut a sandal tree not be refused under Sec. 47B?",
+    "options": [
+     "If the tree is on private land",
+     "If the tree is more than fifty years old",
+     "If the tree is dead, wind fallen or a danger to life or property",
+     "If the owner pays a fee"
+    ],
+    "answer": 2,
+    "why": "Sec. 47B: permission shall not be refused if the tree is dead or wind fallen or constitutes a danger to life or property."
+   },
+   {
+    "q": "Who may cancel or suspend a sandalwood licence under Sec. 47C?",
+    "options": [
+     "The Magistrate without hearing the holder",
+     "The authorised officer, after hearing the holder",
+     "The police officer on his own",
+     "The licensee himself"
+    ],
+    "answer": 1,
+    "why": "Sec. 47C: the authorised officer may cancel or suspend after giving the holder an opportunity of being heard."
+   }
+  ]
+ },
+ "p-33": {
+  "remember": [
+   "Sandal tree cutting or removal, first offence: jail 3 to 7 years, fine Rs. 10,000 to Rs. 25,000.",
+   "Repeat sandalwood offence: jail not less than five years.",
+   "Kerala Cattle Trespass Act 1961 extends to the whole of Kerala."
+  ],
+  "questions": [
+   {
+    "q": "What is the jail term for a first offence of cutting or removing a sandal tree under Sec. 47G?",
+    "options": [
+     "Not less than three years but up to seven years",
+     "Not less than one year but up to five years",
+     "Not less than five years but up to ten years",
+     "Up to six months"
+    ],
+    "answer": 0,
+    "why": "Sec. 47G: imprisonment not less than three years but may extend to seven years."
+   },
+   {
+    "q": "What is the minimum fine for a first sandalwood offence under Sec. 47G?",
+    "options": [
+     "One thousand rupees",
+     "Five thousand rupees",
+     "Twenty-five thousand rupees",
+     "Ten thousand rupees"
+    ],
+    "answer": 3,
+    "why": "Sec. 47G: fine not less than ten thousand rupees (up to twenty-five thousand)."
+   },
+   {
+    "q": "What is the minimum jail term for a second or later sandalwood offence?",
+    "options": [
+     "Five years",
+     "Three years",
+     "Seven years",
+     "One year"
+    ],
+    "answer": 0,
+    "why": "Sec. 47G proviso: not less than five years for a second or subsequent offence."
+   },
+   {
+    "q": "The Kerala Cattle Trespass Act 1961 extends to which area?",
+    "options": [
+     "Only Malabar",
+     "The whole of the State of Kerala",
+     "Only Reserved Forests",
+     "Only municipal areas"
+    ],
+    "answer": 1,
+    "why": "Cattle Trespass Act Sec. 1: it extends to the whole of the State of Kerala."
+   },
+   {
+    "q": "Which of these animals is counted as cattle under the Cattle Trespass Act Sec. 2?",
+    "options": [
+     "Elephants",
+     "Dogs",
+     "Cats",
+     "Ducks"
+    ],
+    "answer": 0,
+    "why": "Sec. 2: cattle includes elephants, camels, buffaloes, horses, mules, asses, pigs, sheep, goats and fowls."
+   }
+  ]
+ },
+ "p-34": {
+  "remember": [
+   "Pounds may be set up in each village panchayat or municipality if the local authority decides.",
+   "Local authority controls pounds and fixes feeding rates; it appoints the pound-keeper.",
+   "An adjacent local authority may use a pound on mutually agreed conditions."
+  ],
+  "questions": [
+   {
+    "q": "Who decides whether a pound is set up in a village panchayat or municipality?",
+    "options": [
+     "The Forest Department",
+     "The District Court",
+     "The State Police",
+     "The local authority"
+    ],
+    "answer": 3,
+    "why": "Cattle Trespass Act Sec. 3: pounds may be established if the local authority so decides."
+   },
+   {
+    "q": "Can a pound of one local authority be used by another?",
+    "options": [
+     "No, never",
+     "Yes, free of any conditions",
+     "Yes, by the adjacent local authority on mutually agreed conditions",
+     "Only with the High Court's permission"
+    ],
+    "answer": 2,
+    "why": "Sec. 3: a pound may be used by the adjacent local authority subject to conditions mutually agreed."
+   },
+   {
+    "q": "Who fixes the rates for feeding and watering impounded cattle?",
+    "options": [
+     "The local authority",
+     "The pound-keeper",
+     "The Magistrate",
+     "The cattle owner"
+    ],
+    "answer": 0,
+    "why": "Sec. 4: pounds are under the local authority, which fixes and may alter the rates of charge."
+   },
+   {
+    "q": "Who appoints the pound-keeper?",
+    "options": [
+     "The local authority concerned",
+     "The Government directly",
+     "The District Collector",
+     "The Forest Officer"
+    ],
+    "answer": 0,
+    "why": "Sec. 5: every pound is in the charge of a pound-keeper appointed by the local authority concerned."
+   }
+  ]
+ },
+ "p-35": {
+  "remember": [
+   "The pound-keeper registers the cattle and feeds and waters them until disposed of.",
+   "The cultivator or occupier may seize cattle damaging land and send them to the pound within twelve hours.",
+   "Police must aid in preventing resistance to seizure and rescues."
+  ],
+  "questions": [
+   {
+    "q": "Who must register details when cattle are brought to the pound?",
+    "options": [
+     "The local authority president",
+     "The police officer",
+     "The seizer",
+     "The pound-keeper, in his register"
+    ],
+    "answer": 3,
+    "why": "Cattle Trespass Act Sec. 7: the pound-keeper shall enter in his register the particulars of the cattle."
+   },
+   {
+    "q": "What is the pound-keeper's duty towards impounded cattle?",
+    "options": [
+     "To release them at once",
+     "To sell them at once",
+     "To take charge of, feed and water them until disposed of",
+     "To send them to the owner"
+    ],
+    "answer": 2,
+    "why": "Sec. 8: the pound-keeper shall take charge of, feed and water the cattle until they are disposed of."
+   },
+   {
+    "q": "Cattle damaging land are seized. Within what time must they be sent to the pound?",
+    "options": [
+     "Twenty-four hours",
+     "Twelve hours",
+     "Six hours",
+     "Seven days"
+    ],
+    "answer": 1,
+    "why": "Sec. 9: sent within twelve hours to the pound."
+   },
+   {
+    "q": "Who may seize cattle trespassing on land and doing damage under Sec. 9?",
+    "options": [
+     "The cultivator or occupier of the land",
+     "Only a Magistrate",
+     "Only a pound-keeper",
+     "Only a Forest Officer"
+    ],
+    "answer": 0,
+    "why": "Sec. 9: the cultivator or occupier may seize or cause to be seized cattle trespassing and doing damage."
+   },
+   {
+    "q": "What must police officers do when required in cattle seizures?",
+    "options": [
+     "Keep away from the seizure",
+     "Fine the seizer",
+     "Take the cattle themselves",
+     "Aid in preventing resistance to seizures and rescues"
+    ],
+    "answer": 3,
+    "why": "Sec. 9: all officers of Police shall, when required, aid in preventing resistance to seizure and rescues."
+   }
+  ]
+ },
+ "p-36": {
+  "remember": [
+   "Cattle damaging public roads or canals: sent to the nearest pound within twenty-four hours.",
+   "Pound-keeper levies a fine per head as per the Gazette scale; fines go to the local authority fund.",
+   "Aerodrome strays: fine up to four times the normal fine."
+  ],
+  "questions": [
+   {
+    "q": "Cattle damage a public road or canal. Within what time must they be sent to the nearest pound?",
+    "options": [
+     "Twelve hours",
+     "Seven days",
+     "Twenty-four hours",
+     "Forty-eight hours"
+    ],
+    "answer": 2,
+    "why": "Cattle Trespass Act Sec. 10: sent within twenty-four hours to the nearest pound."
+   },
+   {
+    "q": "Who levies the fine on impounded cattle?",
+    "options": [
+     "The local authority president",
+     "The pound-keeper, as per the notified scale",
+     "The police officer",
+     "The Magistrate"
+    ],
+    "answer": 1,
+    "why": "Sec. 11: for every head impounded the pound-keeper shall levy a fine in accordance with the scale."
+   },
+   {
+    "q": "Where are the fines levied under Sec. 11 credited?",
+    "options": [
+     "The fund of the local authority",
+     "The Consolidated Fund of the State",
+     "The Forest Development Fund",
+     "The pound-keeper's own account"
+    ],
+    "answer": 0,
+    "why": "Sec. 11: fines shall be credited to the fund of the local authority."
+   },
+   {
+    "q": "For cattle habitually straying into an aerodrome, how high can the fine be?",
+    "options": [
+     "Up to four times the normal fine",
+     "Up to twice the normal fine",
+     "Up to ten times the normal fine",
+     "The same as the normal fine"
+    ],
+    "answer": 0,
+    "why": "Sec. 11A: fine not exceeding four times the fine under Sec. 11(1)."
+   }
+  ]
+ },
+ "p-37": {
+  "remember": [
+   "Owner claims cattle by paying fines and charges; the pound-keeper delivers them.",
+   "Unclaimed within seven days of notice: sold by public auction by the local authority.",
+   "Police, officers, pound-keeper or local authority members may not buy cattle at the sale."
+  ],
+  "questions": [
+   {
+    "q": "How does an owner get back impounded cattle?",
+    "options": [
+     "By paying only the fine",
+     "By getting a court order only",
+     "By claiming them and paying the fines and charges",
+     "By waiting seven days"
+    ],
+    "answer": 2,
+    "why": "Cattle Trespass Act Sec. 12: the pound-keeper delivers them on payment of the fines and charges."
+   },
+   {
+    "q": "If cattle are not claimed within what period from the date of notice are they sold?",
+    "options": [
+     "Three days",
+     "Seven days",
+     "Fourteen days",
+     "Thirty days"
+    ],
+    "answer": 1,
+    "why": "Sec. 13: not claimed within seven days from the date of the notice, they are sold by public auction."
+   },
+   {
+    "q": "Who sells unclaimed cattle by public auction under Sec. 13?",
+    "options": [
+     "The local authority",
+     "The pound-keeper alone",
+     "The Forest Department",
+     "The Police"
+    ],
+    "answer": 0,
+    "why": "Sec. 13: sold by public auction by the local authority."
+   },
+   {
+    "q": "An owner says the seizure was illegal. How can he get the cattle?",
+    "options": [
+     "Without any deposit",
+     "Only after a court judgment",
+     "Only after seven days",
+     "On depositing the fines and charges, then complain under Sec. 19"
+    ],
+    "answer": 3,
+    "why": "Sec. 14: upon deposit of the fines and charges the cattle shall be delivered; he may then complain under Sec. 19."
+   },
+   {
+    "q": "Who may NOT buy cattle at a sale under the Act?",
+    "options": [
+     "A police officer, pound-keeper or local authority member",
+     "Any farmer",
+     "Any cattle owner",
+     "Any trader"
+    ],
+    "answer": 0,
+    "why": "Sec. 18: no such officer shall directly or indirectly purchase any cattle at a sale under the Act."
+   }
+  ]
+ },
+ "p-38": {
+  "remember": [
+   "Complaint of illegal seizure: within ten days of seizure, to the local authority.",
+   "Compensation for illegal seizure: up to Rs. 100, plus fines paid and release expenses.",
+   "Opposing seizure or rescuing cattle: jail up to six months, or fine up to Rs. 500, or both."
+  ],
+  "questions": [
+   {
+    "q": "Within how many days of seizure must a complaint of illegal seizure be made?",
+    "options": [
+     "Seven days",
+     "Ten days",
+     "Fourteen days",
+     "Thirty days"
+    ],
+    "answer": 1,
+    "why": "Cattle Trespass Act Sec. 19: within ten days from the date of seizure."
+   },
+   {
+    "q": "What is the highest reasonable compensation for an illegal seizure under Sec. 21?",
+    "options": [
+     "One hundred rupees",
+     "Fifty rupees",
+     "Two hundred and fifty rupees",
+     "Five hundred rupees"
+    ],
+    "answer": 0,
+    "why": "Sec. 21: reasonable compensation not exceeding one hundred rupees."
+   },
+   {
+    "q": "What is the maximum fine for forcibly opposing a seizure or rescuing cattle?",
+    "options": [
+     "One hundred rupees",
+     "Two hundred and fifty rupees",
+     "One thousand rupees",
+     "Five hundred rupees"
+    ],
+    "answer": 3,
+    "why": "Sec. 23: imprisonment up to six months, or fine up to five hundred rupees, or both."
+   },
+   {
+    "q": "What is the penalty for an owner whose cattle stray and damage land under Sec. 24?",
+    "options": [
+     "Fine up to Rs. 25 only",
+     "Jail up to six months only",
+     "Fine Rs. 25 to Rs. 250, or jail up to three months, or both",
+     "Fine Rs. 500 to Rs. 1,000"
+    ],
+    "answer": 2,
+    "why": "Sec. 24: fine not less than twenty-five rupees but not exceeding two hundred and fifty, or imprisonment up to three months, or both."
+   }
+  ]
+ },
+ "p-39": {
+  "remember": [
+   "For a Sec. 24 offence police may investigate, but cannot arrest without a Magistrate's warrant.",
+   "Pound-keeper failing duties: fine up to Rs. 50, recoverable from salary.",
+   "The Act does not bar a civil suit for crop damage; rules are laid before the Assembly for fourteen days."
+  ],
+  "questions": [
+   {
+    "q": "Can a police officer arrest without warrant a person accused of an offence under Sec. 24?",
+    "options": [
+     "No, he needs a warrant from a Magistrate",
+     "Yes, always",
+     "Yes, if the cattle are elephants",
+     "Yes, with the local authority's order"
+    ],
+    "answer": 0,
+    "why": "Cattle Trespass Act Sec. 26: he shall not arrest without warrant from a Magistrate any person accused of an offence under Sec. 24."
+   },
+   {
+    "q": "What is the maximum fine on a pound-keeper who fails in his duties under Sec. 27?",
+    "options": [
+     "Fifty rupees",
+     "Twenty-five rupees",
+     "One hundred rupees",
+     "Five hundred rupees"
+    ],
+    "answer": 0,
+    "why": "Sec. 27: fine not exceeding fifty rupees, recoverable by deduction from salary."
+   },
+   {
+    "q": "How may the fine on a pound-keeper be recovered?",
+    "options": [
+     "By selling his property only",
+     "By imprisonment only",
+     "From the cattle owner",
+     "By deduction from his salary"
+    ],
+    "answer": 3,
+    "why": "Sec. 27: such fines may be recovered by deductions from the pound-keeper's salary."
+   },
+   {
+    "q": "A farmer's crops are damaged by cattle. Can he sue for compensation in a civil court?",
+    "options": [
+     "No, the Act bars it",
+     "Only before the local authority",
+     "Yes, the Act does not bar such a suit",
+     "Only after the criminal case ends"
+    ],
+    "answer": 2,
+    "why": "Sec. 29: nothing prohibits a person whose crops are damaged from suing for compensation."
+   },
+   {
+    "q": "For how long must rules under the Cattle Trespass Act be laid before the Legislative Assembly?",
+    "options": [
+     "Not less than seven days",
+     "Not less than fourteen days",
+     "Not less than thirty days",
+     "Not less than ninety days"
+    ],
+    "answer": 1,
+    "why": "Sec. 32: laid before the Legislative Assembly for a period of not less than fourteen days."
+   }
+  ]
+ }
+}

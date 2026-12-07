@@ -1,0 +1,808 @@
+[
+ {
+  "id": "f3_001",
+  "topic": "Cattle trespass: Short title",
+  "prompt": "Where does the Cattle Trespass Act apply?",
+  "tip": "It extends to the whole of Kerala. Government may exclude any area by Gazette notification.",
+  "quote": {
+   "text": "It extends to the whole of the State of Kerala.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 1 (Short title)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_002",
+  "topic": "Cattle trespass: Definitions",
+  "prompt": "Which animals count as cattle under the Act?",
+  "tip": "Cows, oxen, bulls, elephants, camels, buffaloes, horses, pigs, sheep, goats and fowls. Govt may add more by notification.",
+  "quote": {
+   "text": "\"cattle\" means cows, oxen and bulls and includes elephants, camels, buffaloes, horses, mares, geldings, ponies, colts, fillies, mules, asses, pigs, rams, ewes, sheep, lambs, goats, kids, and fowls",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 2 (Definitions)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_003",
+  "topic": "Cattle trespass: Pounds",
+  "prompt": "Who decides to set up pounds?",
+  "tip": "Pounds may be set up in each village panchayat or municipality if the local authority so decides.",
+  "quote": {
+   "text": "Pounds may be established at such places in each village panchayat or municipality if the local authority so decides.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 3 (Establishment of pounds)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_004",
+  "topic": "Cattle trespass: Pounds",
+  "prompt": "Can one local authority use another's pound?",
+  "tip": "Yes. An adjacent local authority may use it on conditions mutually agreed by the authorities.",
+  "quote": {
+   "text": "Any pound established in one local authority may be used by the adjacent local authority subject to the conditions as may be mutually agreed",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 3 (Establishment of pounds)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_005",
+  "topic": "Cattle trespass: Pounds",
+  "prompt": "Who controls pounds and fixes feeding charges?",
+  "tip": "The local authority controls pounds. It fixes and may alter the rates for feeding and watering impounded cattle.",
+  "quote": {
+   "text": "The pounds shall be under the control of the local authority and that authority shall fix, and may, from time to time, alter the rates of charge for feeding and watering impounded cattle.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 4 (Control of pounds)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_006",
+  "topic": "Cattle trespass: Pound-keeper",
+  "prompt": "Who appoints the pound-keeper? What is his status?",
+  "tip": "The local authority appoints him. Every pound is in the charge of a pound-keeper.",
+  "quote": {
+   "text": "Every pound shall be in the charge of a pound- keeper appointed by the local authority concerned.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 5 (Appointment of pound-keepers)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_007",
+  "topic": "Cattle trespass: Pound-keeper",
+  "prompt": "What must the pound-keeper enter when cattle are brought in?",
+  "tip": "Number and description of cattle, day and hour, seizer's name and residence, and the owner's if known.",
+  "quote": {
+   "text": "the pound-keeper shall enter in his register-",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 7 (To register seizures)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_008",
+  "topic": "Cattle trespass: Pound-keeper",
+  "prompt": "What is the pound-keeper's duty towards the cattle?",
+  "tip": "He must take charge of, feed and water the cattle until they are disposed of.",
+  "quote": {
+   "text": "The pound-keeper shall take charge of, feed and water the cattle, until they are disposed of as hereinafter directed.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 8 (To take charge of and feed cattle)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_009",
+  "topic": "Cattle trespass: Seizure",
+  "prompt": "Who may seize cattle damaging land, and in what time must they go to the pound?",
+  "tip": "The cultivator or occupier may seize them. They must be sent to the pound within twelve hours.",
+  "quote": {
+   "text": "may seize, or cause to be seized, any cattle trespassing on such land and doing damage thereto or to any crop or produce thereon, and send them or cause them to be sent within twelve hours to the pound",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 9 (Cattle damaging land may be seized)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_010",
+  "topic": "Cattle trespass: Seizure",
+  "prompt": "What must police do when cattle are seized?",
+  "tip": "Police must aid when required in preventing resistance to seizures and rescues from the seizers.",
+  "quote": {
+   "text": "All officers of Police shall, when required, aid in preventing-",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 9 (Cattle damaging land may be seized)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_011",
+  "topic": "Cattle trespass: Seizure",
+  "prompt": "Cattle damaging public roads or canals: time to reach the pound?",
+  "tip": "Persons in charge and police may seize them. They must be sent to the nearest pound within twenty-four hours.",
+  "quote": {
+   "text": "shall sent them or cause them to be sent within twenty-four hours , to the nearest pound.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 10 (Cattle damaging public roads, canals and embankments)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_012",
+  "topic": "Cattle trespass: Fines",
+  "prompt": "Who levies the fine on impounded cattle, and per what?",
+  "tip": "The pound-keeper levies a fine for every head of cattle, as per the scale notified in the Gazette.",
+  "quote": {
+   "text": "For every head of cattle impounded as aforesaid the pound-keeper shall levy a fine in accordance with the scale",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 11 (Fines for cattle impounded)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_013",
+  "topic": "Cattle trespass: Fines",
+  "prompt": "Where do fines levied go? Where is the fine list shown?",
+  "tip": "All fines levied go to the fund of the local authority.",
+  "quote": {
+   "text": "shall be credited to the fund of the local authority.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 11 (Fines for cattle impounded)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_014",
+  "topic": "Cattle trespass: Fines",
+  "prompt": "How high can the fine be at an aerodrome?",
+  "tip": "If cattle habitually stray into an aerodrome, the fine may be up to four times the normal fine.",
+  "quote": {
+   "text": "not exceeding four times the fine prescribed under sub-section (1) of section II, shall be levied.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 11A (Cattle straying in aerodromes)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_015",
+  "topic": "Cattle trespass: Delivery and sale",
+  "prompt": "How does an owner get back impounded cattle?",
+  "tip": "The owner or agent claims them and pays the fines and charges. The pound-keeper then delivers them.",
+  "quote": {
+   "text": "the pound-keeper shall deliver them to him on payment of the fines and charges incurred in respect of such cattle.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 12 (Owner claims the cattle)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_016",
+  "topic": "Cattle trespass: Delivery and sale",
+  "prompt": "When are unclaimed cattle sold?",
+  "tip": "If not claimed within seven days of the notice, they are sold by public auction by the local authority.",
+  "quote": {
+   "text": "If the cattle be not claimed within seven days from the date of the notice, they shall be sold by public auction by the local authority",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 13 (Cattle not claimed within a week)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_017",
+  "topic": "Cattle trespass: Delivery and sale",
+  "prompt": "Owner says the seizure was illegal. Can he get the cattle?",
+  "tip": "Yes, on depositing the fines and charges. He can then complain under Sec. 19.",
+  "quote": {
+   "text": "then, upon deposit of the fines and charges incurred in respect of the cattle, the cattle shall be delivered to him.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 14 (Owner disputing legality of seizure)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_018",
+  "topic": "Cattle trespass: Delivery and sale",
+  "prompt": "Who may not buy cattle at a pound sale?",
+  "tip": "No police officer, officer, pound-keeper or local authority member may buy cattle at a sale under the Act.",
+  "quote": {
+   "text": "shall, directly or indirectly purchase any cattle at a sale under this Act.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 18 (Officers not to purchase cattle)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_019",
+  "topic": "Cattle trespass: Complaints",
+  "prompt": "Within how many days must a complaint of illegal seizure be made?",
+  "tip": "Within ten days from the date of seizure, to the local authority.",
+  "quote": {
+   "text": "may at any time within ten days from the date ofseizure, make a complaint",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 19 (Power to make complaints)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_020",
+  "topic": "Cattle trespass: Complaints",
+  "prompt": "What compensation can be awarded for illegal seizure?",
+  "tip": "Reasonable compensation up to one hundred rupees, plus fines paid and expenses of releasing the cattle.",
+  "quote": {
+   "text": "reasonable compensation not exceeding one hundred rupees, to be paid by the person who made the seizure or detained the cattle",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 21 (Compensation for illegal seizure)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_021",
+  "topic": "Cattle trespass: Penalties",
+  "prompt": "Penalty for forcibly opposing seizure or rescuing cattle?",
+  "tip": "Jail up to six months, or fine up to five hundred rupees, or both.",
+  "quote": {
+   "text": "imprisonment for a period not exceeding six months, or with line not exceeding live hundred rupees, or with both.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 23 (Forcibly opposing the seizure of cattle)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_022",
+  "topic": "Cattle trespass: Penalties",
+  "prompt": "Penalty for owner whose cattle stray and damage land?",
+  "tip": "Fine of Rs 25 to Rs 250, or jail up to three months, or both.",
+  "quote": {
+   "text": "a line not less than twenty five rupees, but not exceeding two hundred and fifty rupees or to imprisonment for a term not exceeding three months, or to both.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 24 (Penalty for damage caused by cattle)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_023",
+  "topic": "Cattle trespass: Penalties",
+  "prompt": "Can police investigate and arrest for the Sec. 24 offence?",
+  "tip": "Police may investigate without a Magistrate's order. They cannot arrest without a warrant.",
+  "quote": {
+   "text": "he shall not arrest without warrant from a Magistrate any person accused of an offence under section 24.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 26 (Powers of Police to investigate)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_024",
+  "topic": "Cattle trespass: Penalties",
+  "prompt": "Maximum fine on a pound-keeper who fails his duties?",
+  "tip": "Fine up to fifty rupees. It may be recovered from his salary.",
+  "quote": {
+   "text": "with fine not exceeding fifty rupees. Such fines may be recovered by deductions from the pound- keeper's salary.",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 27 (Penalty on pound-keeper)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_025",
+  "topic": "Cattle trespass: Civil suits",
+  "prompt": "Can a farmer still sue in civil court for crop damage?",
+  "tip": "Yes. The Act does not bar a suit for compensation in a competent civil court.",
+  "quote": {
+   "text": "Nothing herein contained shall be deemed to prohibit any person whose crops or other produce of land have been damaged by trespass of cattle from suing for compensation",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 29 (Saving of right to sue)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_026",
+  "topic": "Cattle trespass: Rules",
+  "prompt": "How long must rules be laid before the Assembly?",
+  "tip": "For not less than fourteen days.",
+  "quote": {
+   "text": "All rules made under this section shall be laid before the Legislative Assembly for a period of not less than fourteen days",
+   "ref": "Kerala Cattle Trespass Act 1961, Sec. 32 (Power to make rules)",
+   "book": "Kerala_Cattle_Trespass_Act_1961"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_027",
+  "topic": "Land conservancy: Purpose",
+  "prompt": "What is the aim of the Kerala Land Conservancy Act?",
+  "tip": "It checks unauthorised occupation of Government lands.",
+  "quote": {
+   "text": "An Act to check the unauthorised occupation of Government lands.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. Preamble",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_028",
+  "topic": "Land conservancy: Extent",
+  "prompt": "Where does the Land Conservancy Act apply?",
+  "tip": "To the whole of Kerala. It came into force at once.",
+  "quote": {
+   "text": "It extends to the whole of the State of Kerala",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 1 (Short title, extent and commencement)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_029",
+  "topic": "Land conservancy: Repeal",
+  "prompt": "Which older laws did this Act repeal?",
+  "tip": "The Travancore-Cochin Land Conservancy Act, 1951 and the Madras Land Encroachment Act, 1905 (in Malabar).",
+  "quote": {
+   "text": "The Travancore-Cochin Land Conservancy Act, 1951, and the Madras Land Encroachment Act, 1905",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 2 (Repeal)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_030",
+  "topic": "Land conservancy: Government property",
+  "prompt": "What public things are Government property?",
+  "tip": "Public roads, streets, lanes, paths, bridges, river beds and banks, canals, tanks, lakes and backwaters.",
+  "quote": {
+   "text": "All public roads, streets, lanes, and paths, the bridges, ditches, dykes and fences on or beside the same",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 3 (Property of Government defined)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_031",
+  "topic": "Land conservancy: Government property",
+  "prompt": "What is high-water mark?",
+  "tip": "The highest point reached by the ordinary spring tide at any season of the year.",
+  "quote": {
+   "text": "the expression ’high-water mark' means the highest point reached by the ordinary spring tide at any season of the year.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 3 (Explanation II)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_032",
+  "topic": "Land conservancy: Government property",
+  "prompt": "Are abandoned or escheated lands Government property?",
+  "tip": "Yes. Lands abandoned, relinquished, or held by escheat, purchase, resumption, reversion or acquisition are Government property.",
+  "quote": {
+   "text": "Lands once registered in the name of a person but subsequently abandoned or relinquished, and all lands held by right of escheat, purchase, resumption, reversion or acquisition",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 3 (Explanation I)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_033",
+  "topic": "Land conservancy: Poramboke",
+  "prompt": "What is poramboke?",
+  "tip": "Unassessed Government land used or reserved for public purposes or communal use of villagers.",
+  "quote": {
+   "text": "\"Poramboke\" shall mean and include unassessed lands which are the property of Government",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 4(1) (Poramboke defined)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_034",
+  "topic": "Land conservancy: Poramboke",
+  "prompt": "Give examples of poramboke.",
+  "tip": "Public roads, river beds and banks, canals, tanks, markets, burial grounds and landing ghauts.",
+  "quote": {
+   "text": "(b) the beds and hanks of rivers, irrigation and drainage channels, traffic canals, tanks, lakes, back-waters and water courses; (c) markets, burial grounds, landing ghauts; and",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 4(1) (Poramboke defined)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_035",
+  "topic": "Land conservancy: Definitions",
+  "prompt": "Who is an occupant under the Act?",
+  "tip": "A person actually in possession or occupation of land that is Government property.",
+  "quote": {
+   "text": "\"Occupant\" shall mean a person actually in possession or occupation of a land which is the property of Government.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 4(2) (Occupant defined)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_036",
+  "topic": "Land conservancy: Occupation",
+  "prompt": "Can anyone occupy Government land freely?",
+  "tip": "No. Permission from the Government or an empowered officer is needed, whether poramboke or not.",
+  "quote": {
+   "text": "it shall not be lawful for any person to occupy a land which is the property of Government, whether a poramboke or not, without permission from the Government or such officer",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 5(1) (Land not to be occupied without permission)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_037",
+  "topic": "Land conservancy: Occupation",
+  "prompt": "Does building a wall or fence count as occupation?",
+  "tip": "Yes. Erecting a wall, fence or building, or an overhanging structure, is deemed occupation.",
+  "quote": {
+   "text": "the erection of any wall, fence or building or the putting up of any over-hanging structure or projection (whether on a temporary or permanent basis) on or over any land aforesaid shall be deemed to be occupation of such land.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 5 (Explanation)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_038",
+  "topic": "Land conservancy: Occupation",
+  "prompt": "What is needed to build a wall or fence on Government land?",
+  "tip": "A licence issued by the Government or an empowered officer, on its terms and conditions.",
+  "quote": {
+   "text": "except under and in accordance with the terms and conditions of a licence issued by the Government or such officer of the Government as may be empowered by them in this behalf.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 5(2) (Licence for structures)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_039",
+  "topic": "Land conservancy: Removal of earth",
+  "prompt": "What may not be removed from Government land without a permit?",
+  "tip": "Earth, sand, metal, laterite, lime-shell or other notified articles of value.",
+  "quote": {
+   "text": "whether a poramboke or not, except under and in accordance with the terms and conditions of a permit issued by the Government",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 6(1) (Earth, metal, laterite not to be removed)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_040",
+  "topic": "Land conservancy: Removal of earth",
+  "prompt": "Fine for unauthorised removal of metal, laterite or lime-shell?",
+  "tip": "Fine up to fifty rupees by the Collector, plus damages equal to the compensation payable.",
+  "quote": {
+   "text": "shall be liable to pay such fine not exceeding fifty rupees as may be imposed by the Collector",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 6(3) (Unauthorised removal)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_041",
+  "topic": "Land conservancy: Removal of earth",
+  "prompt": "Fine for unauthorised removal of earth or sand?",
+  "tip": "Up to Rs 100 for a first offence. Up to Rs 200 for a second or later offence.",
+  "quote": {
+   "text": "not exceeding one hundred rupees in the case of a first offence; and",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 6(3A) (Earth or sand)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_042",
+  "topic": "Land conservancy: Removal of earth",
+  "prompt": "Who is an agricultural labourer under Sec. 6?",
+  "tip": "A person whose main livelihood is wages from farm work. Govt may remit Sec. 6 dues for such persons.",
+  "quote": {
+   "text": "\"agricultural labourer\" means a person whose principal means of livelihood is the income he gets as wages in connection with the agricultural operations he performs.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 6(4) (Remission)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_043",
+  "topic": "Land conservancy: Penalty",
+  "prompt": "Fine for unauthorised occupation of Government land?",
+  "tip": "Fine up to Rs 200, imposed by the Collector. Continuing breach adds up to Rs 200 per day.",
+  "quote": {
+   "text": "such additional fine not exceeding two hundred rupees for every day during which such contravention continues",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 7(1) (Punishment for unauthorised occupation)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_044",
+  "topic": "Land conservancy: Penalty",
+  "prompt": "Penalty for building a wall or fence in breach of Sec. 5(2)?",
+  "tip": "On conviction by a magistrate: fine up to Rs 200, plus up to Rs 200 per day if continuing.",
+  "quote": {
+   "text": "shall be liable, on conviction by a magistrate to be punished with fine which may extend to two hundred rupees",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 7(2) (Structures without licence)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_045",
+  "topic": "Land conservancy: Penalty",
+  "prompt": "Is a tenant holding over after lease expiry liable to fine?",
+  "tip": "Yes. A tenant unauthorisedly holding over after the lease term is liable to a fine under Sec. 7.",
+  "quote": {
+   "text": "A tenant unauthorisedly holding over after the expiry of his term of lease is liable to a fine under this Section.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 7 (Explanation)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_046",
+  "topic": "Land conservancy: Assessment",
+  "prompt": "Who fixes assessment on unauthorised occupation of non-poramboke land?",
+  "tip": "The Collector fixes it, as per the rate prescribed by Government, for the whole period of occupation.",
+  "quote": {
+   "text": "such amount as may be fixed by the Collector in accordance with the rate that may be prescribed by the Government",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 8(1) (Assessment)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_047",
+  "topic": "Land conservancy: Assessment",
+  "prompt": "Does paying assessment give a right of occupancy?",
+  "tip": "No. Assessment or prohibitory assessment confers no right of occupancy.",
+  "quote": {
+   "text": "shall not confer any right of occupancy.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 8(2) (Prohibitory assessment)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_048",
+  "topic": "Land conservancy: Assessment",
+  "prompt": "How is occupation counted for assessment in a financial year?",
+  "tip": "Occupation for any part of a financial year is deemed occupation for the whole year.",
+  "quote": {
+   "text": "occupation for any period during a financial year shall be deemed to be occupation for the whole of the financial year.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 8 (Explanation)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_049",
+  "topic": "Land conservancy: Trees",
+  "prompt": "Penalty for destroying a useful Government tree?",
+  "tip": "Damages up to three times the tree's value. Also jail up to six months, or fine up to Rs 500, or both.",
+  "quote": {
+   "text": "damages not exceeding three times the value of the tree as adjudged by the Collector",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 10 (Destruction of trees)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_050",
+  "topic": "Land conservancy: Eviction",
+  "prompt": "Who can summarily evict an unauthorised occupant?",
+  "tip": "The Collector. Crops can be forfeited. Buildings are forfeited if not removed after written notice.",
+  "quote": {
+   "text": "may be summarily evicted by the Collector, and any crop or other product raised on the land shall be liable to forfeiture",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 11(1) (Summary eviction)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_051",
+  "topic": "Land conservancy: Eviction",
+  "prompt": "Maximum civil jail term for resisting eviction?",
+  "tip": "Up to 30 days in the Civil Jail, on a Collector's warrant in the Schedule form.",
+  "quote": {
+   "text": "for imprisonment in the Civil Jail of the district for such period not exceeding 30 days",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 11(2) (Mode of eviction)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_052",
+  "topic": "Land conservancy: Eviction",
+  "prompt": "When may the Collector evict urgently without the usual procedure?",
+  "tip": "In public interest, after recording reasons, by notice to vacate. Officers may then take possession, using force if needed.",
+  "quote": {
+   "text": "where the Collector is of opinion in any case falling under sub-section (1) that it is expedient in the public interest to take urgent action",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 11(3) (Urgent action)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_053",
+  "topic": "Land conservancy: Procedure",
+  "prompt": "What must the Collector do before passing an order?",
+  "tip": "Give notice to the affected person and record his statement and evidence. Orders must be in writing.",
+  "quote": {
+   "text": "The Collector shall, before passing an order under this Act, give notice to the occupant or other person likely to be affected by the order",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 12 (Prior notice to occupant)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_054",
+  "topic": "Land conservancy: Procedure",
+  "prompt": "Who may the Collector ask to hold the enquiry?",
+  "tip": "A subordinate officer not below the rank of Deputy Tahsildar, or an officer authorised by Government.",
+  "quote": {
+   "text": "not below the rank of Deputy Tahsildar or any other officer authorised by the Government in this behalf to hold the enquiry",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 12 (Prior notice to occupant)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_055",
+  "topic": "Land conservancy: Rules",
+  "prompt": "How long are rules placed before the Assembly?",
+  "tip": "For fourteen days when it is in session.",
+  "quote": {
+   "text": "shall be placed on the table of the Assembly for a period of fourteen days when it is in session",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 13(2) (Power to make rules)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_056",
+  "topic": "Land conservancy: Recovery",
+  "prompt": "How are fines and assessments recovered?",
+  "tip": "As arrears of land revenue under the Revenue Recovery Act.",
+  "quote": {
+   "text": "shall be recovered as arrears of land revenue under the provisions of the Revenue Recovery Act for the time being in force.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 14 (Recovery of fines)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_057",
+  "topic": "Land conservancy: Appeal",
+  "prompt": "Who may exercise a Collector's powers?",
+  "tip": "Any officer authorised by Government notification, including Secretaries of Panchayats and Municipalities.",
+  "quote": {
+   "text": "(including the Secretaries of Panchayats and Municipalities) by name or by virtue of his office to exercise all or any of the powers conferred on a Collector under this Act.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 15 (Officers to exercise powers of Collectors)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_058",
+  "topic": "Land conservancy: Appeal",
+  "prompt": "Appeal limit: how many days to appeal or seek revision?",
+  "tip": "Thirty days from the date the order was received.",
+  "quote": {
+   "text": "after the expiration of thirty days from the date on which the decision or order appealed against or sought to be revised was received",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 17(1) (Limitation for appeal)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_059",
+  "topic": "Land conservancy: Appeal",
+  "prompt": "What is the time limit for suo motu revision by the Collector?",
+  "tip": "He cannot start suo motu revision after one year from the date of the order.",
+  "quote": {
+   "text": "shall not suo motu initiate proceedings to revise any decision or order after the expiry of one year",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 17(3) (Limitation for revision)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_060",
+  "topic": "Land conservancy: Appeal",
+  "prompt": "Who hears an appeal from the Collector's order?",
+  "tip": "A person aggrieved by the Collector's order may appeal to the Board of Revenue.",
+  "quote": {
+   "text": "may appeal to the Board of Revenue and the Board of Revenue may pass such order on the appeal as it thinks fit.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 16(3) (Appeal and revision)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_061",
+  "topic": "Land conservancy: Civil courts",
+  "prompt": "Time limit to sue the Government over an order under the Act?",
+  "tip": "Suit allowed only if land is not Government property, and within one year of the cause of action.",
+  "quote": {
+   "text": "unless it shall be instituted within one year from the date on which the cause of action arose.",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 20 (Saving of suits)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ },
+ {
+  "id": "f3_062",
+  "topic": "Land conservancy: Civil courts",
+  "prompt": "Can civil courts try eviction or recovery cases under this Act?",
+  "tip": "No. Sec. 20A bars civil court jurisdiction over eviction and recovery of fines and assessments.",
+  "quote": {
+   "text": "No civil court shall have jurisdiction to entertain any suit or proceeding for the eviction of any person who is in unauthorised occupation",
+   "ref": "Kerala Land Conservancy Act 1957, Sec. 20A (Bar of jurisdiction of civil courts)",
+   "book": "Kerala_Land_Conservancy_Act_1957"
+  },
+  "requires": [],
+  "qids": []
+ }
+]
